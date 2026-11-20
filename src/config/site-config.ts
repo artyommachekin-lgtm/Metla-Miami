@@ -68,9 +68,9 @@ export const SITE_CONFIG = {
         instagram: "https://www.instagram.com/metlahousecleaning",
     },
     social: {
-        ogImage: "/images/og-miami.jpg",
-        ogImageWidth: 1200,
-        ogImageHeight: 630,
+        ogImage: "/images/logo512.png",
+        ogImageWidth: 512,
+        ogImageHeight: 512,
         logoUrl: "/images/logo.png",
     },
     seo: {

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { PHONE_NUMBER } from '@/constants';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = 'FAQ | Metla House Cleaning Miami';
 const pageDescription = 'Frequently asked questions about Metla House Cleaning services in Miami. Learn about pricing, scheduling, our satisfaction commitment, and more.';
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     alternates: { canonical: '/faq' },
-    openGraph: { title: pageTitle, description: pageDescription, url: '/faq' },
+    openGraph: { images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/faq' },
     twitter: { card: 'summary_large_image', title: pageTitle, description: pageDescription },
 };
 

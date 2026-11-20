@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Calendar, Clock, ArrowRight } from 'lucide-react';
 import { BLOG_POSTS } from '@/data/blog-posts';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = 'Cleaning Tips & Guides | Metla House Cleaning Blog';
 const pageDescription = "Expert cleaning tips, guides, and checklists from Miami's trusted house cleaning professionals. Learn how to keep a clean home.";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     alternates: { canonical: '/blog' },
-    openGraph: { title: pageTitle, description: pageDescription, url: '/blog' },
+    openGraph: { images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/blog' },
     twitter: { card: 'summary_large_image', title: pageTitle, description: pageDescription },
 };
 

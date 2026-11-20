@@ -814,7 +814,7 @@ export const LOCATIONS: Location[] = [
     name: "Miami",
     slug: "miami",
     type: "Urban Core",
-    description: "House cleaning services for the greater Miami metropolitan area.",
+    description: "Recurring, deep and move-out cleaning across the greater Miami metropolitan area.",
     tagline: "Premium house cleaning for Miami's diverse neighborhoods—from downtown high-rises to suburban family homes.",
     detailedContent: `Experience the pinnacle of urban living with Metla House Cleaning, the premier choice for residential cleaning throughout Greater Miami. Born from our roots as frustrated property managers who demanded perfection, we bring a hospitality-grade attention to detail that generic maid services simply cannot match.
 

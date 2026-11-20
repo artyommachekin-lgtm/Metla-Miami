@@ -2,13 +2,14 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SERVICES, COMPANY_NAME } from '@/constants';
 import ServicePageContent from './ServicePageContent';
+import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const SERVICE_META_DESCRIPTIONS: Record<string, string> = {
-  'standard-cleaning': 'Professional standard cleaning in Miami. Weekly & bi-weekly house cleaning service. Dusting, mopping, sanitizing bathrooms & kitchen. Insured cleaners, 50-point checklist. Book online!',
-  'deep-cleaning-miami': 'Deep cleaning services in Miami, Brickell & Coral Gables. Inside appliances, baseboards, ceiling fans, cabinet fronts. Insured professionals. Book today!',
-  'post-construction-cleaning-miami': 'Post-construction cleaning in Miami. Fine dust removal, window cleaning, cabinet detailing after renovation. Insured professionals, surface-safe methods. Free quotes!',
-  'vacation-rental-cleaning-airbnb': 'Vacation rental cleaning & Airbnb turnover in Miami. Same-day turnovers, linen staging, damage reporting. Hotel-quality guest-ready results. Book now!',
-  'move-in-out-cleaning': 'Move-in & move-out cleaning in Miami. Inside cabinets, appliances, full sanitization. Meets property management standards. Insured team. Free quotes!',
+  'standard-cleaning': 'Weekly or bi-weekly house cleaning in Miami: dusting, floors, bathrooms and kitchen on a 50-point checklist. Licensed, bonded and insured.',
+  'deep-cleaning-miami': 'Deep cleaning in Miami, Brickell and Coral Gables: baseboards, ceiling fans, blinds, cabinet fronts and bathrooms. Inside the oven and fridge as add-ons.',
+  'post-construction-cleaning-miami': 'Post-construction cleaning in Miami: fine dust removal, interior windows and cabinet detailing after a renovation, with methods safe for new finishes.',
+  'vacation-rental-cleaning-airbnb': 'Airbnb and vacation rental turnovers in Miami: same-day turnovers, fresh linens, restocked bathrooms and damage reporting between stays.',
+  'move-in-out-cleaning': 'Move-in and move-out cleaning in Miami: inside cabinets, fridge and oven, interior windows and sanitizing, designed to meet property-manager standards.',
 };
 
 export function generateStaticParams() {
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title, description,
     alternates: { canonical: `/service/${slug}` },
-    openGraph: { title, description, url: `/service/${slug}` },
+    openGraph: { images: DEFAULT_OG_IMAGES, title, description, url: `/service/${slug}` },
     twitter: { card: 'summary_large_image', title, description },
   };
 }

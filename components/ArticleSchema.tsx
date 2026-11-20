@@ -58,7 +58,7 @@ const ArticleSchema: React.FC<ArticleSchemaProps> = ({
             "@id": `${baseUrl}/#organization`,
             "logo": {
                 "@type": "ImageObject",
-                "url": `${baseUrl}/logo.png`
+                "url": `${baseUrl}/images/logo.png`
             }
         },
         "mainEntityOfPage": {

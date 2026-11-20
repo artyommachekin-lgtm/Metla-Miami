@@ -13,7 +13,7 @@ const LocalBusinessSchema: React.FC<LocalBusinessSchemaProps> = ({ location }) =
         "@type": "LocalBusiness",
         "@id": `https://metlahousecleaningmiami.com/location/${location.slug}`,
         "name": `${COMPANY_NAME} - ${location.name}`,
-        "image": "https://metlahousecleaningmiami.com/logo.png",
+        "image": "https://metlahousecleaningmiami.com/images/logo.png",
         "telephone": PHONE_NUMBER_INTL,
         "email": COMPANY_EMAIL,
         "url": `https://metlahousecleaningmiami.com/location/${location.slug}`,
