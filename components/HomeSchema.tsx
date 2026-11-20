@@ -88,6 +88,7 @@ const HomeSchema: React.FC = () => {
         "sameAs": [
             ...(SITE_CONFIG.socialProfiles.gmb ? [SITE_CONFIG.socialProfiles.gmb] : []),
             ...(SITE_CONFIG.socialProfiles.facebook ? [SITE_CONFIG.socialProfiles.facebook] : []),
+            ...(SITE_CONFIG.socialProfiles.instagram ? [SITE_CONFIG.socialProfiles.instagram] : []),
         ],
         "potentialAction": {
             "@type": "ReserveAction",

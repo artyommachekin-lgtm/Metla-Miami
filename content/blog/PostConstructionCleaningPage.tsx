@@ -30,7 +30,7 @@ const PostConstructionCleaningPage: React.FC = () => {
         },
         {
             question: "How long does post-construction cleaning take?",
-            answer: "Most post-construction cleanings take 6-12 hours for a team of 2-3 cleaners. Large homes or heavy construction may require multiple days. We assess each project individually."
+            answer: "Most post-construction cleanings take 6-12 hours for a team of 1-2 cleaners. Large homes or heavy construction may require multiple days. We assess each project individually."
         },
         {
             question: "What's the difference between rough and final construction cleaning?",
@@ -80,7 +80,7 @@ const PostConstructionCleaningPage: React.FC = () => {
     const cleaningTypes = [
         {
             title: "New Construction",
-            description: "Complete build-out requiring removal of all construction residue, protective films, and comprehensive surface preparation.",
+            description: "Complete build-out requiring removal of all construction residue, protective films, and thorough surface preparation.",
             timeEstimate: "8-16 hours"
         },
         {
@@ -99,10 +99,10 @@ const PostConstructionCleaningPage: React.FC = () => {
         <div className="bg-white min-h-screen">
             <ArticleSchema
                 title="Post-Construction Cleaning: Complete Guide for Miami Homes"
-                description="A comprehensive guide to post-construction and post-renovation cleaning, including what to expect, costs, and professional tips."
+                description="A complete guide to post-construction and post-renovation cleaning, including what to expect, costs, and professional tips."
                 slug="post-construction-cleaning-guide"
                 datePublished="2024-01-12"
-                dateModified="2024-01-12"
+                dateModified="2026-11-20"
             />
             <HowToSchema
                 name="How to Clean After Construction or Renovation"

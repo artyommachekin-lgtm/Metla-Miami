@@ -31,13 +31,13 @@ const HomeContent: React.FC = () => {
             </div>
             <div className="p-6 bg-slate-50 rounded-lg border border-slate-100">
               <UserCheck className="w-10 h-10 text-teal-500 mb-4" />
-              <h3 className="font-bold text-xl mb-2 text-slate-900">Strictly Vetted</h3>
-              <p className="text-slate-600">Only 1 in 50 applicants joins our team. Background checked and interviewed.</p>
+              <h3 className="font-bold text-xl mb-2 text-slate-900">Carefully Selected</h3>
+              <p className="text-slate-600">Only 1 in 50 applicants joins our team. Every cleaner is interviewed before joining.</p>
             </div>
             <div className="p-6 bg-slate-50 rounded-lg border border-slate-100">
               <Clock className="w-10 h-10 text-teal-500 mb-4" />
               <h3 className="font-bold text-xl mb-2 text-slate-900">Reliability Protocol</h3>
-              <p className="text-slate-600">We never cancel. Our backup teams ensure your service happens, no matter what.</p>
+              <p className="text-slate-600">If your cleaner is out sick, we arrange a backup so your visit can go ahead whenever possible.</p>
             </div>
           </div>
         </div>
@@ -156,7 +156,7 @@ const HomeContent: React.FC = () => {
               <div className="p-6">
                 <span className="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-2 py-1 rounded mb-3">Checklists</span>
                 <h3 className="font-bold text-slate-900 group-hover:text-teal-600 transition-colors mb-2">Move-Out Cleaning Checklist</h3>
-                <p className="text-sm text-slate-600 line-clamp-2">Get your security deposit back with our complete room-by-room guide.</p>
+                <p className="text-sm text-slate-600 line-clamp-2">A room-by-room guide to maximize your chances of getting your security deposit back.</p>
                 <div className="mt-4 flex items-center text-teal-700 text-sm font-medium">
                   <BookOpen className="w-4 h-4 mr-1" /> 6 min read
                 </div>

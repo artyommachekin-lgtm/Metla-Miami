@@ -66,33 +66,34 @@ const Footer: React.FC = () => {
               <li><Link href="/blog" className="hover:text-teal-400 transition-colors text-sm">Cleaning Tips & Blog</Link></li>
               <li><Link href="/specials" className="hover:text-teal-400 transition-colors text-sm">Current Specials</Link></li>
               <li><Link href="/booking" className="hover:text-teal-400 transition-colors text-sm font-medium text-teal-400">Book Now →</Link></li>
+              <li><Link href="/faq" className="hover:text-teal-400 transition-colors text-sm">FAQ</Link></li>
               <li><Link href="/policies" className="hover:text-teal-400 transition-colors text-sm">Policies & Terms</Link></li>
             </ul>
           </nav>
 
           {/* Guarantee */}
           <div style={{ flex: '1 1 250px', minWidth: '250px' }}>
-            <h4 className="text-white font-bold uppercase tracking-widest mb-6 text-sm">The Guarantee</h4>
+            <h4 className="text-white font-bold uppercase tracking-widest mb-6 text-sm">Our Commitment</h4>
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-sm group">
                 <div className="w-1.5 h-1.5 bg-teal-500 rounded-full flex-shrink-0 mt-1.5" />
                 <span>
-                  <strong className="text-slate-200 block">100% Satisfaction Promise</strong>
-                  We reclean for free if you aren&apos;t happy.
+                  <strong className="text-slate-200 block">100% Satisfaction Commitment</strong>
+                  Tell us within 24 hours and we re-clean the area at no charge.
                 </span>
               </li>
               <li className="flex items-start gap-3 text-sm group">
                 <div className="w-1.5 h-1.5 bg-teal-500 rounded-full flex-shrink-0 mt-1.5" />
                 <span>
-                  <strong className="text-slate-200 block">Fully Insured</strong>
-                  Fully insured for your protection.
+                  <strong className="text-slate-200 block">Licensed, Bonded and Insured</strong>
+                  Covered while we work in your home.
                 </span>
               </li>
               <li className="flex items-start gap-3 text-sm group">
                 <div className="w-1.5 h-1.5 bg-teal-500 rounded-full flex-shrink-0 mt-1.5" />
                 <span>
-                  <strong className="text-slate-200 block">Strictly Vetted</strong>
-                  Background checked & interviewed.
+                  <strong className="text-slate-200 block">Carefully Selected</strong>
+                  Only 1 in 50 applicants joins our team.
                 </span>
               </li>
             </ul>

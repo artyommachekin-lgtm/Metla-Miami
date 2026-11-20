@@ -65,6 +65,7 @@ export const SITE_CONFIG = {
         thumbtack: "",
         bbb: "",
         facebook: "https://www.facebook.com/metlacleanteam",
+        instagram: "https://www.instagram.com/metlahousecleaning",
     },
     social: {
         ogImage: "/images/og-miami.jpg",
@@ -74,7 +75,7 @@ export const SITE_CONFIG = {
     },
     seo: {
         siteTitle: "Metla House Cleaning Miami | Premium House Cleaning Services",
-        metaDescription: "Miami's trusted house cleaning service. From Brickell to Coral Gables, we provide deep cleaning, standard cleaning, vacation rental turnovers, and move-in/out cleaning. Fully insured professionals.",
+        metaDescription: "House cleaning in Miami-Dade and Broward: recurring, deep, move-in/out and Airbnb turnover cleans on a 50-point checklist. Licensed, bonded and insured.",
         keywords: [
             "house cleaning Miami",
             "maid service Miami",

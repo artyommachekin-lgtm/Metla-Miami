@@ -82,10 +82,10 @@ const AirbnbCleaningGuidePage: React.FC = () => {
         <div className="bg-white min-h-screen">
             <ArticleSchema
                 title="Airbnb Cleaning Guide: Turnover Tips for Superhost Status"
-                description="A comprehensive guide to Airbnb turnover cleaning that helps hosts maintain Superhost status and earn 5-star cleanliness reviews."
+                description="A complete guide to Airbnb turnover cleaning that helps hosts maintain Superhost status and earn 5-star cleanliness reviews."
                 slug="airbnb-turnover-cleaning-guide"
                 datePublished="2024-01-18"
-                dateModified="2024-01-18"
+                dateModified="2026-11-20"
             />
             <HowToSchema
                 name="How to Clean Your Airbnb Between Guests"
@@ -273,7 +273,7 @@ const AirbnbCleaningGuidePage: React.FC = () => {
                                 <Link href="/location/brickell" className="inline-flex items-center gap-1 px-3 py-1.5 bg-white border border-slate-200 rounded-full text-sm text-slate-700 hover:border-teal-300 hover:text-teal-600 transition-colors">
                                     <MapPin className="w-3 h-3" /> Brickell
                                 </Link>
-                                <Link href="/location/sunny-isles-beach" className="inline-flex items-center gap-1 px-3 py-1.5 bg-white border border-slate-200 rounded-full text-sm text-slate-700 hover:border-teal-300 hover:text-teal-600 transition-colors">
+                                <Link href="/location/sunny-isles" className="inline-flex items-center gap-1 px-3 py-1.5 bg-white border border-slate-200 rounded-full text-sm text-slate-700 hover:border-teal-300 hover:text-teal-600 transition-colors">
                                     <MapPin className="w-3 h-3" /> Sunny Isles Beach
                                 </Link>
                             </div>

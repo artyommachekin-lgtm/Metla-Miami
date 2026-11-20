@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 // Without this file it inherits the homepage's title and canonical from app/layout.tsx.
 export const metadata: Metadata = {
   title: 'House Cleaning Services in Miami | Metla House Cleaning',
+  description: 'Prices, visit lengths and what each Miami house cleaning service includes, from weekly upkeep to deep cleans and move-outs, on a 50-point checklist.',
   alternates: { canonical: '/house-cleaning' },
   openGraph: { title: 'House Cleaning Services in Miami | Metla House Cleaning', url: '/house-cleaning' },
 };

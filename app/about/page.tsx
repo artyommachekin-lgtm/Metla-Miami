@@ -96,7 +96,7 @@ export default function AboutPage() {
                     <div className="text-center">
                         <h2 className="text-3xl font-serif font-bold text-slate-900 mb-6">Bringing Our Standard to the Gold Coast</h2>
                         <p className="text-lg text-slate-600 mb-12 leading-relaxed">
-                            Expanding to Miami wasn&apos;t just about moving locations; it was about adapting our expertise to a more demanding environment. While San Diego taught us precision, Miami demands resilience. We understand that maintaining a pristine residence in South Florida requires battling unique elements that standard maid services often overlook.
+                            Expanding to Miami wasn&apos;t just about moving locations; it was about adapting our expertise to a more demanding environment. While San Diego taught us precision, Miami demands resilience. We understand that maintaining a clean residence in South Florida requires battling unique elements that standard maid services often overlook.
                         </p>
 
                         <h3 className="text-2xl font-bold text-slate-900 mb-8">Tailored for the Miami Lifestyle:</h3>

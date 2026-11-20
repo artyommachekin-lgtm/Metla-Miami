@@ -33,7 +33,7 @@ const StatsPanel: React.FC = () => {
               <span className="text-4xl font-light font-serif">1000+</span>
             </div>
             <p className="text-sm uppercase tracking-widest text-gray-300 font-semibold">Recurring Clients</p>
-            <p className="text-xs text-gray-300 mt-1">Trusted since San Diego</p>
+            <p className="text-xs text-gray-300 mt-1">Trusted since 2023</p>
           </div>
 
           {/* Stat 3 */}
@@ -50,15 +50,15 @@ const StatsPanel: React.FC = () => {
 
           {/* Stat 4 - CTA style */}
           <div
-            onClick={() => router.push('/policies#satisfaction-guarantee')}
+            onClick={() => router.push('/policies#satisfaction-commitment')}
             className="p-6 flex flex-col items-center justify-center bg-teal-700 hover:bg-teal-600 transition-colors cursor-pointer text-center md:text-left"
           >
             <div className="flex items-center space-x-2 mb-1">
               <Award className="w-6 h-6 text-white" />
               <span className="text-2xl font-serif">100%</span>
             </div>
-            <p className="text-sm uppercase tracking-widest font-bold">Metla Guarantee</p>
-            <p className="text-xs text-white/90 mt-1">We reclean for free if unsatisfied.</p>
+            <p className="text-sm uppercase tracking-widest font-bold">Metla Commitment</p>
+            <p className="text-xs text-white/90 mt-1">Tell us within 24 hours and we re-clean the area at no charge.</p>
           </div>
 
         </div>

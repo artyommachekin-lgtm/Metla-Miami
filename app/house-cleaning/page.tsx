@@ -25,19 +25,19 @@ const faqs: FAQItem[] = [
     },
     {
         question: "What's included in a standard house cleaning?",
-        answer: "Our standard house cleaning includes dusting all surfaces, vacuuming and mopping floors, cleaning and sanitizing bathrooms, kitchen cleaning including countertops and appliances, making beds, and emptying trash. We follow a comprehensive 50-point checklist to ensure consistent quality."
+        answer: "Our standard house cleaning includes dusting all surfaces, vacuuming and mopping floors, cleaning and sanitizing bathrooms, kitchen cleaning including countertops and appliances, making beds, and emptying trash. We follow a detailed 50-point checklist on every visit."
     },
     {
         question: "How often should I have my house professionally cleaned?",
         answer: "For most households, weekly or bi-weekly cleaning maintains optimal cleanliness. Homes with pets, children, or allergies benefit from weekly service. Monthly deep cleaning is recommended for well-maintained homes. We'll help you determine the right frequency during your consultation."
     },
     {
-        question: "Are your house cleaners insured and background checked?",
-        answer: "Yes, all Metla House Cleaning professionals are fully insured and undergo comprehensive background checks. We only hire 1 in 50 applicants, ensuring you receive service from vetted, trustworthy professionals."
+        question: "Are your house cleaners insured?",
+        answer: "Yes. Metla House Cleaning is licensed, bonded and insured. We hire only 1 in 50 applicants, and every cleaner is interviewed before joining."
     },
     {
         question: "Do I need to be home during the cleaning?",
-        answer: "No, you don't need to be home. Many of our clients provide access through lockboxes, smart locks, or doormen. Our insured and background-checked cleaners can work independently. We'll update you when we arrive and when the cleaning is complete."
+        answer: "No, you don't need to be home. Many of our clients provide access through lockboxes, smart locks, or doormen. Our cleaners can work independently, and Metla is licensed, bonded and insured. We'll update you when we arrive and when the cleaning is complete."
     },
     {
         question: "What areas in Florida do you serve?",
@@ -49,7 +49,7 @@ const faqs: FAQItem[] = [
     },
     {
         question: "What's the difference between standard cleaning and deep cleaning?",
-        answer: "Standard cleaning maintains your home's cleanliness with regular surface cleaning. Deep cleaning is a comprehensive, intensive service that addresses areas often missed—inside appliances, behind furniture, baseboards, light fixtures, and detailed sanitization. We recommend deep cleaning for first-time clients or homes that haven't been professionally cleaned recently."
+        answer: "Standard cleaning maintains your home's cleanliness with regular surface cleaning. Deep cleaning is a thorough, intensive service that adds the areas often missed—baseboards, door frames, ceiling fans, light fixtures, blinds, window sills, and detailed bathroom sanitizing. Inside the oven and fridge is available as an add-on. We recommend deep cleaning for first-time clients or homes that haven't been professionally cleaned recently."
     }
 ];
 
@@ -80,7 +80,7 @@ export default function HouseCleaningPage() {
                             Professional House Cleaning Services in Miami & South Florida
                         </h1>
                         <p className="text-xl text-slate-300 mb-8 max-w-3xl mx-auto">
-                            From routine maintenance to deep cleaning, Metla House Cleaning delivers hospitality-grade service to homes across Miami-Dade and Broward County. Fully insured, background-checked professionals you can trust.
+                            From routine maintenance to deep cleaning, Metla House Cleaning delivers hospitality-grade service to homes across Miami-Dade and Broward County. Licensed, bonded and insured professionals you can trust.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Link
@@ -113,8 +113,7 @@ export default function HouseCleaningPage() {
                             <p className="text-slate-700">
                                 <strong>House cleaning in Miami</strong> costs $120-$350 depending on home size and service type.
                                 Standard maintenance cleaning runs $120-180 for a 2-bedroom home, while deep cleaning ranges from $200-400.
-                                Professional cleaning saves homeowners 5-7 hours weekly and reduces indoor allergens by up to 60%.
-                                Metla House Cleaning serves Miami-Dade and Broward County with fully insured, background-checked professionals.
+                                Metla House Cleaning serves Miami-Dade and Broward County and is licensed, bonded and insured.
                             </p>
                         </div>
 
@@ -149,10 +148,10 @@ export default function HouseCleaningPage() {
                         </div>
 
                         <p className="text-slate-600 leading-relaxed mb-6">
-                            At Metla House Cleaning, we understand that your home is your sanctuary. Founded by former property managers who spent years perfecting cleaning protocols for luxury vacation rentals and high-end residential properties, we bring hospitality-industry standards to every home we service. Our team doesn&apos;t just clean—we restore the pristine condition your living space deserves.
+                            At Metla House Cleaning, we understand that your home is your sanctuary. Founded by former property managers who spent years perfecting cleaning protocols for luxury vacation rentals and high-end residential properties, we bring hospitality-industry standards to every home we service. Our team doesn&apos;t just clean—we bring the same checklist and care to every room.
                         </p>
                         <p className="text-slate-600 leading-relaxed mb-6">
-                            Whether you&apos;re a busy professional in Brickell, a family in Coral Gables, or a vacation rental owner in Miami Beach, our comprehensive house cleaning services are designed to exceed your expectations. We serve clients throughout Miami-Dade and Broward County, bringing the same meticulous attention to detail to every home, every time.
+                            Whether you&apos;re a busy professional in Brickell, a family in Coral Gables, or a vacation rental owner in Miami Beach, our house cleaning services cover everything from weekly upkeep to move-out cleans. We serve clients throughout Miami-Dade and Broward County, bringing the same meticulous attention to detail to every home, every time.
                         </p>
                     </div>
                 </div>
@@ -301,7 +300,7 @@ export default function HouseCleaningPage() {
                             <h3 className="font-bold text-slate-900 mb-2">Our Recommendation</h3>
                             <p className="text-slate-600">
                                 If your home hasn&apos;t been professionally cleaned in the last 30 days, start with a <strong>Deep Cleaning</strong> to reset your baseline,
-                                then switch to <strong>Standard Cleaning</strong> on a weekly or bi-weekly schedule to maintain pristine conditions effortlessly.
+                                then switch to <strong>Standard Cleaning</strong> on a weekly or bi-weekly schedule to keep it that way without the effort.
                             </p>
                         </div>
                     </div>
@@ -365,18 +364,18 @@ export default function HouseCleaningPage() {
                                 <div className="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
                                     <Shield className="w-8 h-8 text-teal-600" />
                                 </div>
-                                <h3 className="text-xl font-bold text-slate-900 mb-2">Fully Insured</h3>
+                                <h3 className="text-xl font-bold text-slate-900 mb-2">Licensed, Bonded and Insured</h3>
                                 <p className="text-slate-600">
-                                    Full liability coverage protects you and your property. Clean with complete peace of mind.
+                                    Licensed, bonded and insured, so you and your property are covered while we work.
                                 </p>
                             </div>
                             <div className="text-center">
                                 <div className="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
                                     <CheckCircle className="w-8 h-8 text-teal-600" />
                                 </div>
-                                <h3 className="text-xl font-bold text-slate-900 mb-2">Background Checked</h3>
+                                <h3 className="text-xl font-bold text-slate-900 mb-2">Carefully Selected</h3>
                                 <p className="text-slate-600">
-                                    Every cleaner passes comprehensive background screening. Only 1 in 50 applicants joins our team.
+                                    Only 1 in 50 applicants joins our team, and every cleaner is interviewed before joining.
                                 </p>
                             </div>
                             <div className="text-center">
@@ -385,7 +384,7 @@ export default function HouseCleaningPage() {
                                 </div>
                                 <h3 className="text-xl font-bold text-slate-900 mb-2">Reliable Service</h3>
                                 <p className="text-slate-600">
-                                    We never cancel. Our backup team protocol ensures your cleaning happens, no matter what.
+                                    If your cleaner is out sick, we arrange a backup so your cleaning can go ahead whenever possible.
                                 </p>
                             </div>
                         </div>
@@ -395,20 +394,20 @@ export default function HouseCleaningPage() {
                                 The 50-Point Cleaning Protocol
                             </h3>
                             <p className="text-slate-600 leading-relaxed mb-6">
-                                Unlike typical house cleaning services, Metla House Cleaning follows a comprehensive 50-point cleaning protocol developed from years of experience managing luxury vacation properties. This systematic approach ensures no detail is overlooked, from the obvious areas to the often-forgotten spots that accumulate dust and grime.
+                                Unlike typical house cleaning services, Metla House Cleaning follows a detailed 50-point cleaning protocol developed from years of experience managing luxury vacation properties. This systematic approach ensures no detail is overlooked, from the obvious areas to the often-forgotten spots that accumulate dust and grime.
                             </p>
                             <p className="text-slate-600 leading-relaxed mb-6">
-                                Our checklist covers everything: light switches, door handles, baseboards, ceiling fans, behind toilets, under furniture edges, inside microwave doors, refrigerator handles, and dozens of other touch points that standard cleaners miss. This attention to detail is what transforms a clean home into a truly pristine living environment.
+                                Our checklist covers everything: light switches, door handles, baseboards, ceiling fans, behind toilets, under furniture edges, inside microwave doors, refrigerator handles, and dozens of other touch points that standard cleaners miss. This attention to detail is what makes a clean home feel finished.
                             </p>
 
                             <h3 className="text-2xl font-serif font-bold text-slate-900 mb-4">
                                 Trained Cleaning Professionals
                             </h3>
                             <p className="text-slate-600 leading-relaxed mb-6">
-                                Every Metla cleaner undergoes extensive training in our proprietary methods, eco-friendly product usage, and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in South Florida.
+                                Every Metla cleaner is trained in our proprietary methods and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in South Florida.
                             </p>
                             <p className="text-slate-600 leading-relaxed">
-                                We also invest in ongoing training, ensuring our team stays current with the latest cleaning techniques, products, and equipment. Whether it&apos;s properly caring for marble countertops, treating hardwood floors, or sanitizing high-touch surfaces, our cleaners have the expertise to handle any challenge your home presents.
+                                We also invest in ongoing training, ensuring our team stays current with the latest cleaning techniques, products, and equipment. Specialized care for marble, natural stone and hardwood is available on request; let us know when you book.
                             </p>
                         </div>
                     </div>
@@ -474,6 +473,9 @@ export default function HouseCleaningPage() {
                                 </div>
                             ))}
                         </div>
+                        <p className="text-center text-slate-600 mt-8">
+                            More answers on booking, pricing and policies in our <Link href="/faq" className="text-teal-600 font-semibold underline hover:text-teal-700">house cleaning FAQ</Link>.
+                        </p>
                     </div>
                 </div>
             </section>

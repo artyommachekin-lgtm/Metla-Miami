@@ -25,24 +25,24 @@ export const SERVICES: Service[] = [
     id: 'standard',
     title: "Standard Cleaning",
     slug: "standard-cleaning",
-    shortDescription: "Recurring maintenance to keep your home consistently pristine.",
-    fullDescription: `Our Standard Cleaning is engineered for the discerning homeowner who requires a consistently pristine living environment. Designed to keep your home in showroom condition, this service is most effective on a weekly or bi-weekly schedule. We focus on maintaining the baseline of cleanliness and order that busy Miami families deserve.
+    shortDescription: "Recurring maintenance to keep your home consistently clean.",
+    fullDescription: `Our Standard Cleaning is built for the homeowner who wants a consistently clean, calm living space. Designed to keep your home in showroom condition, this service is most effective on a weekly or bi-weekly schedule. We focus on maintaining the baseline of cleanliness and order that busy Miami families deserve.
 
 ## What to Expect From Your Standard Cleaning
 
 When you book a Standard Cleaning with Metla, you're not just getting a surface wipe-down—you're investing in a systematic approach to home maintenance developed over years of serving South Florida homeowners. Our trained cleaning professionals follow a detailed checklist that covers every room in your home, ensuring nothing is overlooked.
 
-Before your first appointment, we'll discuss your specific needs and any areas that require extra attention. We believe in complete transparency: you'll know exactly what's included before we arrive, and our team will walk through the home with you afterward to ensure your complete satisfaction.
+Before your first appointment, we'll discuss your specific needs and any areas that require extra attention. We believe in complete transparency: you'll know exactly what's included before we arrive, and our team will walk through the home with you afterward so you can point out anything you'd like touched up.
 
 ## Our Commitment to Transparency
 
-We know that inviting someone into your home requires trust. That's why we're upfront about our process from the very beginning. Every Metla cleaner undergoes thorough background checks, carries proper insurance, and has been trained in our proprietary 50-point cleaning protocol.
+We know that inviting someone into your home requires trust. That's why we're upfront about our process from the very beginning. Metla is licensed, bonded and insured, and every cleaner has been trained in our proprietary 50-point cleaning protocol.
 
 You'll receive a confirmation before each visit with your assigned cleaner's name and expected arrival time. After the cleaning, we provide a summary of the work completed and invite your feedback. If something doesn't meet your expectations, simply let us know within 24 hours and we'll make it right—that's our satisfaction commitment.
 
 ## Customer Service That Sets Us Apart
 
-We're not just a cleaning company—we're your partners in maintaining a comfortable home. Our local Miami-based support team is available to answer questions, adjust schedules, and handle any concerns promptly. You'll never be transferred to an overseas call center or left waiting for days for a response.
+We're not just a cleaning company—we're your partners in maintaining a comfortable home. Our support team is available to answer questions, adjust schedules, and handle any concerns promptly, so you're never left waiting for days for a response.
 
 Need to reschedule? Just give us 24 hours' notice and we'll find a new time that works for you. Have a last-minute request for extra attention in a particular room? Our team can accommodate most requests on the spot. We're flexible because we understand that life doesn't always go according to plan.
 
@@ -52,7 +52,7 @@ Need to reschedule? Just give us 24 hours' notice and we'll find a new time that
 
 **Preparation:** On the day of your cleaning, our team arrives with all necessary supplies and equipment. You don't need to provide anything.
 
-**The Cleaning:** We work systematically through your home, following our comprehensive checklist. High-touch surfaces are disinfected, floors are vacuumed and mopped, and every room receives attention.
+**The Cleaning:** We work systematically through your home, following our detailed checklist. High-touch surfaces are disinfected, floors are vacuumed and mopped, and every room receives attention.
 
 **Quality Check:** Before leaving, we do a final walkthrough. If you're home, we'll invite you to inspect our work. If not, we'll secure your home and send you a notification that we've finished.
 
@@ -97,10 +97,10 @@ We focus on maintaining the baseline of cleanliness and order:`,
       points: [
         "You are looking for reliable weekly or bi-weekly housekeeping.",
         "Your home is generally organized but requires professional surface management.",
-        "You want to ensure a consistently pristine environment without the effort.",
+        "You want a consistently clean home without the effort.",
         "You do not currently need deep tasks like inside-appliance cleaning (available as add-ons)."
       ],
-      footer: "Still unsure if we cover a specific area? Go through the comprehensive checklist below to see exactly what we touch!"
+      footer: "Still unsure if we cover a specific area? Go through the full checklist below to see exactly what we touch!"
     },
     iconName: 'Sparkles',
     benefits: ["Weekly / Bi-Weekly Schedule", "Surface Disinfection", "Linens & Beds Made"],
@@ -168,18 +168,18 @@ We focus on maintaining the baseline of cleanliness and order:`,
     id: 'deep',
     title: "Deep Cleaning",
     slug: "deep-cleaning-miami",
-    shortDescription: "The ultimate home restoration. A top-to-bottom detail designed to eliminate heavy buildup and return your home to immaculate condition.",
+    shortDescription: "A top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
     fullDescription: `Our Deep Cleaning is the foundational service for a truly healthy home. Recommended as an initial service for all new clients or as a quarterly refresh, this rigorous detail goes far beyond surface maintenance. We target the "invisible" layer of dirt—the grime that accumulates on baseboards, the dust clinging to ceiling fans, and the residue on cabinet fronts.
 
 ## What Makes Deep Cleaning Different
 
 A Standard Cleaning maintains your home's cleanliness. A Deep Cleaning transforms it. Think of it as pressing the reset button—we address the buildup that accumulates over months or even years, returning your home to a baseline of true cleanliness that's easier to maintain going forward.
 
-This service takes significantly more time than a standard cleaning because we're not just wiping surfaces—we're detail-cleaning every area of your home. From scrubbing grout lines to removing hard water deposits, from dusting individual blinds to cleaning the tops of door frames, we leave nothing untouched.
+This service takes significantly more time than a standard cleaning because we're not just wiping surfaces—we're detail-cleaning every area of your home. From removing hard water deposits to dusting individual blinds and cleaning the tops of door frames, we work through every room in detail. Deep grout scrubbing is available as an add-on.
 
 ## Complete Transparency in Our Process
 
-We believe you deserve to know exactly what you're paying for. Before your Deep Cleaning appointment, we provide a comprehensive breakdown of what's included. Our detailed checklist (available below) shows every task we'll complete, so there are no surprises.
+We believe you deserve to know exactly what you're paying for. Before your Deep Cleaning appointment, we provide a detailed breakdown of what's included. Our detailed checklist (available below) shows every task we'll complete, so there are no surprises.
 
 During the cleaning, our team works methodically room by room. If we encounter areas that need additional attention beyond our standard scope—such as heavy staining or significant buildup—we'll communicate with you before proceeding. You're always in control, and we never add charges without your approval.
 
@@ -195,9 +195,9 @@ Throughout the cleaning, we're available to answer questions or address concerns
 
 ## Our Rigorous Training and Standards
 
-Every Metla cleaner has undergone extensive training in our Deep Cleaning protocol. They understand the proper techniques for different surfaces—how to safely clean natural stone versus tile, how to address stainless steel without leaving streaks, how to remove buildup without damaging finishes.
+Every Metla cleaner has undergone extensive training in our Deep Cleaning protocol. They use safe, proven all-purpose products and know how to clean stainless steel without leaving streaks and remove buildup without damaging finishes. Specialized care for natural stone is available on request.
 
-We're fully insured and bonded, and every team member has passed thorough background checks. When you trust us with your home, you can have confidence that our team is professional, reliable, and committed to excellence.
+We're licensed, bonded and insured. When you trust us with your home, you can have confidence that our team is professional, reliable, and committed to excellence.
 
 ## When You Need a Deep Cleaning
 
@@ -247,7 +247,7 @@ We're not here for just one cleaning. We're building lasting relationships with 
         "Your kitchen or bathrooms require heavy scrubbing to remove grime or scale.",
         "You are preparing to host an event or beginning a recurring service schedule."
       ],
-      footer: "Still unsure if you need a Deep or Standard clean? Check the comprehensive checklist below to see the specific inclusions for this heavy-duty service."
+      footer: "Still unsure if you need a Deep or Standard clean? Check the full checklist below to see the specific inclusions for this heavy-duty service."
     },
     iconName: 'ShieldCheck',
     benefits: ["Baseboards & Door Frames", "Microwave Inside & Out", "Fans, Blinds & Light Fixtures"],
@@ -361,7 +361,7 @@ This isn't about making a dirty home look clean—it's about transitioning a con
 
 Before we begin, we walk through your property together (virtually or in person) to assess the scope of work. We'll identify areas with heavy dust accumulation, check for adhesive residue on new windows, and note any surfaces requiring special attention. You'll receive a clear explanation of what we'll address and how long the process typically takes.
 
-We communicate openly about what post-construction cleaning does and doesn't include. For example, we clean construction dust but don't remove paint splatters (that's the contractor's responsibility) or deep-clean carpets (a separate specialty service). By setting clear expectations upfront, we ensure your complete satisfaction with the results.
+We communicate openly about what post-construction cleaning does and doesn't include. For example, we clean construction dust but don't remove paint splatters (that's the contractor's responsibility) or deep-clean carpets (a separate specialty service). By setting clear expectations upfront, you know exactly what you're getting before we start.
 
 ## Protecting Your Investment
 
@@ -389,7 +389,7 @@ After completing the cleaning, we do a detailed walkthrough together. We want yo
 
 Post-Construction Cleaning requires specialized skills that not every cleaning service possesses. Our team has extensive experience with renovation cleanups throughout Miami-Dade and Broward County, from condo renovations in Brickell to whole-house remodels in Coral Gables.
 
-We're fully insured with coverage specifically designed for post-construction work. This protects your investment and gives you confidence that we stand behind our service completely.
+We're licensed, bonded and insured, and we walk through the finished space with you before we leave.
 
 Your renovation deserves a proper finishing touch. Let us reveal the beauty of your investment.`,
     focusPoints: [
@@ -423,7 +423,7 @@ Your renovation deserves a proper finishing touch. Let us reveal the beauty of y
         "New cabinets and drawers are full of sawdust or debris.",
         "You need the space finalized for furniture delivery or photography."
       ],
-      footer: "Still unsure if we cover a specific area? Go through the comprehensive checklist below to see exactly what we touch!"
+      footer: "Still unsure if we cover a specific area? Go through the full checklist below to see exactly what we touch!"
     },
     iconName: 'Hammer',
     benefits: ["Fine Dust Removal", "Inside Cabinets & Drawers", "Interior Windows & Sills"],
@@ -509,7 +509,7 @@ Your renovation deserves a proper finishing touch. Let us reveal the beauty of y
     id: 'vacation-rental',
     title: "Vacation Rental Cleaning",
     slug: "vacation-rental-cleaning-airbnb",
-    shortDescription: "Seamless turnovers for high-performing hosts. We ensure your property is hotel-ready for every single guest check-in.",
+    shortDescription: "Reliable turnovers for busy hosts: fresh linens, clean bathrooms and a guest-ready reset between stays.",
     fullDescription: `In the competitive Miami short-term rental market, cleanliness is the single biggest factor in your guest ratings. Our Vacation Rental service is not just a cleaning—it's a "hospitality turnover." We act as your eyes and ears on the ground, staging your property for maximum visual impact and ensuring that every guest feels they're the first person to stay there. We help hosts maintain their reputation with consistent, reliable quality on every turnover.
 
 ## Built for Airbnb, VRBO, and Short-Term Rental Hosts
@@ -520,7 +520,7 @@ We've cleaned hundreds of vacation rentals across Miami Beach, Brickell, Wynwood
 
 ## Complete Transparency in Our Service
 
-You'll always know exactly what we do during each turnover. Our comprehensive checklist (detailed below) covers every room and every task, from stripping beds to restocking toiletries. You can review this list before your first booking to ensure it matches your property's specific needs.
+You'll always know exactly what we do during each turnover. Our detailed checklist (detailed below) covers every room and every task, from stripping beds to restocking toiletries. You can review this list before your first booking to ensure it matches your property's specific needs.
 
 After each cleaning, we send you a completion notification so you know the property is ready. If you use a property management platform that integrates with scheduling tools, we can coordinate timing to minimize gaps between guest stays.
 
@@ -575,7 +575,7 @@ Whether you manage one unit or a portfolio of properties, we bring the same leve
       },
       {
         title: "Sanitization Focus",
-        description: "Priority disinfection of high-touch points to ensure guest safety and peace of mind.",
+        description: "Priority disinfection of high-touch points: switches, handles, remotes and faucets.",
         iconName: 'Sparkles'
       }
     ],
@@ -588,7 +588,7 @@ Whether you manage one unit or a portfolio of properties, we bring the same leve
         "You require notification of any issues or damages left by previous guests.",
         "You are looking to maintain or achieve 5-star cleanliness ratings."
       ],
-      footer: "Need to know if we handle laundry or specific restocking? Check the comprehensive checklist below for our turnover specifications."
+      footer: "Need to know if we handle laundry or specific restocking? Check the full checklist below for our turnover specifications."
     },
     iconName: 'Key',
     benefits: ["Linen Turnover & Staging", "Visual Verification Photos", "Damage Reporting"],
@@ -622,7 +622,7 @@ Whether you manage one unit or a portfolio of properties, we bring the same leve
         "Staging: Fluff sofa cushions, arrange throw blankets, straighten decor",
         "Sanitize High-Touch: Disinfect TV remotes, WiFi router, and light switches",
         "Furniture: Dust coffee tables, TV stands, and shelves",
-        "Floors: Vacuum area rugs, sofas (under cushions), and mop floors",
+        "Floors: Vacuum area rugs and mop floors (sofa and upholstery vacuuming on request)",
         "Patio/Entry: Sweep entrance and wipe down outdoor furniture"
       ],
       "Dining Room": [
@@ -648,7 +648,7 @@ Whether you manage one unit or a portfolio of properties, we bring the same leve
     id: 'move-in-out',
     title: "Move-In / Move-Out Cleaning",
     slug: "move-in-out-cleaning",
-    shortDescription: "A comprehensive reset for empty homes. Designed to meet strict property management standards and help you achieve a pristine fresh start for your new residence.",
+    shortDescription: "A complete reset for empty homes, designed to meet strict property-management standards and give you a fresh start in your new residence.",
     fullDescription: `Our Move-In / Move-Out service is our most exhaustive cleaning package, engineered exclusively for empty properties. Whether you're handing the keys back to a landlord, preparing a newly purchased home for your family, or turning over a rental unit between tenants, this service leaves zero trace of the previous occupants. Unlike furnished home cleanings, this service reaches the areas usually blocked by furniture—we focus on "interior" detailing to ensure the property is truly turnkey ready.
 
 ## What Makes Move-In/Move-Out Cleaning Different
@@ -663,7 +663,7 @@ We know this cleaning often ties into important deadlines—lease end dates, clo
 
 Before your cleaning, we'll discuss the property's size, condition, and any specific concerns. We'll give you an honest assessment of how long the job will take and what results you can expect. If the property needs more extensive work than a standard move-in/out clean, we'll tell you upfront rather than surprising you later.
 
-Our comprehensive checklist (below) shows exactly what we include. You'll know what we clean, how we clean it, and what areas receive the most attention. There are no hidden tasks—what we promise is what we deliver.
+Our detailed checklist (below) shows exactly what we include. You'll know what we clean, how we clean it, and what areas receive the most attention. There are no hidden tasks—what we promise is what we deliver.
 
 ## Meeting Property Management Standards
 
@@ -707,7 +707,7 @@ Your new beginning—or your successful property turnover—starts with a truly 
       },
       {
         title: "Full Sanitization",
-        description: "A complete disinfection of all surfaces, switches, and handles to ensure a hygienic environment for the new resident.",
+        description: "Disinfection of surfaces, switches, and handles before the new resident moves in.",
         iconName: 'ShieldCheck'
       },
       {
@@ -725,7 +725,7 @@ Your new beginning—or your successful property turnover—starts with a truly 
         "You are a tenant looking to fulfill your lease's professional cleaning requirements.",
         "You are a landlord or realtor preparing a unit for listing photos."
       ],
-      footer: "Still unsure if we cover a specific area? Go through the comprehensive checklist below to see exactly what we touch!"
+      footer: "Still unsure if we cover a specific area? Go through the full checklist below to see exactly what we touch!"
     },
     iconName: 'Move',
     benefits: ["Inside Fridge & Oven", "Inside Cabinets & Drawers", "Interior Windows & Sills"],
@@ -814,11 +814,11 @@ export const LOCATIONS: Location[] = [
     name: "Miami",
     slug: "miami",
     type: "Urban Core",
-    description: "Comprehensive cleaning services for the greater Miami metropolitan area.",
+    description: "House cleaning services for the greater Miami metropolitan area.",
     tagline: "Premium house cleaning for Miami's diverse neighborhoods—from downtown high-rises to suburban family homes.",
     detailedContent: `Experience the pinnacle of urban living with Metla House Cleaning, the premier choice for residential cleaning throughout Greater Miami. Born from our roots as frustrated property managers who demanded perfection, we bring a hospitality-grade attention to detail that generic maid services simply cannot match.
 
-Miami isn't one neighborhood—it's a tapestry of distinct communities, each with unique housing styles and cleaning challenges. From the sleek high-rises of Downtown and Edgewater to the family homes of Kendall and Pinecrest, from the artistic lofts of Wynwood to the waterfront estates of Key Biscayne, we've cleaned them all. We understand that a 1950s Coral Gables estate needs different care than a brand-new Brickell condo.
+Miami isn't one neighborhood—it's a mix of distinct communities, each with unique housing styles and cleaning challenges. From the sleek high-rises of Downtown and Edgewater to the family homes of Kendall and Pinecrest, from the artistic lofts of Wynwood to the waterfront estates of Key Biscayne, we've cleaned them all. We understand that a 1950s Coral Gables estate needs different care than a brand-new Brickell condo.
 
 Our Miami-based team knows this city intimately. We understand the humidity that causes buildup in closets and bathrooms. We know how construction dust from Miami's constant growth infiltrates even well-sealed homes. We're familiar with the salt air that drifts blocks inland. And we appreciate that Miami residents—whether busy professionals, active retirees, or growing families—expect their homes to be clean, healthy, and ready for whatever the Magic City throws at them.
 
@@ -879,8 +879,8 @@ Whether you need recurring maintenance to keep pace with Miami's rapid lifestyle
     slug: "brickell",
     type: "Urban Core",
     description: "Serving the Manhattan of the South with high-efficiency condo cleaning.",
-    tagline: "Keeping Brickell high-rises pristine—where busy professionals come home to perfection.",
-    detailedContent: `Elevate your high-rise lifestyle with Metla House Cleaning, the authority on luxury condo cleaning in Brickell. Living in Miami's Financial District offers unparalleled energy—world-class dining at Brickell City Centre, morning runs along The Underline, and stunning bay views from your 40th-floor balcony. But maintaining a pristine condo amidst the bustle requires more than a standard cleaning service.
+    tagline: "Detailed condo cleaning for Brickell high-rises and the busy professionals who live in them.",
+    detailedContent: `Metla House Cleaning knows luxury condo cleaning in Brickell. Living in Miami's Financial District comes with plenty of energy—world-class dining at Brickell City Centre, morning runs along The Underline, and stunning bay views from your 40th-floor balcony. But keeping a condo spotless amid the bustle takes more than a standard cleaning service.
 
 As former property managers who serviced luxury vacation rentals in this very neighborhood, we understand what it takes to keep a Brickell residence at five-star standards. We know the concierge at your building. We understand the freight elevator schedules. We're familiar with the specific requirements of major condo associations from Icon Brickell to Brickell Heights.
 
@@ -989,7 +989,7 @@ Whether you're in a bayfront mansion in South Grove, a family home near Ransom E
       },
       {
         title: "Eco-Friendly Requirements",
-        description: "Grove residents care about environmental impact. We use green, biodegradable products safe for families, pets, and the local ecosystem."
+        description: "Grove residents care about environmental impact. Eco-friendly, biodegradable supplies are available on request when you book."
       }
     ],
     propertyManagerContent: "Managing luxury rentals in the Grove? From bayfront estates to Park Grove condos, we handle turnover cleaning with the attention to detail that discerning guests expect. We understand the Grove's character and ensure your property reflects its unique charm."
@@ -1070,7 +1070,7 @@ We understand that maintaining a home in buildings like the St. Regis, Oceana Ba
 
 Our vetted, professional team provides discreet, reliable, and meticulous housekeeping. We're familiar with the building protocols, security requirements, and scheduling expectations of Bal Harbour's most prestigious addresses. We combat the salt spray from Haulover Inlet while protecting your investment in designer surfaces and luxury appliances.
 
-Whether you're a full-time resident, a seasonal snowbird who needs your residence fresh upon arrival, or an investor maintaining a rental property, Metla delivers the elevated standard of service that Bal Harbour residents expect. Privacy, perfection, and professionalism—that's the Metla promise.`,
+Whether you're a full-time resident, a seasonal snowbird who needs your residence fresh upon arrival, or an investor maintaining a rental property, Metla brings the discreet, detailed service that Bal Harbour residents expect, with privacy and professionalism on every visit.`,
     keywords: ["Luxury maid service Bal Harbour", "House cleaning Bal Harbour", "Condo cleaning Bal Harbour"],
     popularServiceIds: ["deep", "standard", "move-in-out"],
     housingTypes: [
@@ -1108,7 +1108,7 @@ Whether you're a full-time resident, a seasonal snowbird who needs your residenc
       },
       {
         title: "Seasonal Residence Preparation",
-        description: "Many Bal Harbour residents are seasonal. We provide pre-arrival deep cleans and maintenance to ensure your home is perfect when you arrive."
+        description: "Many Bal Harbour residents are seasonal. We provide pre-arrival deep cleans and maintenance so your home is fresh and ready when you arrive."
       }
     ],
     propertyManagerContent: "Managing luxury rentals in Bal Harbour? We handle the white-glove service that high-net-worth guests expect. Discreet, professional, and thorough—we maintain your property's five-star standards between guests."
@@ -1125,7 +1125,7 @@ Living in Sunny Isles means enjoying breathtaking ocean views from floor-to-ceil
 
 Our team specializes in maintaining high-end condos along this prestigious corridor. We understand the building access protocols, the expectations of sophisticated residents, and the care required for luxury finishes. From weekly maintenance to seasonal deep cleans for snowbirds, we deliver consistent excellence.
 
-Whether you're a full-time resident enjoying the Sunny Isles lifestyle, a seasonal visitor who needs your unit fresh upon arrival, or an investor maintaining a rental property, Metla is the partner you can trust. We protect your investment while ensuring your oceanfront home remains a pristine sanctuary.`,
+Whether you're a full-time resident enjoying the Sunny Isles lifestyle, a seasonal visitor who needs your unit fresh upon arrival, or an investor maintaining a rental property, Metla is the partner you can trust. We look after your oceanfront home so it is fresh and welcoming whenever you walk in.`,
     keywords: ["Condo cleaning Sunny Isles", "Maid service Sunny Isles", "Luxury cleaning Sunny Isles Beach"],
     popularServiceIds: ["deep", "vacation-rental", "standard"],
     housingTypes: [
@@ -1179,7 +1179,7 @@ Whether you're a full-time resident enjoying the Sunny Isles lifestyle, a season
 
 Aventura offers a unique blend of high-rise sophistication and family-friendly living. Whether you're in one of the iconic towers like Williams Island or Porto Vita, a spacious condo overlooking the Intracoastal, or a family home near Founders Park, your property represents a significant investment that deserves professional care.
 
-We started Metla because we were tired of "good enough" cleaning services, and we know Aventura residents demand more. Our team specializes in comprehensive residential cleaning using professional-grade equipment to tackle the challenges of South Florida living—from humidity affecting your lanai to dust settling on high ceilings.
+We started Metla because we were tired of "good enough" cleaning services, and we know Aventura residents demand more. Our team specializes in thorough residential cleaning using professional-grade equipment to tackle the challenges of South Florida living—from humidity affecting your lanai to dust settling on high ceilings.
 
 Aventura families are busy. Between school drop-offs, mall trips, and days at Tidal Cove, the last thing you need is housekeeping stress. Let Metla handle the cleaning so you have more time to enjoy everything Aventura offers—from the Arts Center to championship golf to world-class dining.`,
     keywords: ["Luxury cleaning services Aventura", "High rise cleaning Aventura", "House cleaning Aventura", "Maid service Aventura"],
@@ -1218,7 +1218,7 @@ Aventura families are busy. Between school drop-offs, mall trips, and days at Ti
       },
       {
         title: "Family-Friendly Approach",
-        description: "Many Aventura homes have children and pets. We use safe, non-toxic products and pay attention to play areas and pet zones."
+        description: "Many Aventura homes have children and pets. We pay attention to play areas and pet zones, and eco-friendly supplies are available on request."
       },
       {
         title: "Humidity Control",
@@ -1233,7 +1233,7 @@ Aventura families are busy. Between school drop-offs, mall trips, and days at Ti
     type: "Gold Coast",
     description: "Premium housekeeping for Las Olas Isles and Victoria Park estates.",
     tagline: "Cleaning the Venice of America—where waterfront living meets boating lifestyle.",
-    detailedContent: `Navigate your way to a cleaner home with Metla House Cleaning, the premier choice for housekeeping in Fort Lauderdale. In the "Venice of America," where life revolves around the water—from the bustle of Las Olas Boulevard to the serenity of the Intracoastal Waterway—maintaining a pristine home is essential.
+    detailedContent: `Navigate your way to a cleaner home with Metla House Cleaning, the premier choice for housekeeping in Fort Lauderdale. In the "Venice of America," where life revolves around the water—from the bustle of Las Olas Boulevard to the serenity of the Intracoastal Waterway—keeping a clean home matters.
 
 Fort Lauderdale's waterfront lifestyle is unlike anywhere else in South Florida. Hundreds of miles of canals, yacht-filled marinas, and homes with private docks create a unique living environment. But waterfront living comes with challenges: marine elements tracked inside, humidity from constant water exposure, and salt air that affects every surface.
 
@@ -1297,7 +1297,7 @@ Whether you own a modern estate in Las Olas Isles, a historic bungalow in Victor
 
 Whether you live in a historic beach cottage near the Hollywood Beach Broadwalk, a modern condo in one of the new oceanfront towers, or a family home near ArtsPark at Young Circle, our team provides the reliable, thorough cleaning you've been searching for.
 
-Born from our experience managing luxury vacation rentals, we are experts at handling the sand, salt, and turnover needs unique to Hollywood's coastal properties. The Broadwalk lifestyle means sandy feet and beach gear—we know how to keep your home pristine despite the beach being steps away.
+Born from our experience managing luxury vacation rentals, we are experts at handling the sand, salt, and turnover needs unique to Hollywood's coastal properties. The Broadwalk lifestyle means sandy feet and beach gear—we know how to keep your home clean with the beach steps away.
 
 From deep cleaning services to recurring maintenance, Metla is dedicated to building personal relationships with our clients. We serve the diverse neighborhoods of Hollywood—from Downtown's artistic energy to the quiet streets of Emerald Hills to the oceanfront living of Hollywood Beach. Experience a home that feels like a vacation, every day.`,
     keywords: ["Cleaning services Hollywood FL", "House cleaning Hollywood FL", "Maid service Hollywood Florida"],
@@ -1463,7 +1463,7 @@ Whether you're enjoying a day fishing off the pier or dining at the new restaura
     type: "Gold Coast",
     description: "Vacation rental specialists for this seaside community.",
     tagline: "Village charm meets beach lifestyle—cleaning the Shore Diving Capital of South Florida.",
-    detailedContent: `Keep your coastal cottage or condo pristine with Metla House Cleaning, the trusted name in Lauderdale-By-The-Sea. Unlike the high-rise corridors to the north and south, this charming one-square-mile village maintains a low-rise, old-Florida character that residents and visitors treasure.
+    detailedContent: `Keep your coastal cottage or condo clean and fresh with Metla House Cleaning, the trusted name in Lauderdale-By-The-Sea. Unlike the high-rise corridors to the north and south, this charming one-square-mile village maintains a low-rise, old-Florida character that residents and visitors treasure.
 
 In a town known as the "Shore Diving Capital of South Florida," life near Anglin's Fishing Pier involves plenty of sun, sand, and saltwater. The beach is steps from everywhere, and that means sand tracks into every home. Salt air affects every surface. And the steady stream of vacationers means property owners need reliable cleaning service.
 
@@ -1522,7 +1522,7 @@ We cherish the small-town feel of Lauderdale-By-The-Sea and build personal relat
 
 Whether you're browsing treasures on Federal Highway or enjoying the nature trails at John U. Lloyd Beach State Park, your home should be a spotless haven to return to. Dania Beach offers diverse housing—from charming classic bungalows to modern apartments in new developments—and each deserves professional cleaning care.
 
-We founded Metla to provide a level of service that was missing in the market—one based on trust, reliability, and professional excellence. Our team understands the local landscape and tailors our cleaning approach to match your home's needs and your lifestyle.
+We founded Metla to provide a level of service that was missing in the market—one based on trust, reliability, and professional excellence. Our team knows the area and tailors our cleaning approach to match your home's needs and your lifestyle.
 
 Don't let housekeeping keep you from enjoying everything Dania Beach offers—from the beach to the antique shops to the new restaurants at Dania Pointe. Let Metla handle the cleaning while you enjoy Broward's most up-and-coming community.`,
     keywords: ["Cleaning service Dania Beach", "House cleaning Dania Beach", "Maid service Dania Beach"],
@@ -1571,13 +1571,13 @@ Don't let housekeeping keep you from enjoying everything Dania Beach offers—fr
     name: "Coral Gables",
     slug: "coral-gables",
     type: "Suburban",
-    description: "Eco-friendly deep cleaning for historic family estates.",
+    description: "Deep cleaning for historic family estates, with eco-friendly supplies on request.",
     tagline: "Maintaining the charm of 'The City Beautiful'—where Mediterranean elegance meets modern cleanliness.",
     detailedContent: `Maintain the elegance of "The City Beautiful" with Metla House Cleaning, the premier provider of luxury housekeeping in Coral Gables. This isn't a neighborhood of cookie-cutter condos—it's a community of architectural treasures, from Mediterranean Revival masterpieces along Coral Way to the grand estates surrounding The Biltmore Hotel.
 
 Coral Gables homes present unique challenges that require specialized expertise. High ceilings with exposed beams collect dust in hard-to-reach places. Coral stone floors and terrazzo surfaces need proper care to maintain their luster without damage. Historic windows with detailed muntins require careful cleaning. And those beloved banyan trees? They fill gutters and track organic debris that can stain your elegant entryways.
 
-We founded Metla because we were tired of cleaning services that didn't appreciate the difference between a tract home and an architectural gem. Our staff understands the craftsmanship in your 1920s estate or your renovated mid-century modern. We use eco-friendly products that are safe for the families with children and pets that fill Coral Gables neighborhoods—and gentle enough for historic finishes.
+We founded Metla because we were tired of cleaning services that didn't appreciate the difference between a tract home and an architectural gem. Our staff understands the craftsmanship in your 1920s estate or your renovated mid-century modern. We use safe all-purpose products on every clean; eco-friendly supplies and specialized care for historic finishes are available on request.
 
 Whether you're in a waterfront estate in Gables Estates, a family home near the University of Miami, or a townhouse near Shops at Merrick Park, we deliver the white-glove service that The City Beautiful deserves. From recurring maintenance that keeps your home tour-ready to deep cleaning before your next dinner party at the country club, Metla is the trusted choice for discerning Coral Gables homeowners.`,
     keywords: ["Eco friendly cleaning Coral Gables", "House cleaning Coral Gables", "Maid service Coral Gables", "Estate cleaning Miami"],
@@ -1640,9 +1640,9 @@ Whether you're in a waterfront estate in Gables Estates, a family home near the 
 
 Life in Weston revolves around family activities—soccer practices at Weston Regional Park, shopping at Weston Town Center, swim meets at community pools, and barbecues with neighbors. With so much happening, the last thing you need is housekeeping stress.
 
-Our mission is to give you more time for what matters by taking the burden of cleaning off your shoulders. Born from a desire to improve upon "average" service, Metla brings five-star standards to residential cleaning. We ensure your home is a safe, sanitized environment for children and pets—using non-toxic products and paying special attention to play areas, bedrooms, and high-touch surfaces.
+Our mission is to give you more time for what matters by taking the burden of cleaning off your shoulders. Born from a desire to improve upon "average" service, Metla brings five-star standards to residential cleaning. In homes with children and pets we pay special attention to play areas, bedrooms, and high-touch surfaces, and eco-friendly supplies are available on request.
 
-Weston's spacious homes—whether gated estates in Savanna or townhomes near the Everglades—require comprehensive cleaning. From deep vacuuming carpets to sanitizing kitchens after busy family meals, our reliable, background-checked teams provide the peace of mind Weston families deserve.`,
+Weston's spacious homes—whether gated estates in Savanna or townhomes near the Everglades—need thorough cleaning. From deep vacuuming carpets to sanitizing kitchens after busy family meals, our cleaners take care of the work so Weston families can get back to their weekends.`,
     keywords: ["House cleaning Weston", "Maid service Weston", "Cleaning services Weston FL"],
     popularServiceIds: ["standard", "deep", "move-in-out"],
     housingTypes: [
@@ -1671,11 +1671,11 @@ Weston's spacious homes—whether gated estates in Savanna or townhomes near the
     cleaningChallenges: [
       {
         title: "Family-Friendly Products",
-        description: "Weston families have children and pets. We use non-toxic, safe cleaning products throughout your home."
+        description: "Weston families have children and pets. We use safe all-purpose products, and eco-friendly supplies are available on request."
       },
       {
         title: "Large Home Coverage",
-        description: "Weston's spacious homes need comprehensive cleaning. We scale our service to match your property's size."
+        description: "Weston's spacious homes need thorough cleaning. We scale our service to match your property's size."
       },
       {
         title: "Busy Family Schedules",
@@ -1751,7 +1751,7 @@ Whether you need a one-time deep clean before hosting family, regular maintenanc
     type: "Urban Core",
     description: "Local, trusted cleaners for the Island City.",
     tagline: "Celebrating the Island City—inclusive, professional cleaning for our unique community.",
-    detailedContent: `Celebrate the vibrant spirit of the "Island City" with a home that shines, thanks to Metla House Cleaning in Wilton Manors. This isn't just any neighborhood—it's a tight-knit, welcoming community known for its diversity, character, and pride. Your home should be a pristine backdrop for the colorful, active lifestyle that makes Wilton Manors special.
+    detailedContent: `Celebrate the vibrant spirit of the "Island City" with a home that shines, thanks to Metla House Cleaning in Wilton Manors. This isn't just any neighborhood—it's a tight-knit, welcoming community known for its diversity, character, and pride. Your home should be a fresh, clean backdrop for the colorful, active lifestyle that makes Wilton Manors special.
 
 Life on Wilton Drive is social and celebratory. Whether you're hosting friends, preparing for community events, or simply enjoying the charm of your waterfront bungalow, you deserve cleaning service that respects your space, your privacy, and your lifestyle.
 

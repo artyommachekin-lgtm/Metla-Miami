@@ -37,7 +37,7 @@ const StandardCleaningBenefitsPage: React.FC = () => {
         },
         {
             question: "Can I customize my standard cleaning service?",
-            answer: "Yes! While we follow a comprehensive checklist, you can request focus on specific areas or add services like interior windows, laundry, or refrigerator cleaning."
+            answer: "Yes! While we follow a detailed checklist, you can request focus on specific areas or add services like interior windows, laundry, or refrigerator cleaning."
         }
     ];
 
@@ -71,7 +71,7 @@ const StandardCleaningBenefitsPage: React.FC = () => {
                 description="Discover the many benefits of hiring a recurring house cleaning service, from saving time to improving your family's health."
                 slug="benefits-of-regular-cleaning-service"
                 datePublished="2024-01-20"
-                dateModified="2024-01-20"
+                dateModified="2026-11-20"
             />
             <FAQSchema faqs={faqs} />
 
@@ -149,7 +149,7 @@ const StandardCleaningBenefitsPage: React.FC = () => {
                             The right frequency depends on your household:
                         </p>
                         <ul className="text-slate-600 space-y-2 my-4">
-                            <li><strong>Weekly cleaning</strong> is ideal for families with children, pet owners, those who entertain frequently, or anyone who wants a consistently pristine home.</li>
+                            <li><strong>Weekly cleaning</strong> is ideal for families with children, pet owners, those who entertain frequently, or anyone who wants a consistently clean home.</li>
                             <li><strong>Bi-weekly cleaning</strong> works well for single occupants, couples without pets, or those who maintain daily tidying habits.</li>
                         </ul>
                         <p className="text-slate-600 mt-4">

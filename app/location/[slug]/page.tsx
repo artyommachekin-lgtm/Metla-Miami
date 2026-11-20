@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const location = LOCATIONS.find(l => l.slug === slug);
   if (!location) return {};
   const title = `Top-Rated House Cleaning in ${location.name}, Miami | Professional Cleaning Services`;
-  const description = `Professional house cleaning and maid services in ${location.name}, Miami. ${location.description} Insured, background-checked cleaners. Book today!`;
+  const description = `Professional house cleaning and maid services in ${location.name}, Miami. ${location.description} Licensed, bonded and insured.`;
   return {
     title, description,
     alternates: { canonical: `/location/${slug}` },

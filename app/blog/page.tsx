@@ -4,7 +4,7 @@ import { Calendar, Clock, ArrowRight } from 'lucide-react';
 import { BLOG_POSTS } from '@/data/blog-posts';
 
 const pageTitle = 'Cleaning Tips & Guides | Metla House Cleaning Blog';
-const pageDescription = "Expert cleaning tips, guides, and checklists from Miami's trusted house cleaning professionals. Learn how to maintain a pristine home.";
+const pageDescription = "Expert cleaning tips, guides, and checklists from Miami's trusted house cleaning professionals. Learn how to keep a clean home.";
 
 export const metadata: Metadata = {
     title: pageTitle,

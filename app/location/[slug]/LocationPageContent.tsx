@@ -39,8 +39,8 @@ const LocationPageContent: React.FC<{ slug: string }> = ({ slug }) => {
       answer: `Yes, Metla House Cleaning provides full coverage throughout ${location.name} and surrounding areas. Our team knows the area well and can typically accommodate same-week or even same-day appointments depending on availability.`
     },
     {
-      question: `Are your ${location.name} cleaners background checked?`,
-      answer: `Absolutely. Every member of our ${location.name} cleaning team undergoes a thorough background check, is fully insured and bonded, and receives professional training. Your safety and peace of mind are our top priorities.`
+      question: `Is Metla insured for work in ${location.name} homes?`,
+      answer: `Yes. Metla House Cleaning is licensed, bonded and insured, and only 1 in 50 applicants joins our team. Every ${location.name} cleaner follows the same 50-point checklist.`
     },
   ];
 
@@ -121,19 +121,19 @@ const LocationPageContent: React.FC<{ slug: string }> = ({ slug }) => {
                   <div className="p-5 bg-slate-50 rounded-xl">
                     <div className="flex items-center gap-3 mb-2">
                       <Shield className="w-6 h-6 text-teal-600" />
-                      <h3 className="font-bold text-slate-900">Vetted Professionals</h3>
+                      <h3 className="font-bold text-slate-900">Licensed, Bonded and Insured</h3>
                     </div>
                     <p className="text-sm text-slate-600">
-                      Fully insured cleaners who are background-checked and familiar with {location.name} security protocols.
+                      Carefully selected cleaners, familiar with {location.name} building access and security procedures.
                     </p>
                   </div>
                   <div className="p-5 bg-slate-50 rounded-xl">
                     <div className="flex items-center gap-3 mb-2">
                       <Droplets className="w-6 h-6 text-teal-600" />
-                      <h3 className="font-bold text-slate-900">Eco-Friendly Products</h3>
+                      <h3 className="font-bold text-slate-900">Eco-Friendly on Request</h3>
                     </div>
                     <p className="text-sm text-slate-600">
-                      Safe products for homes with pets and children, mindful of {location.name}&apos;s proximity to natural areas.
+                      Safe all-purpose products on every clean; eco-friendly supplies are available on request for homes with pets and children.
                     </p>
                   </div>
                   <div className="p-5 bg-slate-50 rounded-xl">
@@ -142,7 +142,7 @@ const LocationPageContent: React.FC<{ slug: string }> = ({ slug }) => {
                       <h3 className="font-bold text-slate-900">5-Star Service</h3>
                     </div>
                     <p className="text-sm text-slate-600">
-                      Consistent, reliable service with a <Link href="/policies#satisfaction-guarantee" className="text-teal-600 underline hover:text-teal-700">satisfaction guarantee</Link>. Rated 4.9/5 by local clients.
+                      Consistent, reliable service with a <Link href="/policies#satisfaction-commitment" className="text-teal-600 underline hover:text-teal-700">satisfaction commitment</Link>. Rated 4.9/5 by local clients.
                     </p>
                   </div>
                 </div>

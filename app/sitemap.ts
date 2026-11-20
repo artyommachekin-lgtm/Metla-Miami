@@ -3,29 +3,37 @@ import { SERVICES, LOCATIONS } from '@/constants';
 import { BLOG_POSTS } from '@/data/blog-posts';
 import { SITE_CONFIG } from '@/src/config/site-config';
 
+// Real "last modified" dates, kept by hand: change a date only when that page's
+// content changes. (Before 11/20/2026 every page claimed the build time.)
+const CONTENT_UPDATED = '2026-11-20'; // claims and titles fix round, both sites
+const PAGE_UPDATED: Record<string, string> = {
+  '/specials': '2026-11-17',
+};
+const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.baseUrl;
 
   const staticPages: MetadataRoute.Sitemap = [
-    { url: baseUrl, lastModified: new Date(), changeFrequency: 'weekly', priority: 1.0 },
-    { url: `${baseUrl}/about`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/booking`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/faq`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${baseUrl}/policies`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
-    { url: `${baseUrl}/locations`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/house-cleaning`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/same-day-cleaning`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/specials`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.7 },
+    { url: baseUrl, lastModified: updated('/'), changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${baseUrl}/about`, lastModified: updated('/about'), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/booking`, lastModified: updated('/booking'), changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/faq`, lastModified: updated('/faq'), changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/policies`, lastModified: updated('/policies'), changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${baseUrl}/locations`, lastModified: updated('/locations'), changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/house-cleaning`, lastModified: updated('/house-cleaning'), changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/same-day-cleaning`, lastModified: updated('/same-day-cleaning'), changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/specials`, lastModified: updated('/specials'), changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/blog`, lastModified: updated('/blog'), changeFrequency: 'weekly', priority: 0.7 },
   ];
 
   const servicePages = SERVICES.map((s) => ({
-    url: `${baseUrl}/service/${s.slug}`, lastModified: new Date(),
+    url: `${baseUrl}/service/${s.slug}`, lastModified: updated(`/service/${s.slug}`),
     changeFrequency: 'monthly' as const, priority: 0.8,
   }));
 
   const locationPages = LOCATIONS.map((l) => ({
-    url: `${baseUrl}/location/${l.slug}`, lastModified: new Date(),
+    url: `${baseUrl}/location/${l.slug}`, lastModified: updated(`/location/${l.slug}`),
     changeFrequency: 'monthly' as const, priority: 0.7,
   }));
 

@@ -1,6 +1,7 @@
 import React from 'react';
 import { COMPANY_NAME, PHONE_NUMBER_INTL, COMPANY_EMAIL, COMPANY_ADDRESS, BUSINESS_HOURS } from '@/constants';
 import { Location } from '@/types';
+import { SITE_CONFIG } from '@/src/config/site-config';
 
 interface LocalBusinessSchemaProps {
     location: Location;
@@ -54,7 +55,9 @@ const LocalBusinessSchema: React.FC<LocalBusinessSchemaProps> = ({ location }) =
             "closes": BUSINESS_HOURS.close.replace(' PM', ':00')
         },
         "sameAs": [
-            "https://metlahousecleaningmiami.com"
+            "https://metlahousecleaningmiami.com",
+            SITE_CONFIG.socialProfiles.facebook,
+            SITE_CONFIG.socialProfiles.instagram,
         ],
         "parentOrganization": {
             "@type": "Organization",
@@ -78,7 +81,7 @@ const LocalBusinessSchema: React.FC<LocalBusinessSchemaProps> = ({ location }) =
                     "itemOffered": {
                         "@type": "Service",
                         "name": "Deep Cleaning",
-                        "description": "Comprehensive deep cleaning service"
+                        "description": "Detailed deep cleaning service"
                     }
                 },
                 {

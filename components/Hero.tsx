@@ -34,7 +34,7 @@ const Hero: React.FC = () => {
             https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=20&w=1200&fm=webp&auto=format&fit=crop 1200w
           "
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 800px, 1200px"
-          alt="Pristine Living Room"
+          alt="Bright, clean living room"
           className="absolute inset-0 w-full h-full object-cover opacity-40"
           loading="eager"
           fetchPriority="high"
@@ -53,12 +53,12 @@ const Hero: React.FC = () => {
           </div>
 
           <h1 className="text-5xl md:text-7xl font-serif font-medium leading-tight mb-6">
-            Restoring the <span className="text-teal-400 italic">Pristine</span> Condition of Your Home.
+            Restoring the <span className="text-teal-400 italic">Fresh</span> Condition of Your Home.
           </h1>
 
           <p className="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed">
             Metla House Cleaning brings San Diego&apos;s most trusted 50-point cleaning protocol to the Miami Gold Coast.
-            Fully vetted, insured, and detail-obsessed.
+            Licensed, bonded, insured and detail-obsessed.
           </p>
 
           {/* CTA buttons - use inline style for reliable CLS fix (Tailwind CDN doesn't support arbitrary values) */}
@@ -90,10 +90,8 @@ const Hero: React.FC = () => {
               4.9/5 Rating
             </span>
             <span className="w-1 h-1 bg-slate-600 rounded-full"></span>
-            <span>Licensed & Bonded</span>
-            <span className="w-1 h-1 bg-slate-600 rounded-full"></span>
-            <span>Background Checked</span>
-          </div>
+            <span>Licensed, Bonded and Insured</span>
+                      </div>
         </div>
       </div>
     </div>

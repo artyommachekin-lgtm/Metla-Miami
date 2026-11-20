@@ -132,11 +132,11 @@ const MoveOutChecklistPage: React.FC = () => {
     return (
         <div className="bg-white min-h-screen">
             <ArticleSchema
-                title="Complete Move-Out Cleaning Checklist: Get Your Deposit Back"
-                description="A comprehensive move-out cleaning checklist to ensure you get your full security deposit back. Room-by-room guide with professional tips."
+                title="Move-Out Cleaning Checklist: Maximize Your Chances of Getting Your Deposit Back"
+                description="A room-by-room move-out cleaning checklist with professional tips to maximize your chances of getting your security deposit back."
                 slug="move-out-cleaning-checklist"
                 datePublished="2024-01-10"
-                dateModified="2024-01-10"
+                dateModified="2026-11-20"
             />
             <HowToSchema
                 name="How to Clean Your Apartment Before Moving Out"
@@ -179,10 +179,10 @@ const MoveOutChecklistPage: React.FC = () => {
                             </span>
                         </div>
                         <h1 className="text-3xl md:text-5xl font-serif font-bold mb-4">
-                            Complete Move-Out Cleaning Checklist: Get Your Deposit Back
+                            Move-Out Cleaning Checklist: Maximize Your Chances of Getting Your Deposit Back
                         </h1>
                         <p className="text-xl text-slate-300 mb-4">
-                            Moving out of your Miami rental? Use this comprehensive checklist to ensure you get your full security deposit returned.
+                            Moving out of your Miami rental? Use this room-by-room checklist to maximize your chances of getting your security deposit back.
                         </p>
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
@@ -199,10 +199,10 @@ const MoveOutChecklistPage: React.FC = () => {
 
                         {/* Introduction */}
                         <p className="text-xl text-slate-600 leading-relaxed">
-                            Moving is stressful enough without worrying about your security deposit. In Miami's competitive rental market, deposits often equal one to two months' rent—money you'll want back. The key to getting your full deposit returned? A thorough move-out cleaning that leaves your unit in pristine condition.
+                            Moving is stressful enough without worrying about your security deposit. In Miami's competitive rental market, deposits often equal one to two months' rent—money you'll want back. The best way to improve your chances of a full refund? A thorough move-out cleaning that leaves the unit spotless for the landlord's inspection.
                         </p>
                         <p className="text-slate-600 mt-4">
-                            This comprehensive checklist covers every area your landlord will inspect. Whether you're DIY cleaning or hiring professionals, use this guide to ensure nothing is missed.
+                            This checklist covers every area your landlord will inspect. Whether you're DIY cleaning or hiring professionals, use this guide to ensure nothing is missed.
                         </p>
 
                         {/* Quick Stats */}
@@ -310,7 +310,7 @@ const MoveOutChecklistPage: React.FC = () => {
 
                         {/* Pro Tips */}
                         <h2 className="text-2xl font-serif font-bold text-slate-900 mt-10 mb-4">
-                            Pro Tips for Getting Your Deposit Back
+                            Pro Tips to Maximize Your Chances of Getting Your Deposit Back
                         </h2>
                         <ul className="text-slate-600 space-y-3 my-4">
                             <li className="flex items-start gap-2">

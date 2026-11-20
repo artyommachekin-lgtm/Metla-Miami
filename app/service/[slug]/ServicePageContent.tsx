@@ -14,15 +14,15 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
   'standard-cleaning': [
     { question: 'What is included in a standard house cleaning?', answer: 'Our standard cleaning includes dusting all surfaces, vacuuming and mopping floors, cleaning bathrooms (toilet, sink, shower/tub, mirrors), kitchen cleaning (counters, stovetop, sink, exterior of appliances), and general tidying. We follow a 50-point checklist to ensure consistent results.' },
     { question: 'How often should I schedule standard cleaning?', answer: 'Most clients choose weekly or bi-weekly cleanings to maintain their home. Weekly service is ideal for busy households, families with children or pets, while bi-weekly works well for smaller homes or individuals. We recommend starting with bi-weekly and adjusting based on your needs.' },
-    { question: 'Do I need to be home during the cleaning?', answer: 'No, many of our clients provide a key, code, or smart lock access. All our cleaners are background-checked, insured, and bonded for your peace of mind. We will coordinate secure access arrangements during scheduling.' },
+    { question: 'Do I need to be home during the cleaning?', answer: 'No, many of our clients provide a key, code, or smart lock access. Metla is licensed, bonded and insured. We will coordinate secure access arrangements during scheduling.' },
   ],
   'deep-cleaning-miami': [
-    { question: 'What is the difference between deep cleaning and regular cleaning?', answer: 'Deep cleaning is more intensive and thorough than regular cleaning. It includes everything in a standard clean plus: cleaning inside appliances (oven, refrigerator, microwave), washing baseboards and door frames, cleaning inside cabinets, sanitizing light switches and fixtures, and addressing built-up grime in corners and hard-to-reach areas.' },
+    { question: 'What is the difference between deep cleaning and regular cleaning?', answer: 'Deep cleaning is more intensive and thorough than regular cleaning. It includes everything in a standard clean plus: washing baseboards and door frames, dusting ceiling fans, light fixtures and blinds, wiping cabinet fronts and window sills, sanitizing light switches, and addressing built-up grime in bathrooms and corners. Inside the oven, fridge and cabinets is available as an add-on.' },
     { question: 'How long does a deep cleaning take?', answer: 'A typical deep cleaning takes 4-8 hours depending on your home\'s size and condition. A 2-bedroom home usually takes 4-5 hours, while larger homes or those that haven\'t been deep cleaned recently may take 6-8 hours.' },
     { question: 'How often should I get a deep cleaning?', answer: 'We recommend deep cleaning every 3-6 months, or before starting a recurring cleaning service. Seasonal deep cleans (spring and fall) help maintain a healthy home environment throughout the year.' },
   ],
   'post-construction-cleaning-miami': [
-    { question: 'What does post-construction cleaning include?', answer: 'Post-construction cleaning removes all construction debris, fine dust from every surface, sticker residue from windows and fixtures, paint splatters, and sanitizes the entire space. We clean inside new cabinets and closets, wipe down all fixtures, and make your renovated space move-in ready.' },
+    { question: 'What does post-construction cleaning include?', answer: 'Post-construction cleaning removes all construction debris, fine dust from every surface, sticker residue from windows and fixtures, and sanitizes the entire space. We clean inside new cabinets and closets, wipe down all fixtures, and make your renovated space move-in ready.' },
     { question: 'When should I schedule post-construction cleaning?', answer: 'Schedule the cleaning after all construction work is complete, fixtures are installed, and contractors have finished their rough cleaning. We recommend waiting 24-48 hours after final construction to allow any remaining dust to settle.' },
     { question: 'Is post-construction cleaning safe for new surfaces?', answer: 'Yes, we use appropriate cleaning methods and products for new materials including hardwood floors, granite countertops, stainless steel appliances, and painted surfaces. Our team is trained in proper techniques to protect your investment.' },
   ],
@@ -33,7 +33,7 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
   ],
   'move-in-out-cleaning': [
     { question: 'What areas are covered in move-in/move-out cleaning?', answer: 'This exhaustive cleaning covers every inch of an empty property: inside all cabinets, closets, and drawers; inside all appliances (oven, refrigerator, dishwasher); bathrooms sanitized top to bottom; light fixtures cleaned; baseboards and door frames; and all floors deep cleaned.' },
-    { question: 'Can move-out cleaning help get my deposit back?', answer: 'Yes! A professional move-out cleaning significantly increases your chances of getting your full security deposit returned. We meet or exceed property management cleaning standards and can provide a cleaning receipt for documentation.' },
+    { question: 'Can move-out cleaning help get my deposit back?', answer: 'It can help. A professional move-out cleaning is designed to meet property-management standards and can maximize your chances of getting your security deposit back. We can provide a cleaning receipt for your records.' },
     { question: 'Should I clean before or after movers?', answer: 'For move-out: Schedule cleaning after all belongings are removed for the most thorough results. For move-in: Clean before your furniture arrives so we can reach all areas and you can move into a fresh, sanitized home.' },
   ],
 };
@@ -67,7 +67,7 @@ const ServicePageContent: React.FC<{ slug: string }> = ({ slug }) => {
             <p className="text-slate-700">
               <strong>{service.title}</strong> is a professional cleaning service that {service.shortDescription.toLowerCase()}
               {service.id === 'standard' && ' This recurring service maintains your home\'s cleanliness on a weekly or bi-weekly schedule, covering all essential surfaces, bathrooms, kitchen, and living areas.'}
-              {service.id === 'deep' && ' Unlike regular cleaning, deep cleaning addresses hidden grime, sanitizes inside appliances, cleans baseboards and light fixtures, and resets your home to pristine condition\u2014recommended every 3-6 months or before starting recurring service.'}
+              {service.id === 'deep' && ' Unlike regular cleaning, deep cleaning addresses built-up grime, cleans baseboards, ceiling fans and light fixtures, and resets your home to a clean baseline\u2014recommended every 3-6 months or before starting recurring service.'}
               {service.id === 'post-construction' && ' Specialized for newly renovated spaces, this service safely removes fine construction dust, cleans inside new cabinets, removes manufacturer labels, and makes your space move-in ready.'}
               {service.id === 'vacation-rental' && ' Designed for Airbnb/VRBO hosts, this rapid turnover service ensures your property is guest-ready with hotel-style staging, fresh linens, and damage reporting between stays.'}
               {service.id === 'move-in-out' && ' This exhaustive cleaning for empty properties reaches inside every cabinet, drawer, and appliance\u2014meeting strict property management standards for lease turnovers or new home preparation.'}
@@ -76,7 +76,25 @@ const ServicePageContent: React.FC<{ slug: string }> = ({ slug }) => {
 
           <div className="prose prose-lg max-w-none text-slate-600">
             <h2 className="text-3xl font-serif text-slate-900 mb-6">Service Overview</h2>
-            <p className="text-lg leading-relaxed mb-8 whitespace-pre-line">{service.fullDescription}</p>
+            <div className="mb-8">
+              {service.fullDescription.split('\n\n').map((block, idx) => {
+                const trimmed = block.trim();
+                if (!trimmed) return null;
+                if (trimmed.startsWith('## ')) {
+                  return (<h3 key={idx} className="text-2xl font-serif font-bold text-slate-900 mt-10 mb-4">{trimmed.replace('## ', '')}</h3>);
+                }
+                const parts = trimmed.split(/(\*\*[^*]+\*\*)/g);
+                return (
+                  <p key={idx} className="text-lg leading-relaxed mb-4 whitespace-pre-line">
+                    {parts.map((part, pIdx) =>
+                      part.startsWith('**') && part.endsWith('**')
+                        ? <strong key={pIdx}>{part.slice(2, -2)}</strong>
+                        : part
+                    )}
+                  </p>
+                );
+              })}
+            </div>
 
             {service.focusPoints && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
@@ -123,7 +141,7 @@ const ServicePageContent: React.FC<{ slug: string }> = ({ slug }) => {
 
             {service.checklist ? (
               <div className="mb-12">
-                <h3 className="text-2xl font-bold mb-8 text-slate-900">Comprehensive Checklist</h3>
+                <h3 className="text-2xl font-bold mb-8 text-slate-900">Full Checklist</h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   {Object.entries(service.checklist).map(([room, items]) => (
                     <div key={room} className="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow">

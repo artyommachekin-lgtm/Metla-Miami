@@ -162,7 +162,7 @@ export default function PoliciesPage() {
             </section>
 
             {/* Guarantee & Satisfaction */}
-            <section id="satisfaction-guarantee">
+            <section id="satisfaction-commitment">
               <h2 className="text-2xl font-serif font-bold text-slate-900 border-b border-slate-200 pb-2 mb-6">Satisfaction Commitment</h2>
 
               <div className="mb-6 bg-teal-50 border border-teal-100 p-6 rounded-lg">
