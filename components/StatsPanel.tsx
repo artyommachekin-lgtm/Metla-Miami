@@ -33,7 +33,7 @@ const StatsPanel: React.FC = () => {
               <span className="text-4xl font-light font-serif">1000+</span>
             </div>
             <p className="text-sm uppercase tracking-widest text-gray-300 font-semibold">Recurring Clients</p>
-            <p className="text-xs text-gray-300 mt-1">Trusted since 2023</p>
+            <p className="text-xs text-gray-300 mt-1">Trusted since 2022</p>
           </div>
 
           {/* Stat 3 */}

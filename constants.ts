@@ -36,7 +36,7 @@ Before your first appointment, we'll discuss your specific needs and any areas t
 
 ## Our Commitment to Transparency
 
-We know that inviting someone into your home requires trust. That's why we're upfront about our process from the very beginning. Metla is licensed, bonded and insured, and every cleaner has been trained in our proprietary 50-point cleaning protocol.
+We know that inviting someone into your home requires trust. That's why we're upfront about our process from the very beginning. Metla is licensed, bonded and insured, and every cleaner follows our tested cleaning checklists.
 
 You'll receive a confirmation before each visit with your assigned cleaner's name and expected arrival time. After the cleaning, we provide a summary of the work completed and invite your feedback. If something doesn't meet your expectations, simply let us know within 24 hours and we'll make it right—that's our satisfaction commitment.
 

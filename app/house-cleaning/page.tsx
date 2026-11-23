@@ -130,15 +130,7 @@ export default function HouseCleaningPage() {
                             <ul className="space-y-3 text-slate-700">
                                 <li className="flex items-start gap-2">
                                     <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
-                                    <span><strong>78% of homeowners</strong> report feeling less stressed in a clean home <em>(American Cleaning Institute)</em></span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                    <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
                                     <span>Indoor air can be <strong>2-5 times more polluted</strong> than outdoor air <em>(EPA)</em></span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                    <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
-                                    <span>Professional cleaning reduces allergens by <strong>up to 60%</strong> <em>(AAFA)</em></span>
                                 </li>
                                 <li className="flex items-start gap-2">
                                     <CheckCircle className="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5" />
@@ -404,10 +396,10 @@ export default function HouseCleaningPage() {
                                 Trained Cleaning Professionals
                             </h3>
                             <p className="text-slate-600 leading-relaxed mb-6">
-                                Every Metla cleaner is trained in our proprietary methods and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in South Florida.
+                                Every Metla cleaner follows our tested cleaning checklists and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in South Florida.
                             </p>
                             <p className="text-slate-600 leading-relaxed">
-                                We also invest in ongoing training, ensuring our team stays current with the latest cleaning techniques, products, and equipment. Specialized care for marble, natural stone and hardwood is available on request; let us know when you book.
+                                The same checklists apply on every visit, whichever cleaner comes. Specialized care for marble, natural stone and hardwood is available on request; let us know when you book.
                             </p>
                         </div>
                     </div>

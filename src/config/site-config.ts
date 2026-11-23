@@ -55,7 +55,7 @@ export const SITE_CONFIG = {
         enabled: true,
         originCity: "Miami",
         originDescription: "Founded by frustrated property managers who demanded perfection",
-        expansionNarrative: "3+ years of trusted cleaning excellence serving Miami's diverse neighborhoods.",
+        expansionNarrative: "Trusted cleaning since 2022 serving Miami's diverse neighborhoods.",
     },
     baseUrl: "https://metlahousecleaningmiami.com",
     bookingLink: "/booking",
@@ -68,9 +68,9 @@ export const SITE_CONFIG = {
         instagram: "https://www.instagram.com/metlahousecleaning",
     },
     social: {
-        ogImage: "/images/logo512.png",
-        ogImageWidth: 512,
-        ogImageHeight: 512,
+        ogImage: "/images/share-card-miami.jpg",
+        ogImageWidth: 1200,
+        ogImageHeight: 630,
         logoUrl: "/images/logo.png",
     },
     seo: {
@@ -92,7 +92,7 @@ export const SITE_CONFIG = {
             ratingValue: "4.9",
             ratingCount: "150",
         },
-        foundingDate: "2023",
+        foundingDate: "2022",
         employeeCount: { min: 5, max: 15 },
     },
     businessHours: {
