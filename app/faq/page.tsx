@@ -63,7 +63,7 @@ const faqs = [
         questions: [
             {
                 question: 'Are your cleaners insured?',
-                answer: 'Yes. Metla House Cleaning is licensed, bonded and insured. We hire only 1 in 50 applicants, and every cleaner is interviewed before joining.',
+                answer: 'Yes. Metla House Cleaning is licensed, bonded and insured. Only 1 in 50 applicants joins our team, and every technician is interviewed before joining.',
             },
             {
                 question: 'Do I need to be home during the cleaning?',

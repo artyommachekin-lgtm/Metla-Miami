@@ -71,7 +71,7 @@ export default function BookingContent() {
               </div>
               <div className="flex items-center space-x-2 text-slate-700">
                 <Star className="w-5 h-5 text-blue-500 fill-current" />
-                <span className="font-medium">1 in 50 Applicants Hired</span>
+                <span className="font-medium">1 in 50 Applicants Selected</span>
               </div>
             </div>
           </div>

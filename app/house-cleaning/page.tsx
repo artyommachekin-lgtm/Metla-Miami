@@ -33,7 +33,7 @@ const faqs: FAQItem[] = [
     },
     {
         question: "Are your house cleaners insured?",
-        answer: "Yes. Metla House Cleaning is licensed, bonded and insured. We hire only 1 in 50 applicants, and every cleaner is interviewed before joining."
+        answer: "Yes. Metla House Cleaning is licensed, bonded and insured. Only 1 in 50 applicants joins our team, and every technician is interviewed before joining."
     },
     {
         question: "Do I need to be home during the cleaning?",
@@ -396,7 +396,7 @@ export default function HouseCleaningPage() {
                                 Carefully Selected Cleaning Professionals
                             </h3>
                             <p className="text-slate-600 leading-relaxed mb-6">
-                                Every Metla cleaner follows our tested cleaning checklists and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in South Florida.
+                                Every Metla cleaner follows our tested cleaning checklists and customer service standards. We work with cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in South Florida.
                             </p>
                             <p className="text-slate-600 leading-relaxed">
                                 The same checklists apply on every visit, whichever cleaner comes. Specialized care for marble, natural stone and hardwood is available on request; let us know when you book.
