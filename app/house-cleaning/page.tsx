@@ -393,7 +393,7 @@ export default function HouseCleaningPage() {
                             </p>
 
                             <h3 className="text-2xl font-serif font-bold text-slate-900 mb-4">
-                                Trained Cleaning Professionals
+                                Carefully Selected Cleaning Professionals
                             </h3>
                             <p className="text-slate-600 leading-relaxed mb-6">
                                 Every Metla cleaner follows our tested cleaning checklists and customer service standards. We don&apos;t just hire cleaners—we develop cleaning professionals who take pride in their craft. Our rigorous selection process means you&apos;re getting the top 2% of cleaning talent in South Florida.

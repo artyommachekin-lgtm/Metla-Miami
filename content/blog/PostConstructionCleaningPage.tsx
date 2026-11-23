@@ -228,7 +228,7 @@ const PostConstructionCleaningPage: React.FC = () => {
                                 <Shield className="w-6 h-6 text-teal-600 flex-shrink-0 mt-1" />
                                 <div>
                                     <h4 className="font-bold text-slate-900">Surface Protection</h4>
-                                    <p className="text-slate-600 text-sm">Trained cleaners know which products are safe for new finishes, avoiding damage to fresh paint, sealers, and surfaces.</p>
+                                    <p className="text-slate-600 text-sm">Our cleaners follow our tested cleaning checklists and use products safe for new finishes, to avoid damage to fresh paint, sealers, and surfaces.</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-3 p-4 bg-teal-50 rounded-lg">
@@ -284,7 +284,7 @@ const PostConstructionCleaningPage: React.FC = () => {
                             <Hammer className="w-12 h-12 mx-auto mb-4 opacity-80" />
                             <h3 className="text-2xl font-bold mb-3">Just Finished Renovating?</h3>
                             <p className="text-orange-100 mb-6">
-                                Let our post-construction specialists handle the cleanup. Professional equipment, trained crews, and quality results.
+                                Let our post-construction specialists handle the cleanup. Professional equipment and tested cleaning checklists.
                             </p>
                             <Link
                                 href="/service/post-construction-cleaning-miami"

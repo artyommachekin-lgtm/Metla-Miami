@@ -30,7 +30,7 @@ export const SERVICES: Service[] = [
 
 ## What to Expect From Your Standard Cleaning
 
-When you book a Standard Cleaning with Metla, you're not just getting a surface wipe-down—you're investing in a systematic approach to home maintenance developed over years of serving South Florida homeowners. Our trained cleaning professionals follow a detailed checklist that covers every room in your home, ensuring nothing is overlooked.
+When you book a Standard Cleaning with Metla, you're not just getting a surface wipe-down—you're investing in a systematic approach to home maintenance developed over years of serving South Florida homeowners. Every cleaner follows our tested cleaning checklists, which cover every room in your home, so nothing is overlooked.
 
 Before your first appointment, we'll discuss your specific needs and any areas that require extra attention. We believe in complete transparency: you'll know exactly what's included before we arrive, and our team will walk through the home with you afterward so you can point out anything you'd like touched up.
 
@@ -193,9 +193,9 @@ On the day of your service, our team arrives on time with all necessary supplies
 
 Throughout the cleaning, we're available to answer questions or address concerns. You're welcome to remain home, step out, or work from another room. Many clients use Deep Cleaning days as an opportunity to run errands, returning to a transformed home.
 
-## Our Rigorous Training and Standards
+## Our Standards
 
-Every Metla cleaner has undergone extensive training in our Deep Cleaning protocol. They use safe, proven all-purpose products and know how to clean stainless steel without leaving streaks and remove buildup without damaging finishes. Specialized care for natural stone is available on request.
+Every Metla cleaner follows our tested cleaning checklists for Deep Cleaning. They use safe, proven all-purpose products and know how to clean stainless steel without leaving streaks and remove buildup without damaging finishes. Specialized care for natural stone is available on request.
 
 We're licensed, bonded and insured. When you trust us with your home, you can have confidence that our team is professional, reliable, and committed to excellence.
 
@@ -365,7 +365,7 @@ We communicate openly about what post-construction cleaning does and doesn't inc
 
 ## Protecting Your Investment
 
-Your new countertops, flooring, and fixtures represent a significant investment. We use only non-abrasive techniques and products specifically designed for post-construction cleaning. Our team is trained to identify different materials—natural stone, hardwood, porcelain, stainless steel—and apply appropriate cleaning methods for each.
+Your new countertops, flooring, and fixtures represent a significant investment. We use only non-abrasive techniques and products specifically designed for post-construction cleaning. Every cleaner follows our tested cleaning checklists and matches the cleaning method to each material—natural stone, hardwood, porcelain, stainless steel.
 
 We take inventory of your home's new features before we begin, documenting their condition. If we discover any issues that appear to be contractor-related (scratches, damage, incomplete work), we'll alert you before proceeding. This documentation protects both you and us, ensuring transparency throughout the process.
 

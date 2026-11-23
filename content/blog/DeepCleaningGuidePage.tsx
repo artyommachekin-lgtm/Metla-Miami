@@ -34,7 +34,7 @@ const DeepCleaningGuidePage: React.FC = () => {
         },
         {
             question: "Can I deep clean myself or should I hire professionals?",
-            answer: "DIY deep cleaning is possible with our guide, but professional services offer industrial-grade equipment, eco-friendly products, and trained expertise. For first-time deep cleans or busy schedules, professional service saves significant time."
+            answer: "DIY deep cleaning is possible with our guide, but professional services offer industrial-grade equipment, eco-friendly products, and tested cleaning checklists. For first-time deep cleans or busy schedules, professional service saves significant time."
         }
     ];
 
@@ -261,7 +261,7 @@ const DeepCleaningGuidePage: React.FC = () => {
                         <div className="bg-teal-600 text-white p-8 rounded-xl my-10 text-center">
                             <h3 className="text-2xl font-bold mb-3">Need Professional Deep Cleaning?</h3>
                             <p className="text-teal-100 mb-6">
-                                Let Metla House Cleaning handle your deep cleaning. Our trained professionals use professional-grade products and follow a detailed 50-point checklist.
+                                Let Metla House Cleaning handle your deep cleaning. Our professionals use professional-grade products and follow a detailed 50-point checklist.
                             </p>
                             <Link
                                 href="/service/deep-cleaning-miami"
