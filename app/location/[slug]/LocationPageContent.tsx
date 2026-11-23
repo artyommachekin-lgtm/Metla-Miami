@@ -124,7 +124,7 @@ const LocationPageContent: React.FC<{ slug: string }> = ({ slug }) => {
                       <h3 className="font-bold text-slate-900">Licensed, Bonded and Insured</h3>
                     </div>
                     <p className="text-sm text-slate-600">
-                      Carefully selected cleaners, familiar with {location.name} building access and security procedures.
+                      Metla is licensed, bonded and insured, and our carefully selected cleaners are familiar with {location.name} building access and security procedures.
                     </p>
                   </div>
                   <div className="p-5 bg-slate-50 rounded-xl">

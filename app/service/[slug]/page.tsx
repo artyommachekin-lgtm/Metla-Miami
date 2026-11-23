@@ -6,10 +6,10 @@ import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const SERVICE_META_DESCRIPTIONS: Record<string, string> = {
   'standard-cleaning': 'Weekly or bi-weekly house cleaning in Miami: dusting, floors, bathrooms and kitchen on a 50-point checklist. Licensed, bonded and insured.',
-  'deep-cleaning-miami': 'Deep cleaning in Miami, Brickell and Coral Gables: baseboards, ceiling fans, blinds, cabinet fronts and bathrooms. Inside the oven and fridge as add-ons.',
-  'post-construction-cleaning-miami': 'Post-construction cleaning in Miami: fine dust removal, interior windows and cabinet detailing after a renovation, with methods safe for new finishes.',
-  'vacation-rental-cleaning-airbnb': 'Airbnb and vacation rental turnovers in Miami: same-day turnovers, fresh linens, restocked bathrooms and damage reporting between stays.',
-  'move-in-out-cleaning': 'Move-in and move-out cleaning in Miami: inside cabinets, fridge and oven, interior windows and sanitizing, designed to meet property-manager standards.',
+  'deep-cleaning-miami': 'Deep cleaning in Miami and Coral Gables: baseboards, fans, blinds, cabinet fronts; inside the oven and fridge as add-ons. Licensed, bonded and insured.',
+  'post-construction-cleaning-miami': 'Post-construction cleaning in Miami: fine dust, interior windows, cabinet detailing after renovation, safe for new finishes. Licensed, bonded and insured.',
+  'vacation-rental-cleaning-airbnb': 'Airbnb and vacation rental turnovers in Miami: same-day turnovers, fresh linens, restocked bathrooms, damage reporting. Licensed, bonded and insured.',
+  'move-in-out-cleaning': 'Move-in and move-out cleaning in Miami: inside cabinets, fridge and oven, interior windows, to property-manager standards. Licensed, bonded and insured.',
 };
 
 export function generateStaticParams() {

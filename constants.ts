@@ -540,7 +540,7 @@ We function as your property's first line of defense. During every turnover, our
 
 This isn't just about protecting you financially. It's about maintaining your property's condition over time. Catching issues early (a drip under the bathroom sink, a cracked tile, a malfunctioning lock) prevents small problems from becoming expensive repairs.
 
-We photograph the property during our inspections, giving you a record of its condition after each guest. This documentation has proven invaluable for hosts handling damage disputes.
+We photograph the property during our inspections, giving you a record of its condition after each guest. This documentation has proven invaluable for hosts handling damage disputes. Metla is licensed, bonded and insured while our team is in your rental.
 
 ## Hotel-Style Presentation
 
@@ -679,7 +679,7 @@ Moving is one of life's most stressful experiences. The last thing you need is u
 
 When you book with us, you'll receive confirmation of your appointment and clear communication about arrival time. Our team shows up prepared with all necessary supplies and equipment—you don't need to provide anything.
 
-During the cleaning, we're focused but available. If you need to ask a question or point out a specific concern, we're happy to address it. If you're not on-site, we'll secure the property and let you know when we're finished.
+During the cleaning, we're focused but available. If you need to ask a question or point out a specific concern, we're happy to address it. If you're not on-site, we'll secure the property and let you know when we're finished. Metla is licensed, bonded and insured, whether or not you're there.
 
 After completion, we recommend being present for a final walkthrough if possible. We want you to see the results before we leave and address any concerns on the spot. Your satisfaction with our work is our priority.
 
@@ -1104,7 +1104,7 @@ Whether you're a full-time resident, a seasonal snowbird who needs your residenc
       },
       {
         title: "Building Security Protocols",
-        description: "We're familiar with the security and access requirements of Bal Harbour's prestigious buildings. Vetted, insured, and professional."
+        description: "We're familiar with the security and access requirements of Bal Harbour's prestigious buildings. Licensed, bonded and insured."
       },
       {
         title: "Seasonal Residence Preparation",

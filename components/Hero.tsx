@@ -58,7 +58,7 @@ const Hero: React.FC = () => {
 
           <p className="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed">
             Metla House Cleaning brings San Diego&apos;s most trusted 50-point cleaning protocol to the Miami Gold Coast.
-            Licensed, bonded, insured and detail-obsessed.
+            Licensed, bonded and insured, and detail-obsessed.
           </p>
 
           {/* CTA buttons - use inline style for reliable CLS fix (Tailwind CDN doesn't support arbitrary values) */}

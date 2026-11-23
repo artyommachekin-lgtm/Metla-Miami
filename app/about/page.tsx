@@ -63,7 +63,7 @@ export default function AboutPage() {
                         <span className="block text-teal-600 font-bold tracking-widest uppercase text-sm mb-3">The Metla Difference</span>
                         <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900 mb-6">Hospitality Standards, Personal Care</h2>
                         <p className="text-lg text-slate-600 leading-relaxed">
-                            We traded standard residential kits for professional-grade tools designed to restore high-traffic properties. We replaced vague promises with rigorous, manager-approved checklists. Today, Metla House Cleaning is built on a foundation of trust, reliability, and personal relationships. We don&apos;t just &ldquo;clean houses&rdquo;; we steward sanctuaries.
+                            We traded standard residential kits for professional-grade tools designed to restore high-traffic properties. We replaced vague promises with rigorous, manager-approved checklists. Today, Metla House Cleaning is licensed, bonded and insured, and built on a foundation of trust, reliability, and personal relationships. We don&apos;t just &ldquo;clean houses&rdquo;; we steward sanctuaries.
                         </p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
