@@ -39,6 +39,8 @@ export interface Location {
   }[];
   propertyManagerContent?: string;
   zipCodes?: string[];
+  /** Neighbouring areas listed under "We Also Serve Nearby Areas" (pages without it keep the default list). */
+  nearbySlugs?: string[];
 }
 
 export interface Testimonial {

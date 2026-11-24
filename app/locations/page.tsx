@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { MapPin, ArrowRight } from 'lucide-react';
-import { LOCATIONS } from '@/constants';
+import { LOCATIONS, FOCUS_AREA_SLUGS } from '@/constants';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = 'Service Areas | Metla House Cleaning Miami';
@@ -16,9 +16,13 @@ export const metadata: Metadata = {
 };
 
 export default function LocationsPage() {
-    // Group locations by type
-    const locationsByType: Record<string, typeof LOCATIONS> = {};
+    // The nine focus areas first (LOCATIONS-PLAN.md order), then every other area grouped by type
+    const focusAreas = FOCUS_AREA_SLUGS
+        .map(slug => LOCATIONS.find(l => l.slug === slug))
+        .filter((l): l is (typeof LOCATIONS)[number] => !!l);
+    const locationsByType: Record<string, typeof LOCATIONS> = { 'Our Focus Areas': focusAreas };
     for (const loc of LOCATIONS) {
+        if ((FOCUS_AREA_SLUGS as readonly string[]).includes(loc.slug)) continue;
         const type = loc.type || 'Other';
         if (!locationsByType[type]) {
             locationsByType[type] = [];

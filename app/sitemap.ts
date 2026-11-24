@@ -8,6 +8,17 @@ import { SITE_CONFIG } from '@/src/config/site-config';
 const CONTENT_UPDATED = '2026-11-20'; // claims and titles fix round, both sites
 const PAGE_UPDATED: Record<string, string> = {
   '/specials': '2026-11-17',
+  // 11/24/2026 focus-area round
+  '/locations': '2026-11-24',
+  '/location/pembroke-pines': '2026-11-24',
+  '/location/miramar': '2026-11-24',
+  '/location/cooper-city': '2026-11-24',
+  '/location/davie': '2026-11-24',
+  '/location/plantation': '2026-11-24',
+  '/location/sunrise': '2026-11-24',
+  '/location/weston': '2026-11-24',
+  '/location/miami-lakes': '2026-11-24',
+  '/location/doral': '2026-11-24',
 };
 const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
 
