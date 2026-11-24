@@ -1641,15 +1641,15 @@ Whether you're in a waterfront estate in Gables Estates, a family home near the 
     tagline: "Master-planned living, kept clean week to week.",
     detailedContent: `Metla provides house cleaning in Weston, the master-planned city at the western edge of Broward County, where neighborhoods back onto the Everglades. We clean single-family homes, gated-community estates, townhomes and condos here, mostly on recurring schedules, along with deep cleans and move-in and move-out cleans.
 
-Weston was planned from the start, and it shows. Neighborhoods such as Savanna, Weston Hills, The Ridges, Country Isles and Tequesta Point were laid out around lakes, parks and walking paths, with Bonaventure on the northern side holding some of the area's older homes and condos. Weston Town Center and Weston Regional Park are the community's gathering places. Interstate 75 runs along the eastern side, with Sunrise to the north, Davie and Southwest Ranches to the east, and Pembroke Pines to the southeast. ZIP codes 33326, 33327, 33331 and 33332 cover the city.
+Weston was planned from the start, and it shows. Neighborhoods such as Savanna, Weston Hills, The Ridges and Country Isles were laid out around lakes, parks and walking paths, with Bonaventure on the northern side holding some of the area's older homes and condos. Weston Town Center and Weston Regional Park are the community's gathering places. Sunrise lies to the north, Davie and Southwest Ranches to the east across Interstate 75, and Pembroke Pines to the south. ZIP codes 33326, 33327, 33331 and 33332 cover the city.
 
-Homes in Weston tend to be large and busy, built for families, with open kitchens, several bathrooms, tile floors in the living areas and pools out back. That means more surface to cover and a steady flow of footprints, sand and water from the patio. Being this close to the Everglades also means humid air most of the year, so mildew returns to shower grout and caulk, closets can feel damp in the summer, and dust collects on air-conditioning vents and ceiling fans.
+Many Weston homes are large and busy, built for families, with open kitchens, several bathrooms, tile floors in the living areas and pools out back. That means more surface to cover and a steady flow of footprints, sand and water from the patio. South Florida's humid air is part of life here most of the year, so mildew returns to shower grout and caulk, closets can feel damp in the summer, and dust collects on air-conditioning vents and ceiling fans.
 
-Our standard visit is built for that. We dust reachable surfaces, wipe the kitchen counters, the outside of the appliances and the microwave inside and out, clean every bathroom from the toilet to the shower glass, make the beds, empty the trash, and vacuum and mop each floor. Bigger homes get more time on the visit, not a lighter clean. A deep clean adds baseboards, door frames, ceiling fans, light fixtures, blinds, window sills and cabinet fronts, plus soap scum and buildup in tubs and showers. Inside the oven, the fridge and the cabinets, and interior windows, are add-ons you can choose when booking.
+Our standard visit is built for that. We dust reachable surfaces, wipe the kitchen counters, the outside of the appliances and the microwave inside and out, clean every bathroom from the toilet to the shower glass, make the beds, empty the trash, and vacuum and mop each floor. We allocate the time your home needs. A deep clean adds baseboards, door frames, ceiling fans, light fixtures, blinds, window sills and cabinet fronts, plus soap scum and buildup in tubs and showers. Inside the oven, the fridge and the cabinets, and interior windows, are add-ons you can choose when booking.
 
 Gated communities have their own entry rules. Leave your gate and access instructions on your booking and we follow them on every visit. If you are selling or moving, a move-in or move-out clean adds appliance and cabinet interiors and interior windows to the full deep-clean list, following what agents and landlords check.
 
-Family calendars in Weston are full, so the cleaning has to fit around them. A recurring visit on the same weekday resets the house before the weekend, and you can add a deep clean before the winter holidays or a birthday party at home. During the summer rainy season, when the windows stay shut and the air conditioning runs all day, weekly or every-other-week visits keep dust and mildew from building up. You can move, pause or change visits whenever your schedule changes.
+When family calendars are full of school runs, practices and weekend games, the cleaning has to fit around them. A recurring visit on the same weekday resets the house before the weekend, and you can add a deep clean before the winter holidays or a birthday party at home. During the summer rainy season, when the windows stay shut and the air conditioning runs all day, weekly or every-other-week visits keep dust and mildew from building up. You can move, pause or change visits whenever your schedule changes.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists and bring their own supplies and professional-grade vacuums. Most Weston homes are cleaned by one or two cleaners, we try to send the same cleaner each time, subject to availability, and eco-friendly supplies are available on request for homes with children and pets.`,
     keywords: ["House cleaning Weston", "Maid service Weston", "Cleaning services Weston FL", "Weston deep cleaning", "Weston gated community cleaning"],
@@ -1662,7 +1662,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     cleaningChallenges: [
       {
         title: "Large Family Homes",
-        description: "Several bathrooms, open kitchens and big tile floors take time. Bigger homes get more time on the visit, not a lighter clean."
+        description: "Several bathrooms, open kitchens and big tile floors are a lot to cover. We allocate the time your home needs, so nothing is skipped."
       },
       {
         title: "Pool and Patio Traffic",
@@ -1685,7 +1685,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     type: "Suburban",
     description: "Recurring, deep and move-out cleaning for Pembroke Pines houses, townhomes and condos.",
     tagline: "Reliable cleaning for one of Broward's largest cities.",
-    detailedContent: `Metla provides house cleaning in Pembroke Pines for the single-family homes, townhomes and condos that fill one of Broward County's largest cities. Most of our Pembroke Pines work is recurring cleaning every week, every two weeks or once a month, along with deep cleans before family visits and move-in and move-out cleans when a home is sold or a lease ends.
+    detailedContent: `Metla provides house cleaning in Pembroke Pines for the single-family homes, townhomes and condos that fill one of Broward County's largest cities. We clean here on recurring schedules every week, every two weeks or once a month, along with deep cleans before family visits and move-in and move-out cleans when a home is sold or a lease ends.
 
 Pembroke Pines stretches a long way from east to west. The eastern side, closer to Hollywood, has the city's older streets and smaller homes, while the west, out past Interstate 75 toward the Everglades, filled in with planned communities such as Silver Lakes, Chapel Trail, Pembroke Falls and Grand Palms. Century Village is here too, a large community for residents 55 and over. The city shares borders with Miramar to the south and Davie and Cooper City to the north, and its ZIP codes run from 33024 to 33029.
 
@@ -1716,7 +1716,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
       },
       {
         title: "Pet Hair",
-        description: "Many Pembroke Pines homes have dogs or cats. We vacuum floors and rugs around pet beds on every visit; upholstery vacuuming is available on request."
+        description: "If you have dogs or cats, we vacuum floors and rugs around pet beds on every visit; upholstery vacuuming is available on request."
       },
       {
         title: "East and West Side Homes",
@@ -1845,13 +1845,13 @@ Whether you're a regular at Funky Buddha Brewery, hosting dinners featuring your
     tagline: "From historic east Miramar to the newest western communities.",
     detailedContent: `Metla provides house cleaning in Miramar, the Broward County city that runs along the Miami-Dade line just south of Pembroke Pines. We clean single-family homes, townhomes and condos here on a recurring schedule, and we handle one-time deep cleans and move-in and move-out cleans when a home changes hands.
 
-Miramar was founded in the mid-1950s, and the city still has two distinct halves. East Miramar, closer to Hollywood and Miami Gardens, holds the original neighborhoods of modest single-family homes, many of them updated over the decades. West Miramar, out toward Interstate 75 and beyond, grew much later and is made up of planned communities such as Silver Shores, Monarch Lakes and Sunset Lakes, with newer houses and townhomes set around lakes. Miramar Regional Park and the city's town center, with city hall, the cultural center and the library, sit in between. ZIP codes 33023, 33025, 33027 and 33029 cover most homes.
+Miramar was founded in the mid-1950s, and the city still has two distinct halves. East Miramar, closer to Hollywood and Miami Gardens, holds the original neighborhoods of modest single-family homes, many of them updated over the decades. West Miramar, out toward Interstate 75 and beyond, grew much later and is made up of planned communities such as Silver Shores, Monarch Lakes and Sunset Lakes, with newer houses and townhomes set around lakes. Miramar Regional Park and the city's town center, with city hall, the cultural center and the library, serve both halves. ZIP codes 33023, 33025, 33027 and 33029 cover most homes.
 
 The two halves need slightly different cleaning. Older east-side homes tend to have terrazzo or original tile, smaller bathrooms and kitchens that have been remodeled once or twice. Newer west-side homes are larger, with open kitchens, stainless appliances and big expanses of porcelain tile that show every streak. Both deal with the same South Florida humidity, which leaves mildew in shower grout, a film on bathroom mirrors and dust on air-conditioning vents.
 
 A standard visit covers the whole home: reachable surfaces dusted, kitchen counters and appliance exteriors wiped, the microwave cleaned inside and out, bathrooms scrubbed from toilet to tub, beds made, trash emptied, and every floor vacuumed and then mopped. A deep clean adds the slower detail work, including baseboards, ceiling fans, light fixtures, blinds, window sills, door frames and cabinet fronts, along with the buildup in showers. Inside the oven, inside the fridge, cabinet interiors and interior windows can be added to either visit.
 
-Miramar is a city of families and commuters, and many households book a recurring visit on the same weekday so the house is reset before the weekend. If you are moving, a move-out clean adds appliance and cabinet interiors and interior windows to the deep-clean list, built around what landlords and agents inspect.
+If you commute, you can book a recurring visit on the same weekday so the house is reset before the weekend, and move it when a holiday or a trip gets in the way. If you are moving, a move-out clean adds appliance and cabinet interiors and interior windows to the deep-clean list, built around what landlords and agents inspect.
 
 Choosing how often to book depends on the household. Homes with children, pets or a pool usually look their best with a weekly visit, while couples and smaller households often find every two weeks is enough to keep the kitchen and bathrooms in order. You can start with a deep clean to reset the home and then switch to a recurring schedule, which is usually the easiest way to keep a Miramar house on track. Your notes on entry, pets and rooms to skip stay on file, so each visit starts the same way, and you can change the schedule whenever your routine changes.
 
@@ -1878,7 +1878,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
       },
       {
         title: "Commuter Schedules",
-        description: "Many Miramar households are away all day. Leave entry instructions on your booking and we clean while you are at work."
+        description: "Away all day? Leave entry instructions on your booking and we clean while you are at work."
       }
     ],
     propertyManagerContent: "Managing rentals in Miramar? We clean houses, townhomes and condos between tenants across 33023, 33025, 33027 and 33029. Send us the move-out date and we schedule the clean before the walk-through."
@@ -1889,11 +1889,11 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     type: "Suburban",
     description: "House cleaning for Cooper City's single-family homes and quiet gated communities.",
     tagline: "Someplace special, kept clean.",
-    detailedContent: `Metla provides house cleaning in Cooper City, the small, mostly residential city in southwest Broward County that calls itself "Someplace Special." Nearly every home here is a single-family house, and most of our Cooper City work is recurring cleaning for families, plus deep cleans before the holidays and move-out cleans when a house is sold.
+    detailedContent: `Metla provides house cleaning in Cooper City, the small, mostly residential city in southwest Broward County that calls itself "Someplace Special." Most homes here are single-family houses, and most of our Cooper City work is recurring cleaning for families, plus deep cleans before the holidays and move-out cleans when a house is sold.
 
-Cooper City sits between Davie to the north and east, Pembroke Pines to the south, and Southwest Ranches to the west. Its ZIP codes are mainly 33026, 33328 and 33330. The city is known for quiet streets, well-kept yards and family life built around schools and parks, with Brian Piccolo Sports Park drawing ball games and weekend practices from across the area. Neighborhoods range from older subdivisions in the eastern part of the city to gated communities such as Embassy Lakes and the newer homes of Monterra on the west side.
+Cooper City sits between Davie to the north, Pembroke Pines to the south, and Southwest Ranches to the west. Its ZIP codes are mainly 33026, 33328 and 33330. The city is known for quiet streets, well-kept yards and family life built around schools and parks, with Brian Piccolo Sports Park drawing ball games and weekend practices from across the area. Neighborhoods range from older subdivisions in the eastern part of the city to gated communities such as Embassy Lakes and the newer homes of Monterra on the west side.
 
-Family homes here are busy homes. Kitchens get used three times a day, bathrooms are shared by kids, and backpacks, cleats and pool towels come through the door every afternoon. Many houses have tile throughout the main living areas and carpet in the bedrooms, and both collect sand and grass from the yard. South Florida humidity adds its own work: mildew in shower grout, a film on bathroom glass, and dust that collects on air-conditioning vents and ceiling fans.
+Family homes here are busy homes. Kitchens see daily use from breakfast to late-night snacks, bathrooms are shared by kids, and backpacks, cleats and pool towels come through the door every afternoon. Many houses have tile throughout the main living areas and carpet in the bedrooms, and both collect sand and grass from the yard. South Florida humidity adds its own work: mildew in shower grout, a film on bathroom glass, and dust that collects on air-conditioning vents and ceiling fans.
 
 Our standard visit takes care of the rooms you use every day. We dust reachable surfaces, wipe kitchen counters and appliance fronts, clean the microwave inside and out, scrub each bathroom, make the beds, empty the trash, and vacuum and mop the floors, carpets included. A deep clean adds the parts that build up slowly: baseboards, door frames, ceiling fan blades, light fixtures, blinds, window sills and cabinet fronts, plus soap scum in tubs and showers. Inside the oven, the fridge and the cabinets, and interior windows, are add-ons you can choose when booking.
 
@@ -1912,7 +1912,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     cleaningChallenges: [
       {
         title: "Busy Family Kitchens",
-        description: "Kitchens that cook three meals a day need counters, appliance fronts and the microwave cleaned every visit, with floors mopped last."
+        description: "Busy family kitchens need counters, appliance fronts and the microwave cleaned every visit, with floors mopped last."
       },
       {
         title: "Yard and Pool Traffic",
@@ -1937,15 +1937,15 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     tagline: "From horse country to campus rentals.",
     detailedContent: `Metla provides house cleaning in Davie, the Broward County town known for its horse country, its western heritage and its college campuses. We clean ranch properties, suburban single-family homes, townhomes and apartments here, on a recurring schedule or as one-time deep and move-out cleans.
 
-Davie covers a large area between Plantation to the north, Cooper City and Pembroke Pines to the south, and Southwest Ranches and Weston to the west. Interstate 595, Interstate 75 and Florida's Turnpike all cross the town, and its ZIP codes include 33314, 33324, 33325, 33328, 33330 and 33331. Nova Southeastern University and Broward College's Central Campus sit on the eastern side, the Bergeron Rodeo Grounds keep the western tradition alive, and Tree Tops Park and Flamingo Gardens are local favorites for a weekend outing.
+Davie covers a large area between Plantation and Fort Lauderdale to the north and northeast, Cooper City and Pembroke Pines to the south, and Southwest Ranches and Weston to the west. Interstate 595, Interstate 75 and Florida's Turnpike all cross the town, and its ZIP codes include 33314, 33324, 33325, 33328, 33330 and 33331. Nova Southeastern University and Broward College's Central Campus sit on the eastern side, the Bergeron Rodeo Grounds keep the western tradition alive, and Tree Tops Park and Flamingo Gardens are local favorites for a weekend outing.
 
 That mix makes Davie one of the most varied places we clean. West of the Turnpike, many homes stand on larger lots, some with stables, long driveways and plenty of dust and dirt coming in from outdoors. Closer to the universities, apartments, townhomes and shared rentals turn over with the academic year. In between are suburban neighborhoods of single-family homes built from the 1970s onward, many with tile floors, screened pools and open kitchens.
 
-On every standard visit our technicians dust reachable surfaces, clean the kitchen counters and the outside of the appliances, wipe the microwave inside and out, clean each bathroom from the toilet to the shower, make the beds, empty the trash, and vacuum and mop all floors. On larger properties, the entries, mudrooms and back doors get extra attention, since that is where dirt from the yard and the barn ends up. Nothing we do needs a ladder taller than two steps or moving heavy furniture.
+On every standard visit our technicians dust reachable surfaces, clean the kitchen counters and the outside of the appliances, wipe the microwave inside and out, clean each bathroom from the toilet to the shower, make the beds, empty the trash, and vacuum and mop all floors. On larger properties, the entries, mudrooms and back doors get extra attention, since that is where dirt from the yard and the barn ends up. We do not use ladders taller than two steps or move heavy furniture.
 
 A deep clean adds baseboards, door frames, blinds, window sills, ceiling fans, light fixtures and cabinet fronts, and works on soap scum and mildew in tubs and showers, which South Florida humidity keeps coming back. Inside the oven, inside the fridge, cabinet interiors and interior windows can be added to any visit, and they are part of every move-in and move-out clean, which suits student and family rentals between leases.
 
-Davie's student rentals follow their own rhythm. Leases near the universities tend to follow the academic year, and owners and property managers need several units cleaned in a short window. Tell us the unit list and dates in advance and we plan the visits around them. For family homes, the busy seasons are the winter holidays and the weeks before guests arrive; a deep clean then, followed by recurring visits, keeps the house ready without a last-minute scramble. Ranch owners can ask us to focus on the main house and leave barns, tack rooms and outbuildings off the list.
+Davie's student rentals follow their own rhythm. If you manage several units near the universities, leases can end close together, so send us the unit list, addresses and move-out dates as early as you can and we will line up a move-out clean for each one. Tell us the unit list and dates in advance and we plan the visits around them. For family homes, the busy seasons are the winter holidays and the weeks before guests arrive; a deep clean then, followed by recurring visits, keeps the house ready without a last-minute scramble. On ranch properties we clean the main house; barns, tack rooms and outbuildings are not part of a visit.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists and bring their own supplies and professional-grade vacuums. Most Davie homes are cleaned by one or two cleaners, and you can request the same cleaner on each visit, subject to availability.`,
     keywords: ["House cleaning Davie", "Davie FL house cleaners", "Maid service Davie", "Davie move out cleaning", "Nova Southeastern area rental cleaning"],
@@ -1981,7 +1981,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     type: "Suburban",
     description: "House cleaning for Plantation's tree-lined neighborhoods, Jacaranda homes and townhomes.",
     tagline: "Under the trees, kept clean inside.",
-    detailedContent: `Metla provides house cleaning in Plantation, the leafy central Broward city whose motto is "The Grass is Greener." We clean single-family homes, townhomes and condos here, from recurring visits every week or two to deep cleans and move-in and move-out cleans.
+    detailedContent: `Metla provides house cleaning in Plantation, the leafy central Broward city whose slogan is "The Grass is Greener." We clean single-family homes, townhomes and condos here, from recurring visits every week or two to deep cleans and move-in and move-out cleans.
 
 Plantation was founded in the early 1950s, and its eastern neighborhoods still show it: ranch homes from the 1950s through the 1970s under a heavy tree canopy, many of them on canals. Farther west, Jacaranda adds golf-course homes and townhomes, and Plantation Acres keeps a rural feel with large lots and horse properties. Westfield Broward and the shopping along the central corridor serve the city, and Plantation Heritage Park and Central Park are where families spend their weekends. The city borders Fort Lauderdale to the east, Sunrise and Lauderhill to the north, and Davie to the south, and its ZIP codes include 33313, 33317, 33322, 33324 and 33325.
 
@@ -2029,15 +2029,15 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     tagline: "From the arena to Sawgrass, homes kept fresh.",
     detailedContent: `Metla provides house cleaning in Sunrise, the western Broward city best known for Sawgrass Mills and for the arena where the Florida Panthers play. We clean condos, villas, townhomes and single-family homes here, on recurring schedules and as one-time deep and move-out cleans.
 
-Sunrise began in the early 1960s as a planned community of single-family homes, and the east side of the city still holds those original neighborhoods along with large condominium and 55-and-over communities. The west side, near the Sawgrass Expressway, grew later with gated subdivisions, newer townhomes and apartment communities around the Sawgrass Mills outlet mall and Amerant Bank Arena. Sunrise borders Plantation and Lauderhill to the east and south, Tamarac to the north, and Weston to the southwest, and its ZIP codes include 33313, 33319, 33321, 33322, 33323, 33325 and 33326.
+Sunrise began in the early 1960s as a planned community of single-family homes, and the east side of the city still holds those original neighborhoods along with large condominium and 55-and-over communities. The west side, near the Sawgrass Expressway, grew later with gated subdivisions, newer townhomes and apartment communities around the Sawgrass Mills outlet mall and Amerant Bank Arena. Sunrise borders Plantation to the south, Lauderhill and Tamarac to the east and north, and Weston to the southwest, and its ZIP codes include 33313, 33322, 33323, 33325 and 33351.
 
-Different parts of the city ask for different visits. In the eastern condo and villa communities, homes are often one level, with tile throughout, compact kitchens and bathrooms that need steady attention to stay fresh in the humidity. Residents who prefer help with the heavier tasks, such as bathrooms and floors, often book a visit every two weeks. In western Sunrise, family homes are larger, with open kitchens, more bathrooms and more floor to cover, and pool homes bring in water and debris from the patio.
+Different parts of the city ask for different visits. In the eastern condo and villa communities, homes are often one level, with tile throughout, compact kitchens and bathrooms that need steady attention to stay fresh in the humidity. If you prefer help with the heavier tasks, such as bathrooms and floors, a visit every two weeks works well. In western Sunrise, family homes are larger, with open kitchens, more bathrooms and more floor to cover, and pool homes bring in water and debris from the patio.
 
 On a standard visit we dust reachable surfaces, wipe the kitchen counters, the outside of the appliances and the microwave inside and out, scrub each bathroom, make the beds, empty the trash, and vacuum and mop all floors. A deep clean adds baseboards, door frames, ceiling fans, light fixtures, blinds, window sills and cabinet fronts, plus soap scum and mildew in tubs and showers. Inside the oven, inside the fridge, cabinet interiors and interior windows are add-ons for either visit.
 
 For condo associations and their residents, we follow building rules for parking, gate access and elevators, and you can leave entry instructions on your booking so every visit starts the same way. When a unit or house changes hands, a move-in or move-out clean adds appliance and cabinet interiors and interior windows to the full deep-clean list.
 
-Seasonal residents are part of life in eastern Sunrise. If you spend part of the year up north, we can clean before you arrive so the condo is fresh when you open the door, and again after you leave so it is ready for your return. During the months you are here, a recurring visit every week or two keeps the kitchen, the bathrooms and the floors in order, and we can pause the schedule while you are away and restart it the week you come back. Your access instructions and notes stay on file, so each visit starts the same way.
+If you spend part of the year up north, we can clean before you arrive so the condo is fresh when you open the door, and again after you leave so it is ready for your return. During the months you are here, a recurring visit every week or two keeps the kitchen, the bathrooms and the floors in order, and we can pause the schedule while you are away and restart it the week you come back. Leave a note about the thermostat, the mail or plants you want watered around, and we will work around them. Your access instructions and notes stay on file, so each visit starts the same way.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists, bring their own supplies and professional-grade vacuums, and work in teams of one or two. You can ask for the same cleaner each time, subject to availability, and eco-friendly supplies are available on request.`,
     keywords: ["House cleaning Sunrise FL", "Sunrise house cleaners", "Maid service Sunrise", "Sunrise condo cleaning", "Sawgrass area house cleaning"],
@@ -2045,7 +2045,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     housingTypes: ["Condos", "55+ Community Villas", "Single-Family Homes", "Gated Communities", "Townhomes", "Apartments"],
     landmarks: ["Sawgrass Mills", "Amerant Bank Arena", "Sawgrass Expressway", "Interstate 75"],
     neighborhoods: ["East Sunrise", "Sunrise Lakes", "Sawgrass area", "West Sunrise"],
-    zipCodes: ["33313", "33319", "33321", "33322", "33323", "33325", "33326"],
+    zipCodes: ["33313", "33322", "33323", "33325", "33351"],
     nearbySlugs: ["plantation", "weston", "davie", "fort-lauderdale", "pembroke-pines"],
     cleaningChallenges: [
       {
@@ -2058,7 +2058,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
       },
       {
         title: "Larger West-Side Homes",
-        description: "More bathrooms and more floor mean more to cover. Bigger homes get more time on the visit, not a lighter clean."
+        description: "More bathrooms and more floor mean more to cover. We allocate the time your home needs, so nothing is skipped."
       },
       {
         title: "Humidity",
@@ -2075,7 +2075,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     tagline: "A planned town on the water, kept clean inside.",
     detailedContent: `Metla provides house cleaning in Miami Lakes, the planned town in northwest Miami-Dade County built around a chain of man-made lakes. We clean single-family homes, townhomes and condos here, on recurring schedules and as one-time deep and move-out cleans.
 
-Miami Lakes was developed by the Graham family beginning in the early 1960s, laid out as a complete town with neighborhoods, parks, schools and a walkable town center now known as Main Street. It became an incorporated town in 2000. Homes from the 1960s through the 1980s line the lakes and the curving residential streets, with townhome and condo communities filling in around them. The town is bordered by Hialeah and Hialeah Gardens to the south and west and Miami Gardens to the east, with the Palmetto Expressway and Interstate 75 close by. ZIP codes 33014, 33016 and 33018 cover most homes.
+Miami Lakes was developed by the Graham family beginning in the early 1960s, laid out as a complete town with neighborhoods, parks, schools and a walkable town center now known as Main Street. It became an incorporated town in 2000. Homes from the 1960s through the 1980s line the lakes and the curving residential streets, with townhome and condo communities filling in around them. The town is bordered by Hialeah and Hialeah Gardens to the south and west, Miami Gardens to the east and the Broward County line to the north, with the Palmetto Expressway and Interstate 75 close by. ZIP codes 33014, 33016 and 33018 cover most homes.
 
 Lakes and canals give Miami Lakes its character, and they also add moisture to the air all year. That humidity is behind the mildew in shower grout, the musty smell in closets during the rainy season, and the film that builds on bathroom mirrors and glass. Many older homes have terrazzo or tile floors, original bathrooms that have been updated over the years, and screened patios that bring leaves and debris to the back door.
 
@@ -2083,7 +2083,7 @@ A standard visit covers the whole home: dusting of reachable surfaces, kitchen c
 
 For townhome and condo communities, we follow association rules for parking and access, and you can leave entry instructions on your booking. When a home is sold or a lease ends, a move-in or move-out clean adds appliance and cabinet interiors and interior windows to the deep-clean list, following what landlords and agents check at the walk-through.
 
-Older Miami Lakes homes often hold a lot of furniture, keepsakes and collections gathered over the years. Our cleaners work around what is in the room and clean what can be reached safely, without moving heavy pieces or climbing more than two steps. If you are getting a family home ready to sell or to hand over to the next generation, a deep clean followed by a move-out clean once the furniture is gone covers each stage of the move, and you can tell us which rooms are still in use and which ones are already packed.
+In a furnished home, we clean around what is in the room, and you can point out shelves, collections or fragile pieces you would rather we leave untouched. Our cleaners clean what can be reached safely, without moving heavy pieces or using ladders taller than two steps. If you are getting a family home ready to sell or to hand over to the next generation, a deep clean followed by a move-out clean once the furniture is gone covers each stage of the move, and you can tell us which rooms are still in use and which ones are already packed.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists, bring their own supplies and professional-grade vacuums, and work in teams of one or two. You can ask for the same cleaner on each visit, subject to availability, and eco-friendly supplies are available on request.`,
     keywords: ["House cleaning Miami Lakes", "Miami Lakes house cleaners", "Maid service Miami Lakes", "Miami Lakes deep cleaning", "Miami Lakes move out cleaning"],
@@ -2121,15 +2121,15 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     tagline: "A young city, cleaned on your schedule.",
     detailedContent: `Metla provides house cleaning in Doral, the fast-growing city in western Miami-Dade County next to Miami International Airport. We clean condos, townhomes, apartments and gated single-family homes here, on recurring schedules and as one-time deep and move-out cleans.
 
-Doral incorporated as a city in 2003 and has grown quickly since, with new residential neighborhoods rising next to one of the region's busiest logistics and business districts. Downtown Doral and CityPlace Doral bring shops, restaurants and newer condo and apartment buildings to the center of the city, while gated communities of single-family homes and townhomes fill much of the north and west. The airport sits to the east, Miami Springs and Medley lie to the east and north, Miami Lakes is a short drive north, and Sweetwater is to the south. ZIP codes 33122, 33126, 33166, 33172 and 33178 cover the city.
+Doral incorporated as a city in 2003 and has grown quickly since, with new residential neighborhoods rising next to a large logistics and business district. Downtown Doral and CityPlace Doral bring shops, restaurants and newer condo and apartment buildings to the center of the city, while gated communities of single-family homes and townhomes fill much of the north and west. The airport sits to the east, Miami Springs lies to the east, Medley to the northeast, Miami Lakes is a short drive north, and Sweetwater is to the south. ZIP codes 33122, 33126, 33166, 33172 and 33178 cover the city.
 
 Because so much of Doral is new, many homes have modern finishes: open kitchens with quartz counters and stainless appliances, large porcelain tile floors, glass shower doors and big windows. Those surfaces look sharp when clean and show every smudge, water spot and footprint when they are not. Building activity across the city adds fine dust that settles on sills and dark floors, and the year-round humidity brings mildew back to shower grout and caulk.
 
 A standard visit covers the whole home: dusting of reachable surfaces, kitchen counters and appliance fronts, the microwave inside and out, bathrooms from toilet to shower glass, beds made, trash emptied, and every floor vacuumed and then mopped. A deep clean adds baseboards, door frames, ceiling fans, light fixtures, blinds, window sills and cabinet fronts, along with soap scum and buildup in showers and tubs. Inside the oven, inside the fridge, cabinet interiors and interior windows are add-ons you can choose when booking.
 
-Many Doral residents work long days or travel, so access matters. We follow building and community rules for parking, gates, elevators and key pickup, and you can leave entry instructions on your booking so each visit starts the same way. When a lease ends or a home is sold, a move-in or move-out clean adds appliance and cabinet interiors and interior windows to the deep-clean list.
+If you work long days or travel, access matters, and we plan every visit around how you want us to get in and out of the building. We follow building and community rules for parking, gates, elevators and key pickup, and you can leave entry instructions on your booking so each visit starts the same way. When a lease ends or a home is sold, a move-in or move-out clean adds appliance and cabinet interiors and interior windows to the deep-clean list.
 
-Moving to Doral? A move-in clean before your furniture arrives means you unpack into a clean kitchen and bathrooms, with the inside of the appliances, cabinets and drawers already done. After you settle in, a recurring visit every week or two keeps the quartz, glass and stainless steel looking the way they did on move-in day, and a deep clean once or twice a year handles the baseboards, blinds and fans. Your access notes and preferences stay on file, and you can change the schedule as your routine changes.
+Moving to Doral? A move-in clean before your furniture arrives means you unpack into a clean kitchen and bathrooms, with the inside of the appliances, cabinets and drawers already done. After you settle in, a recurring visit every week or two helps keep the quartz, glass and stainless steel looking their best, and a deep clean once or twice a year handles the baseboards, blinds and fans. Your access notes and preferences stay on file, and you can change the schedule as your routine changes.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists, bring their own supplies and professional-grade vacuums, and work in teams of one or two. We try to send the same cleaner each visit, subject to availability, and eco-friendly supplies are available on request.`,
     keywords: ["House cleaning Doral", "Doral house cleaners", "Maid service Doral FL", "Doral condo cleaning", "Doral move out cleaning"],
