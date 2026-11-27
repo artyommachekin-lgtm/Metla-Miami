@@ -16,7 +16,7 @@ const PAGE_UPDATED: Record<string, string> = {
   '/location/davie': '2026-11-24',
   '/location/plantation': '2026-11-24',
   '/location/sunrise': '2026-11-24',
-  '/location/weston': '2026-11-24',
+  '/location/weston': '2026-11-27',
   '/location/miami-lakes': '2026-11-24',
   '/location/doral': '2026-11-24',
 };

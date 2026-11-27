@@ -1656,7 +1656,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     popularServiceIds: ["standard", "deep", "move-in-out"],
     housingTypes: ["Gated Community Homes", "Single-Family Estates", "Townhouse Communities", "Lakefront Properties", "Master-Planned Development Homes"],
     landmarks: ["Weston Town Center", "Weston Regional Park", "Bonaventure Town Center", "Emerald Estates Park", "Weston Commons"],
-    neighborhoods: ["Savanna", "Weston Hills", "Bonaventure", "The Ridges", "Tequesta Point", "Country Isles"],
+    neighborhoods: ["Savanna", "Weston Hills", "Bonaventure", "The Ridges", "Country Isles"],
     zipCodes: ["33326", "33327", "33331", "33332"],
     nearbySlugs: ["sunrise", "davie", "cooper-city", "plantation", "pembroke-pines", "miramar", "miami-lakes", "doral"],
     cleaningChallenges: [
