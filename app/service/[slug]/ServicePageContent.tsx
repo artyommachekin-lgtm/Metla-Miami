@@ -38,7 +38,7 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
   ],
 };
 
-const ServicePageContent: React.FC<{ slug: string }> = ({ slug }) => {
+const ServicePageContent: React.FC<{ slug: string; recentCleans?: React.ReactNode }> = ({ slug, recentCleans }) => {
   const service = SERVICES.find(s => s.slug === slug);
 
   if (!service) return null;
@@ -173,6 +173,8 @@ const ServicePageContent: React.FC<{ slug: string }> = ({ slug }) => {
                 </ul>
               </div>
             )}
+
+            {recentCleans}
 
             {/* Available Locations Section for Internal Linking */}
             <div className="mt-12 pt-12 border-t border-slate-200">

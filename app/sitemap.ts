@@ -11,15 +11,21 @@ const PAGE_UPDATED: Record<string, string> = {
   '/specials': '2026-11-17',
   // 11/24/2026 focus-area round
   '/locations': '2026-11-30', // 11/30/2026: link to /recent-cleans
-  '/location/pembroke-pines': '2026-11-24',
-  '/location/miramar': '2026-11-24',
-  '/location/cooper-city': '2026-11-24',
-  '/location/davie': '2026-11-24',
-  '/location/plantation': '2026-11-24',
-  '/location/sunrise': '2026-11-24',
-  '/location/weston': '2026-11-27',
-  '/location/miami-lakes': '2026-11-24',
-  '/location/doral': '2026-11-24',
+  // 11/30/2026 Recent Cleans: blocks on the nine focus pages and the five service pages; /locations links to /recent-cleans
+  '/location/pembroke-pines': '2026-11-30',
+  '/location/miramar': '2026-11-30',
+  '/location/cooper-city': '2026-11-30',
+  '/location/davie': '2026-11-30',
+  '/location/plantation': '2026-11-30',
+  '/location/sunrise': '2026-11-30',
+  '/location/weston': '2026-11-30',
+  '/location/miami-lakes': '2026-11-30',
+  '/location/doral': '2026-11-30',
+  '/service/standard-cleaning': '2026-11-30',
+  '/service/deep-cleaning-miami': '2026-11-30',
+  '/service/move-in-out-cleaning': '2026-11-30',
+  '/service/vacation-rental-cleaning-airbnb': '2026-11-30',
+  '/service/post-construction-cleaning-miami': '2026-11-30',
 };
 const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
 

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SERVICES, COMPANY_NAME } from '@/constants';
 import ServicePageContent from './ServicePageContent';
+import RecentCleansServiceBlock from '@/components/RecentCleansServiceBlock';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const SERVICE_META_DESCRIPTIONS: Record<string, string> = {
@@ -34,5 +35,5 @@ export default async function ServiceRoute({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const service = SERVICES.find(s => s.slug === slug);
   if (!service) notFound();
-  return <ServicePageContent slug={slug} />;
+  return <ServicePageContent slug={slug} recentCleans={<RecentCleansServiceBlock serviceSlug={slug} />} />;
 }

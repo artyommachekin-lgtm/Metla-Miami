@@ -19,7 +19,7 @@ import {
 import LocalBusinessSchema from '@/components/LocalBusinessSchema';
 import FAQSchema, { FAQItem } from '@/components/FAQSchema';
 
-const LocationPageContent: React.FC<{ slug: string }> = ({ slug }) => {
+const LocationPageContent: React.FC<{ slug: string; recentCleans?: React.ReactNode }> = ({ slug, recentCleans }) => {
   const location = LOCATIONS.find(l => l.slug === slug);
 
   if (!location) return null;
@@ -294,6 +294,8 @@ const LocationPageContent: React.FC<{ slug: string }> = ({ slug }) => {
           </div>
         </div>
       </section>
+
+      {recentCleans}
 
       {/* Nearby Locations Section for Internal Linking */}
       <section className="py-12 bg-slate-50">

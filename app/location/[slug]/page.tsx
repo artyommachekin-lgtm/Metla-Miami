@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { LOCATIONS, COMPANY_NAME } from '@/constants';
+import { LOCATIONS, COMPANY_NAME, FOCUS_AREA_SLUGS } from '@/constants';
 import LocationPageContent from './LocationPageContent';
+import RecentCleansBlock from '@/components/RecentCleansBlock';
 import { DEFAULT_OG_IMAGES, fitTitle } from '@/utils/seo';
 
 export function generateStaticParams() {
@@ -33,5 +34,12 @@ export default async function LocationRoute({ params }: { params: Promise<{ slug
   const { slug } = await params;
   const location = LOCATIONS.find(l => l.slug === slug);
   if (!location) notFound();
-  return <LocationPageContent slug={slug} />;
+  // Recent Cleans block on the nine focus-area pages only
+  const isFocus = (FOCUS_AREA_SLUGS as readonly string[]).includes(slug);
+  return (
+    <LocationPageContent
+      slug={slug}
+      recentCleans={isFocus ? <RecentCleansBlock areaSlug={slug} areaName={location!.name} /> : null}
+    />
+  );
 }
