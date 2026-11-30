@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { LOCATIONS, SERVICES, COMPANY_NAME, PHONE_NUMBER, COMPANY_EMAIL, COMPANY_ADDRESS, BUSINESS_HOURS } from '@/constants';
+import { isRecentCleansPublic } from '@/data/recent-cleans';
 
 const Footer: React.FC = () => {
   return (
@@ -64,6 +65,9 @@ const Footer: React.FC = () => {
               <li><Link href="/about" className="hover:text-teal-400 transition-colors text-sm">About Us</Link></li>
               <li><Link href="/house-cleaning" className="hover:text-teal-400 transition-colors text-sm">House Cleaning Miami</Link></li>
               <li><Link href="/blog" className="hover:text-teal-400 transition-colors text-sm">Cleaning Tips & Blog</Link></li>
+              {isRecentCleansPublic() && (
+                <li><Link href="/recent-cleans" className="hover:text-teal-400 transition-colors text-sm">Recent Cleans</Link></li>
+              )}
               <li><Link href="/specials" className="hover:text-teal-400 transition-colors text-sm">Current Specials</Link></li>
               <li><Link href="/booking" className="hover:text-teal-400 transition-colors text-sm font-medium text-teal-400">Book Now →</Link></li>
               <li><Link href="/faq" className="hover:text-teal-400 transition-colors text-sm">FAQ</Link></li>

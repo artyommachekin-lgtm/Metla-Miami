@@ -60,6 +60,8 @@ const Breadcrumbs: React.FC = () => {
             breadcrumbItems.push({ label: 'FAQ' });
         } else if (type === 'locations') {
             breadcrumbItems.push({ label: 'Locations' });
+        } else if (type === 'recent-cleans') {
+            breadcrumbItems.push({ label: 'Recent Cleans' });
         }
     }
 

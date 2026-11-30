@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { MapPin, ArrowRight } from 'lucide-react';
 import { LOCATIONS, FOCUS_AREA_SLUGS } from '@/constants';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
+import { isRecentCleansPublic } from '@/data/recent-cleans';
 
 const pageTitle = 'Service Areas | Metla House Cleaning Miami';
 const pageDescription = 'Metla House Cleaning proudly serves Miami-Dade and Broward County. Find professional house cleaning services in your neighborhood.';
@@ -75,6 +76,13 @@ export default function LocationsPage() {
                                 </div>
                             </div>
                         ))}
+                        {isRecentCleansPublic() && (
+                            <p className="text-center mt-4">
+                                <Link href="/recent-cleans" className="inline-flex items-center text-teal-700 font-semibold underline hover:text-teal-900">
+                                    See recent cleans across South Florida <ArrowRight className="ml-1 w-4 h-4" />
+                                </Link>
+                            </p>
+                        )}
                     </div>
                 </div>
             </section>

@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SERVICES, LOCATIONS } from '@/constants';
 import { BLOG_POSTS } from '@/data/blog-posts';
 import { SITE_CONFIG } from '@/src/config/site-config';
+import { isRecentCleansPublic, getRecentCleansLastModified } from '@/data/recent-cleans';
 
 // Real "last modified" dates, kept by hand: change a date only when that page's
 // content changes. (Before 11/20/2026 every page claimed the build time.)
@@ -9,7 +10,7 @@ const CONTENT_UPDATED = '2026-11-20'; // claims and titles fix round, both sites
 const PAGE_UPDATED: Record<string, string> = {
   '/specials': '2026-11-17',
   // 11/24/2026 focus-area round
-  '/locations': '2026-11-24',
+  '/locations': '2026-11-30', // 11/30/2026: link to /recent-cleans
   '/location/pembroke-pines': '2026-11-24',
   '/location/miramar': '2026-11-24',
   '/location/cooper-city': '2026-11-24',
@@ -54,5 +55,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'monthly' as const, priority: 0.6,
   }));
 
-  return [...staticPages, ...servicePages, ...locationPages, ...blogPages];
+  // Only when 8+ jobs are approved (data/recent-cleans.ts safety switch); dated by the newest approval.
+  const recentCleansPages: MetadataRoute.Sitemap = isRecentCleansPublic()
+    ? [{ url: `${baseUrl}/recent-cleans`, lastModified: getRecentCleansLastModified() ?? updated('/recent-cleans'), changeFrequency: 'weekly', priority: 0.7 }]
+    : [];
+
+  return [...staticPages, ...recentCleansPages, ...servicePages, ...locationPages, ...blogPages];
 }
