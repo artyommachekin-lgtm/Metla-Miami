@@ -30,9 +30,12 @@ const LocationPageContent: React.FC<{ slug: string; recentCleans?: React.ReactNo
     : SERVICES.slice(0, 3);
 
   // Location-specific FAQs for rich snippets
-  // One array feeds both the FAQPage data and the visible block. The cost question is held
-  // until prices are confirmed (12/1/2026).
+  // One array feeds both the FAQPage data and the visible block.
   const locationFaqs: FAQItem[] = [
+    {
+      question: `How much does house cleaning cost in ${location.name}?`,
+      answer: `House cleaning prices in ${location.name} vary based on home size and service type. Standard cleaning typically ranges from $120-$300, deep cleaning from $200-$500, and specialized services are quoted based on specific needs. Contact us for a free personalized estimate.`
+    },
     {
       question: `Do you serve all areas of ${location.name}?`,
       answer: `Yes, Metla House Cleaning provides full coverage throughout ${location.name} and surrounding areas. Our team knows the area well and can typically accommodate same-week or even same-day appointments depending on availability.`

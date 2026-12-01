@@ -21,7 +21,7 @@ import FAQSchema, { type FAQItem } from '@/components/FAQSchema';
 const faqs: FAQItem[] = [
     {
         question: "How much does house cleaning cost in Miami?",
-        answer: "House cleaning prices in Miami typically range from $120 to $350 depending on home size, cleaning type, and frequency. Standard maintenance cleaning starts around $120-180 for a 2-bedroom home, while deep cleaning services range from $200-400. Metla House Cleaning provides free quotes tailored to your specific needs."
+        answer: "House cleaning prices in Miami typically range from $120 to $500 depending on home size, cleaning type, and frequency. Standard cleaning runs $120-$300, with most homes between $150 and $250, while deep cleaning services range from $200-$500. Metla House Cleaning provides free quotes tailored to your specific needs."
     },
     {
         question: "What's included in a standard house cleaning?",
@@ -111,8 +111,8 @@ export default function HouseCleaningPage() {
                         <div className="bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg mb-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                <strong>House cleaning in Miami</strong> costs $120-$350 depending on home size and service type.
-                                Standard maintenance cleaning runs $120-180 for a 2-bedroom home, while deep cleaning ranges from $200-400.
+                                <strong>House cleaning in Miami</strong> costs $120-$500 depending on home size and service type.
+                                Standard cleaning runs $120-$300 for most homes, while deep cleaning ranges from $200-$500.
                                 Metla House Cleaning serves Miami-Dade and Broward County and is licensed, bonded and insured.
                             </p>
                         </div>
@@ -173,13 +173,13 @@ export default function HouseCleaningPage() {
                                 <tbody className="divide-y divide-slate-100">
                                     <tr className="hover:bg-slate-50">
                                         <td className="px-6 py-4 font-medium text-slate-900">Standard Cleaning</td>
-                                        <td className="px-6 py-4 text-teal-600 font-bold">$120 - $180</td>
+                                        <td className="px-6 py-4 text-teal-600 font-bold">$120 - $300</td>
                                         <td className="px-6 py-4 text-slate-600">2-3 hours</td>
                                         <td className="px-6 py-4 text-slate-600">Weekly/bi-weekly maintenance</td>
                                     </tr>
                                     <tr className="hover:bg-slate-50">
                                         <td className="px-6 py-4 font-medium text-slate-900">Deep Cleaning</td>
-                                        <td className="px-6 py-4 text-teal-600 font-bold">$200 - $400</td>
+                                        <td className="px-6 py-4 text-teal-600 font-bold">$200 - $500</td>
                                         <td className="px-6 py-4 text-slate-600">4-8 hours</td>
                                         <td className="px-6 py-4 text-slate-600">First-time or quarterly reset</td>
                                     </tr>
@@ -191,13 +191,13 @@ export default function HouseCleaningPage() {
                                     </tr>
                                     <tr className="hover:bg-slate-50">
                                         <td className="px-6 py-4 font-medium text-slate-900">Vacation Rental Turnover</td>
-                                        <td className="px-6 py-4 text-teal-600 font-bold">$100 - $200</td>
+                                        <td className="px-6 py-4 text-teal-600 font-bold">$130 - $250</td>
                                         <td className="px-6 py-4 text-slate-600">2-4 hours</td>
                                         <td className="px-6 py-4 text-slate-600">Airbnb/VRBO between guests</td>
                                     </tr>
                                     <tr className="hover:bg-slate-50">
                                         <td className="px-6 py-4 font-medium text-slate-900">Post-Construction</td>
-                                        <td className="px-6 py-4 text-teal-600 font-bold">$300 - $600</td>
+                                        <td className="px-6 py-4 text-teal-600 font-bold">Custom quote</td>
                                         <td className="px-6 py-4 text-slate-600">6-12 hours</td>
                                         <td className="px-6 py-4 text-slate-600">After renovation/construction</td>
                                     </tr>
@@ -206,7 +206,7 @@ export default function HouseCleaningPage() {
                         </div>
 
                         <p className="text-center text-slate-500 text-sm mt-4">
-                            *Prices based on 2-3 bedroom home. Larger homes and special requests may vary.{' '}
+                            Larger homes and special requests may vary.{' '}
                             <Link href="/booking" className="text-teal-600 hover:underline font-medium">Get a personalized quote &rarr;</Link>
                         </p>
                     </div>

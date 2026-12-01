@@ -21,7 +21,7 @@ const faqs = [
         questions: [
             {
                 question: 'How much does house cleaning cost in Miami?',
-                answer: `House cleaning prices in Miami typically range from $120 to $350 depending on home size, cleaning type, and frequency. Standard maintenance cleaning starts around $120-180 for a 2-bedroom home, while deep cleaning services range from $200-400. We provide free, personalized quotes tailored to your specific needs.`,
+                answer: `House cleaning prices in Miami typically range from $120 to $500 depending on home size, cleaning type, and frequency. Standard cleaning runs $120-$300, with most homes between $150 and $250, while deep cleaning services range from $200-$500. We provide free, personalized quotes tailored to your specific needs.`,
             },
             {
                 question: 'How do I book a cleaning service?',
