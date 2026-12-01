@@ -9,7 +9,7 @@ const pageDescription = SITE_CONFIG.seo.metaDescription;
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
-  openGraph: { images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/' },
+  openGraph: { type: 'website', images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/' },
   twitter: { card: 'summary_large_image', title: pageTitle, description: pageDescription },
 };
 

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'About Us | Metla House Cleaning Miami',
   description: 'How Metla House Cleaning came to Miami: the 50-point checklist from our San Diego team, cleaners chosen 1 in 50, and service built for South Florida homes.',
   alternates: { canonical: '/about' },
-  openGraph: { images: DEFAULT_OG_IMAGES, title: 'About Us | Metla House Cleaning Miami', url: '/about' },
+  openGraph: { type: 'website', images: DEFAULT_OG_IMAGES, title: 'About Us | Metla House Cleaning Miami', url: '/about' },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

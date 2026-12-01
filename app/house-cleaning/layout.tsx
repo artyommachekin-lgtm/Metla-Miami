@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'House Cleaning Services in Miami | Metla House Cleaning',
   description: 'Prices, visit lengths and what each Miami house cleaning service includes, from weekly upkeep to deep cleans and move-outs, on a 50-point checklist.',
   alternates: { canonical: '/house-cleaning' },
-  openGraph: { images: DEFAULT_OG_IMAGES, title: 'House Cleaning Services in Miami | Metla House Cleaning', url: '/house-cleaning' },
+  openGraph: { type: 'website', images: DEFAULT_OG_IMAGES, title: 'House Cleaning Services in Miami | Metla House Cleaning', url: '/house-cleaning' },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

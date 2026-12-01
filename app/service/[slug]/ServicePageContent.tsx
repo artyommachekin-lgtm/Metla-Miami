@@ -7,6 +7,7 @@ import { getIcon } from '@/utils/icons';
 import { Check, ArrowDownCircle, ArrowRight, BookOpen, MapPin } from 'lucide-react';
 import ServiceSchema from '@/components/ServiceSchema';
 import FAQSchema, { FAQItem } from '@/components/FAQSchema';
+import FAQBlock from '@/components/FAQBlock';
 import { BLOG_POSTS } from '@/data/blog-posts';
 
 // Service-specific FAQs for rich snippets
@@ -27,8 +28,8 @@ const SERVICE_FAQS: Record<string, FAQItem[]> = {
     { question: 'Is post-construction cleaning safe for new surfaces?', answer: 'Yes, we use appropriate cleaning methods and products for new materials including hardwood floors, granite countertops, stainless steel appliances, and painted surfaces. Every cleaner follows our tested cleaning checklists, using methods suited to new finishes.' },
   ],
   'vacation-rental-cleaning-airbnb': [
-    { question: 'How quickly can you turn over my vacation rental?', answer: 'Standard turnover cleaning takes 2-4 hours depending on property size. We offer same-day and emergency cleaning for last-minute bookings. Many hosts add us to their Airbnb calendar access so we can coordinate directly with check-out and check-in times.' },
-    { question: 'Do you offer linen service for vacation rentals?', answer: 'Yes, we can strip and remake beds with fresh linens, wash and fold towels, and ensure your rental has hotel-quality presentation. We can work with your existing linens or coordinate with a linen service provider.' },
+    { question: 'How quickly can you turn over my vacation rental?', answer: 'Standard turnover cleaning takes 2-4 hours depending on property size. We offer same-day and emergency cleaning for last-minute bookings, subject to availability. Many hosts add us to their Airbnb calendar access so we can coordinate directly with check-out and check-in times.' },
+    { question: 'Do you offer linen service for vacation rentals?', answer: 'Yes, we can strip and remake beds with fresh linens, wash and fold towels, and ensure your rental has hotel-quality presentation. We can work with your existing linens or coordinate with a linen service provider. Linen service is subject to availability.' },
     { question: 'Will you report any damage or issues found?', answer: 'Absolutely. We document any damage, missing items, or maintenance issues with photos and notify you immediately. This helps protect your property and provides documentation for guest damage claims if needed.' },
   ],
   'move-in-out-cleaning': [
@@ -173,6 +174,9 @@ const ServicePageContent: React.FC<{ slug: string; recentCleans?: React.ReactNod
                 </ul>
               </div>
             )}
+
+            {/* FAQ: the same array as the FAQPage data above, then Recent Cleans (San Diego area-page order) */}
+            <FAQBlock heading={`Frequently Asked Questions about ${service.title}`} faqs={faqs} />
 
             {recentCleans}
 

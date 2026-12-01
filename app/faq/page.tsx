@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     alternates: { canonical: '/faq' },
-    openGraph: { images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/faq' },
+    openGraph: { type: 'website', images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/faq' },
     twitter: { card: 'summary_large_image', title: pageTitle, description: pageDescription },
 };
 

@@ -16,7 +16,7 @@ export function generateMetadata(): Metadata {
     title: pageTitle,
     description: pageDescription,
     alternates: { canonical: '/recent-cleans' },
-    openGraph: { images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/recent-cleans' },
+    openGraph: { type: 'website', images: DEFAULT_OG_IMAGES, title: pageTitle, description: pageDescription, url: '/recent-cleans' },
     twitter: { card: 'summary_large_image', title: pageTitle, description: pageDescription },
   };
 }
