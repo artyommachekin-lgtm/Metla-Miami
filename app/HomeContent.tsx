@@ -207,7 +207,7 @@ const HomeContent: React.FC = () => {
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
         <div className="container mx-auto px-4 text-center relative z-10 text-white">
           <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Ready for a Spotless Home?</h2>
-          <p className="text-xl text-teal-100 mb-10 max-w-2xl mx-auto">Get a price in 60 seconds. No phone call required.</p>
+          <p className="text-xl text-teal-100 mb-10 max-w-2xl mx-auto">Request your quote in 60 seconds. We call you back with your price.</p>
           <Link href="/booking" className="inline-block bg-white text-teal-900 px-10 py-5 rounded-sm font-bold text-lg shadow-2xl hover:bg-slate-100 transition-all transform hover:-translate-y-1">
             Book Now
           </Link>

@@ -55,7 +55,7 @@ export default function BookingContent() {
           <div className="bg-white rounded-xl shadow-md p-8 border border-slate-100">
             <h2 className="text-2xl font-serif font-bold text-slate-900 mb-4">Book Your Professional House Cleaning in Miami</h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              Getting a quote from Metla House Cleaning is simple and takes less than 60 seconds. Our online booking form allows you to describe your cleaning needs, select your preferred date and time, and receive a personalized estimate—all without making a phone call.
+              Requesting a quote from Metla House Cleaning is simple and takes less than 60 seconds. Our online form lets you describe your cleaning needs and choose your preferred date and time. We then call you back with a personalized estimate.
             </p>
             <p className="text-slate-600 leading-relaxed mb-4">
               We provide premium residential cleaning services throughout Miami-Dade and Broward counties, including Brickell, Coral Gables, Miami Beach, Fort Lauderdale, and surrounding areas. Whether you need a one-time deep clean, regular maintenance cleaning, or specialized services like move-in/move-out cleaning, our team is ready to help.

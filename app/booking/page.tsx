@@ -3,7 +3,7 @@ import BookingContent from './BookingContent';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = 'Request a Quote | Metla House Cleaning Miami';
-const pageDescription = 'Get a free quote for professional house cleaning in Miami. Book online in 60 seconds. No phone call required.';
+const pageDescription = 'Request a free quote for professional house cleaning in Miami. The form takes 60 seconds and we call you back with your price.';
 
 export const metadata: Metadata = {
   title: pageTitle,

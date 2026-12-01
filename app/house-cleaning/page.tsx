@@ -479,7 +479,7 @@ export default function HouseCleaningPage() {
                         Ready for a Cleaner Home?
                     </h2>
                     <p className="text-xl text-teal-100 mb-8 max-w-2xl mx-auto">
-                        Join hundreds of Miami families who trust Metla House Cleaning. Get your free quote in 60 seconds.
+                        Join hundreds of Miami families who trust Metla House Cleaning. Request your free quote in 60 seconds.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link
