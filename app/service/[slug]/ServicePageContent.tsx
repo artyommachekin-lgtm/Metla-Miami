@@ -55,7 +55,7 @@ const ServicePageContent: React.FC<{ slug: string; recentCleans?: React.ReactNod
         <div className="container mx-auto px-4 text-center">
           {React.createElement(getIcon(service.iconName), { className: "w-16 h-16 text-teal-400 mx-auto mb-6" })}
           <h1 className="text-4xl md:text-6xl font-serif font-bold mb-4">{service.title}</h1>
-          <p className="text-xl text-slate-300 max-w-2xl mx-auto">{service.shortDescription}</p>
+          <p className="text-xl text-slate-300 max-w-2xl mx-auto">{service.heroIntro ?? service.shortDescription}</p>
         </div>
       </div>
 

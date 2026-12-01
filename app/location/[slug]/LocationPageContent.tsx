@@ -97,9 +97,12 @@ const LocationPageContent: React.FC<{ slug: string; recentCleans?: React.ReactNo
                 <h2 className="text-3xl font-serif font-bold text-slate-900 mb-6">
                   Keeping {location.name} Homes Sparkling
                 </h2>
-                <p className="text-slate-600 leading-relaxed whitespace-pre-line">
-                  {location.detailedContent}
-                </p>
+                {/* One <p> per paragraph (was a single <p> with blank lines); same look: one empty line between paragraphs */}
+                <div className="space-y-[1.625em]">
+                  {location.detailedContent.split(/\n\s*\n/).map((para) => para.trim()).filter(Boolean).map((para, i) => (
+                    <p key={i} className="text-slate-600 leading-relaxed whitespace-pre-line">{para}</p>
+                  ))}
+                </div>
               </div>
 
               {/* Why Trust Us */}

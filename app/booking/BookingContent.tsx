@@ -89,7 +89,7 @@ export default function BookingContent() {
               </div>
               <div>
                 <h3 className="font-bold text-teal-400">Is there a minimum charge?</h3>
-                <p className="text-slate-300 mt-1">Our services start at competitive rates based on your home&apos;s size and needs. We&apos;ll provide transparent pricing with no hidden fees. See our <Link href="/policies" className="text-teal-400 underline hover:text-teal-300">company policies</Link> for details.</p>
+                <p className="text-slate-300 mt-1">There is no fixed minimum. Standard cleanings start at $120, and your price depends on your home&apos;s size and needs. We&apos;ll provide transparent pricing with no hidden fees. See our <Link href="/policies" className="text-teal-400 underline hover:text-teal-300">company policies</Link> for details.</p>
               </div>
             </div>
           </div>

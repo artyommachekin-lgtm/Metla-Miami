@@ -26,6 +26,7 @@ export const SERVICES: Service[] = [
     title: "Standard Cleaning",
     slug: "standard-cleaning",
     shortDescription: "Recurring maintenance to keep your home consistently clean.",
+    heroIntro: "Standard house cleaning in Miami and Broward County: recurring weekly, bi-weekly or monthly visits that keep your home consistently clean.",
     fullDescription: `Our Standard Cleaning is built for the homeowner who wants a consistently clean, calm living space. Designed to keep your home in showroom condition, this service is most effective on a weekly or bi-weekly schedule. We focus on maintaining the baseline of cleanliness and order that busy Miami families deserve.
 
 ## What to Expect From Your Standard Cleaning
@@ -169,6 +170,7 @@ We focus on maintaining the baseline of cleanliness and order:`,
     title: "Deep Cleaning",
     slug: "deep-cleaning-miami",
     shortDescription: "A top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
+    heroIntro: "Deep house cleaning in Miami and Broward County: a top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
     fullDescription: `Our Deep Cleaning is the foundational service for a truly healthy home. Recommended as an initial service for all new clients or as a quarterly refresh, this rigorous detail goes far beyond surface maintenance. We target the "invisible" layer of dirt—the grime that accumulates on baseboards, the dust clinging to ceiling fans, and the residue on cabinet fronts.
 
 ## What Makes Deep Cleaning Different
@@ -349,6 +351,7 @@ We're not here for just one cleaning. We're building lasting relationships with 
     title: "Post-Construction Cleaning",
     slug: "post-construction-cleaning-miami",
     shortDescription: "The final step of your renovation. We remove fine dust and construction residue to reveal the true beauty of your new investment.",
+    heroIntro: "Post-construction cleaning in Miami and Broward County: the final step of your renovation. We remove fine dust and construction residue to reveal the true beauty of your new investment.",
     fullDescription: `Renovation creates a unique type of mess that standard cleaning cannot handle. "Fine particulate dust" settles into the pores of your new flooring, coats your walls, and hides inside air vents. Our Post-Construction Cleaning is a specialized detail designed to safely extract this dust without scratching your new luxury finishes. We use advanced dust-removal methods and microfiber technology to eliminate the "white haze" left behind by drywall and sanding, turning a construction site into a move-in ready home.
 
 ## Understanding Post-Construction Cleaning
@@ -510,6 +513,7 @@ Your renovation deserves a proper finishing touch. Let us reveal the beauty of y
     title: "Vacation Rental Cleaning",
     slug: "vacation-rental-cleaning-airbnb",
     shortDescription: "Reliable turnovers for busy hosts: fresh linens, clean bathrooms and a guest-ready reset between stays.",
+    heroIntro: "Vacation rental cleaning in Miami and Broward County: reliable turnovers for busy hosts, with fresh linens, clean bathrooms and a guest-ready reset between stays.",
     fullDescription: `In the competitive Miami short-term rental market, cleanliness is the single biggest factor in your guest ratings. Our Vacation Rental service is not just a cleaning—it's a "hospitality turnover." We act as your eyes and ears on the ground, staging your property for maximum visual impact and ensuring that every guest feels they're the first person to stay there. We help hosts maintain their reputation with consistent, reliable quality on every turnover.
 
 ## Built for Airbnb, VRBO, and Short-Term Rental Hosts
@@ -649,6 +653,7 @@ Whether you manage one unit or a portfolio of properties, we bring the same leve
     title: "Move-In / Move-Out Cleaning",
     slug: "move-in-out-cleaning",
     shortDescription: "A complete reset for empty homes, designed to meet strict property-management standards and give you a fresh start in your new residence.",
+    heroIntro: "Move-in and move-out cleaning in Miami and Broward County: a complete reset for empty homes, designed to meet strict property-management standards and give you a fresh start in your new residence.",
     fullDescription: `Our Move-In / Move-Out service is our most exhaustive cleaning package, engineered exclusively for empty properties. Whether you're handing the keys back to a landlord, preparing a newly purchased home for your family, or turning over a rental unit between tenants, this service leaves zero trace of the previous occupants. Unlike furnished home cleanings, this service reaches the areas usually blocked by furniture—we focus on "interior" detailing to ensure the property is truly turnkey ready.
 
 ## What Makes Move-In/Move-Out Cleaning Different
@@ -942,7 +947,7 @@ Whether you're a finance professional at one of the Brickell Avenue towers, a re
     slug: "coconut-grove",
     type: "Urban Core",
     description: "Organic and detailed cleaning for the Grove's unique properties.",
-    tagline: "Preserving the bohemian spirit of the Grove—where historic charm meets tropical luxury.",
+    tagline: "House cleaning in Coconut Grove, where historic charm meets tropical luxury.",
     detailedContent: `Discover a higher standard of cleanliness in Coconut Grove with Metla House Cleaning, where we treat your historic estate or modern bungalow with the reverence it deserves. The Grove isn't just a neighborhood—it's a lifestyle. Nestled among ancient banyan trees, steps from Vizcaya Museum & Gardens and the vibrant energy of CocoWalk, this is Miami's most unique community.
 
 Grove homes present challenges you won't find anywhere else in Miami. Those magnificent banyans drop leaves, aerial roots, and debris year-round. The lush tropical landscaping that makes the Grove beautiful also tracks organic matter into your home. And the proximity to Biscayne Bay means humidity levels that can cause buildup in even well-maintained homes.
@@ -1002,7 +1007,7 @@ Whether you're in a bayfront mansion in South Grove, a family home near Ransom E
     slug: "miami-beach",
     type: "Gold Coast",
     description: "Specialized vacation rental turnovers for Art Deco district and luxury condos.",
-    tagline: "From South Beach to North Beach—keeping Miami Beach vacation rentals and residences guest-ready year-round.",
+    tagline: "House cleaning in Miami Beach, from South Beach to North Beach, for vacation rentals and residences.",
     detailedContent: `Metla House Cleaning brings unmatched expertise to Miami Beach, combining our background in luxury vacation rental management with the specific needs of this iconic coastal community. Living in Miami Beach means embracing the beach lifestyle—morning swims at Lummus Park, sunset cocktails on Ocean Drive, and evenings strolling the Art Deco Historic District. It also means battling constant sand, salt air, and humidity that challenge even the most diligent homeowner.
 
 We founded Metla after years of frustration with "good enough" cleaning services that didn't understand the unique demands of Miami Beach properties. Sand tracks in from the beach no matter how careful you are. Salt air corrodes fixtures and leaves residue on windows. Humidity creates conditions in closets and bathrooms that need extra attention. And vacation rental guests expect hotel-level cleanliness—every single time.
@@ -1177,7 +1182,7 @@ Whether you're a full-time resident enjoying the Sunny Isles lifestyle, a season
     slug: "aventura",
     type: "Gold Coast",
     description: "Lifestyle management and housekeeping for ultra-luxury high-rises.",
-    tagline: "Family-focused luxury cleaning—where world-class shopping meets resort-style living.",
+    tagline: "House cleaning in Aventura, where world-class shopping meets resort-style living.",
     detailedContent: `Metla House Cleaning brings a new standard of excellence to Aventura, catering to the families and professionals who call this vibrant city home. Just moments from Aventura Mall—one of the largest shopping destinations in America—and the championship greens of Turnberry Isle, your home should be a reflection of the luxury that surrounds you.
 
 Aventura offers a unique blend of high-rise sophistication and family-friendly living. Whether you're in one of the iconic towers like Williams Island or Porto Vita, a spacious condo overlooking the Intracoastal, or a family home near Founders Park, your property represents a significant investment that deserves professional care.
@@ -1235,7 +1240,7 @@ Aventura families are busy. Between school drop-offs, mall trips, and days at Ti
     slug: "fort-lauderdale",
     type: "Gold Coast",
     description: "Premium housekeeping for Las Olas Isles and Victoria Park estates.",
-    tagline: "Cleaning the Venice of America—where waterfront living meets boating lifestyle.",
+    tagline: "House cleaning in Fort Lauderdale, the Venice of America, where waterfront living meets the boating lifestyle.",
     detailedContent: `Navigate your way to a cleaner home with Metla House Cleaning, the premier choice for housekeeping in Fort Lauderdale. In the "Venice of America," where life revolves around the water—from the bustle of Las Olas Boulevard to the serenity of the Intracoastal Waterway—keeping a clean home matters.
 
 Fort Lauderdale's waterfront lifestyle is unlike anywhere else in South Florida. Hundreds of miles of canals, yacht-filled marinas, and homes with private docks create a unique living environment. But waterfront living comes with challenges: marine elements tracked inside, humidity from constant water exposure, and salt air that affects every surface.
@@ -1295,7 +1300,7 @@ Whether you own a modern estate in Las Olas Isles, a historic bungalow in Victor
     slug: "hollywood",
     type: "Gold Coast",
     description: "Reliable residential cleaning for Hollywood homes and apartments.",
-    tagline: "Star-quality service for Hollywood FL—from beachside cottages to the Broadwalk lifestyle.",
+    tagline: "House cleaning in Hollywood, FL, from beachside cottages to the Broadwalk.",
     detailedContent: `Metla House Cleaning delivers star-quality service to Hollywood, FL, ensuring your home shines as bright as the iconic Seminole Hard Rock Guitar Hotel. Located between Miami and Fort Lauderdale, Hollywood offers a unique blend of beach town charm and urban convenience that attracts families, retirees, and young professionals alike.
 
 Whether you live in a historic beach cottage near the Hollywood Beach Broadwalk, a modern condo in one of the new oceanfront towers, or a family home near ArtsPark at Young Circle, our team provides the reliable, thorough cleaning you've been searching for.
@@ -1353,7 +1358,7 @@ From deep cleaning services to recurring maintenance, Metla is dedicated to buil
     slug: "hallandale-beach",
     type: "Gold Coast",
     description: "Condo and apartment cleaning specialists in Hallandale.",
-    tagline: "Where excitement meets relaxation—professional cleaning for Hallandale's high-rise lifestyle.",
+    tagline: "House cleaning in Hallandale Beach, for its high-rise lifestyle.",
     detailedContent: `Place your bet on Metla House Cleaning for a winning home environment in Hallandale Beach. Located at the crossroads of Miami and Fort Lauderdale, near the excitement of Gulfstream Park Racing & Casino, Hallandale has emerged as a vibrant residential destination with stunning oceanfront towers and diverse neighborhoods.
 
 Your home should be a calm retreat from the action. Whether you reside in one of the luxury high-rises along Collins Avenue, a condo in the Beach Club towers, or a family home in the western neighborhoods, you deserve cleaning service that matches your lifestyle.
@@ -1408,7 +1413,7 @@ From seasonal residents who need their units fresh upon arrival to full-time res
     slug: "pompano-beach",
     type: "Gold Coast",
     description: "Vacation rental and residential cleaning for Pompano Beach.",
-    tagline: "Revitalizing homes in Pompano Beach—where classic beach town meets modern luxury.",
+    tagline: "House cleaning in Pompano Beach, where classic beach town meets modern living.",
     detailedContent: `Metla House Cleaning revitalizes your home with the same energy transforming Pompano Beach. Once a quiet beach community, Pompano is now one of South Florida's most exciting destinations—with the iconic Fisher Family Pier, the historic Hillsboro Lighthouse, and new luxury developments changing the skyline.
 
 Whether you live in one of the gleaming new oceanfront towers, a classic beach cottage near the pier, or a family home in the established neighborhoods west of A1A, your property deserves cleaning service that matches Pompano's evolution.
@@ -1520,7 +1525,7 @@ We cherish the small-town feel of Lauderdale-By-The-Sea and build personal relat
     slug: "dania-beach",
     type: "Gold Coast",
     description: "Efficient cleaning services for Dania Beach homes and rentals.",
-    tagline: "Broward's first city, reimagined—where historic charm meets modern living.",
+    tagline: "House cleaning in Dania Beach, Broward's first city.",
     detailedContent: `Metla House Cleaning brings modern efficiency to the historic charm of Dania Beach. As Broward County's first city, Dania Beach has evolved from a quiet town to an exciting destination—with the famous Antique Row, the new Dania Pointe shopping center, and beautiful access to Dr. Von D. Mizell-Eula Johnson State Park.
 
 Whether you're browsing treasures on Federal Highway or enjoying the nature trails at John U. Lloyd Beach State Park, your home should be a spotless haven to return to. Dania Beach offers diverse housing—from charming classic bungalows to modern apartments in new developments—and each deserves professional cleaning care.
@@ -1575,7 +1580,7 @@ Don't let housekeeping keep you from enjoying everything Dania Beach offers—fr
     slug: "coral-gables",
     type: "Suburban",
     description: "Deep cleaning for historic family estates, with eco-friendly supplies on request.",
-    tagline: "Maintaining the charm of 'The City Beautiful'—where Mediterranean elegance meets modern cleanliness.",
+    tagline: "House cleaning in Coral Gables, 'The City Beautiful', where Mediterranean elegance meets modern cleanliness.",
     detailedContent: `Maintain the elegance of "The City Beautiful" with Metla House Cleaning, the premier provider of luxury housekeeping in Coral Gables. This isn't a neighborhood of cookie-cutter condos—it's a community of architectural treasures, from Mediterranean Revival masterpieces along Coral Way to the grand estates surrounding The Biltmore Hotel.
 
 Coral Gables homes present unique challenges that require specialized expertise. High ceilings with exposed beams collect dust in hard-to-reach places. Coral stone floors and terrazzo surfaces need proper care to maintain their luster without damage. Historic windows with detailed muntins require careful cleaning. And those beloved banyan trees? They fill gutters and track organic debris that can stain your elegant entryways.
@@ -1638,7 +1643,7 @@ Whether you're in a waterfront estate in Gables Estates, a family home near the 
     slug: "weston",
     type: "Suburban",
     description: "House cleaning for Weston's master-planned neighborhoods, gated communities and townhomes.",
-    tagline: "Master-planned living, kept clean week to week.",
+    tagline: "House cleaning in Weston: master-planned living, kept clean week to week.",
     detailedContent: `Metla provides house cleaning in Weston, the master-planned city at the western edge of Broward County, where neighborhoods back onto the Everglades. We clean single-family homes, gated-community estates, townhomes and condos here, mostly on recurring schedules, along with deep cleans and move-in and move-out cleans.
 
 Weston was planned from the start, and it shows. Neighborhoods such as Savanna, Weston Hills, The Ridges and Country Isles were laid out around lakes, parks and walking paths, with Bonaventure on the northern side holding some of the area's older homes and condos. Weston Town Center and Weston Regional Park are the community's gathering places. Sunrise lies to the north, Davie and Southwest Ranches to the east across Interstate 75, and Pembroke Pines to the south. ZIP codes 33326, 33327, 33331 and 33332 cover the city.
@@ -1684,7 +1689,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "pembroke-pines",
     type: "Suburban",
     description: "Recurring, deep and move-out cleaning for Pembroke Pines houses, townhomes and condos.",
-    tagline: "Reliable cleaning for one of Broward's largest cities.",
+    tagline: "Reliable house cleaning in Pembroke Pines, one of Broward's largest cities.",
     detailedContent: `Metla provides house cleaning in Pembroke Pines for the single-family homes, townhomes and condos that fill one of Broward County's largest cities. We clean here on recurring schedules every week, every two weeks or once a month, along with deep cleans before family visits and move-in and move-out cleans when a home is sold or a lease ends.
 
 Pembroke Pines stretches a long way from east to west. The eastern side, closer to Hollywood, has the city's older streets and smaller homes, while the west, out past Interstate 75 toward the Everglades, filled in with planned communities such as Silver Lakes, Chapel Trail, Pembroke Falls and Grand Palms. Century Village is here too, a large community for residents 55 and over. The city shares borders with Miramar to the south and Davie and Cooper City to the north, and its ZIP codes run from 33024 to 33029.
@@ -1730,7 +1735,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "wilton-manors",
     type: "Urban Core",
     description: "Local, trusted cleaners for the Island City.",
-    tagline: "Celebrating the Island City—inclusive, professional cleaning for our unique community.",
+    tagline: "House cleaning in Wilton Manors, the Island City.",
     detailedContent: `Celebrate the vibrant spirit of the "Island City" with a home that shines, thanks to Metla House Cleaning in Wilton Manors. This isn't just any neighborhood—it's a tight-knit, welcoming community known for its diversity, character, and pride. Your home should be a fresh, clean backdrop for the colorful, active lifestyle that makes Wilton Manors special.
 
 Life on Wilton Drive is social and celebratory. Whether you're hosting friends, preparing for community events, or simply enjoying the charm of your waterfront bungalow, you deserve cleaning service that respects your space, your privacy, and your lifestyle.
@@ -1842,7 +1847,7 @@ Whether you're a regular at Funky Buddha Brewery, hosting dinners featuring your
     slug: "miramar",
     type: "Suburban",
     description: "House cleaning for Miramar's older east-side homes and newer west-side communities.",
-    tagline: "From historic east Miramar to the newest western communities.",
+    tagline: "House cleaning in Miramar, from historic east Miramar to the newest western communities.",
     detailedContent: `Metla provides house cleaning in Miramar, the Broward County city that runs along the Miami-Dade line just south of Pembroke Pines. We clean single-family homes, townhomes and condos here on a recurring schedule, and we handle one-time deep cleans and move-in and move-out cleans when a home changes hands.
 
 Miramar was founded in the mid-1950s, and the city still has two distinct halves. East Miramar, closer to Hollywood and Miami Gardens, holds the original neighborhoods of modest single-family homes, many of them updated over the decades. West Miramar, out toward Interstate 75 and beyond, grew much later and is made up of planned communities such as Silver Shores, Monarch Lakes and Sunset Lakes, with newer houses and townhomes set around lakes. Miramar Regional Park and the city's town center, with city hall, the cultural center and the library, serve both halves. ZIP codes 33023, 33025, 33027 and 33029 cover most homes.
@@ -1888,7 +1893,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "cooper-city",
     type: "Suburban",
     description: "House cleaning for Cooper City's single-family homes and quiet gated communities.",
-    tagline: "Someplace special, kept clean.",
+    tagline: "House cleaning in Cooper City: someplace special, kept clean.",
     detailedContent: `Metla provides house cleaning in Cooper City, the small, mostly residential city in southwest Broward County that calls itself "Someplace Special." Most homes here are single-family houses, and most of our Cooper City work is recurring cleaning for families, plus deep cleans before the holidays and move-out cleans when a house is sold.
 
 Cooper City sits between Davie to the north, Pembroke Pines to the south, and Southwest Ranches to the west. Its ZIP codes are mainly 33026, 33328 and 33330. The city is known for quiet streets, well-kept yards and family life built around schools and parks, with Brian Piccolo Sports Park drawing ball games and weekend practices from across the area. Neighborhoods range from older subdivisions in the eastern part of the city to gated communities such as Embassy Lakes and the newer homes of Monterra on the west side.
@@ -1934,7 +1939,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "davie",
     type: "Suburban",
     description: "House cleaning for Davie's ranch properties, suburban homes and college-area rentals.",
-    tagline: "From horse country to campus rentals.",
+    tagline: "House cleaning in Davie, from horse country to campus rentals.",
     detailedContent: `Metla provides house cleaning in Davie, the Broward County town known for its horse country, its western heritage and its college campuses. We clean ranch properties, suburban single-family homes, townhomes and apartments here, on a recurring schedule or as one-time deep and move-out cleans.
 
 Davie covers a large area between Plantation and Fort Lauderdale to the north and northeast, Cooper City and Pembroke Pines to the south, and Southwest Ranches and Weston to the west. Interstate 595, Interstate 75 and Florida's Turnpike all cross the town, and its ZIP codes include 33314, 33324, 33325, 33328, 33330 and 33331. Nova Southeastern University and Broward College's Central Campus sit on the eastern side, the Bergeron Rodeo Grounds keep the western tradition alive, and Tree Tops Park and Flamingo Gardens are local favorites for a weekend outing.
@@ -1980,7 +1985,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "plantation",
     type: "Suburban",
     description: "House cleaning for Plantation's tree-lined neighborhoods, Jacaranda homes and townhomes.",
-    tagline: "Under the trees, kept clean inside.",
+    tagline: "House cleaning in Plantation: under the trees, kept clean inside.",
     detailedContent: `Metla provides house cleaning in Plantation, the leafy central Broward city whose slogan is "The Grass is Greener." We clean single-family homes, townhomes and condos here, from recurring visits every week or two to deep cleans and move-in and move-out cleans.
 
 Plantation was founded in the early 1950s, and its eastern neighborhoods still show it: ranch homes from the 1950s through the 1970s under a heavy tree canopy, many of them on canals. Farther west, Jacaranda adds golf-course homes and townhomes, and Plantation Acres keeps a rural feel with large lots and horse properties. Westfield Broward and the shopping along the central corridor serve the city, and Plantation Heritage Park and Central Park are where families spend their weekends. The city borders Fort Lauderdale to the east, Sunrise and Lauderhill to the north, and Davie to the south, and its ZIP codes include 33313, 33317, 33322, 33324 and 33325.
@@ -2026,7 +2031,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "sunrise",
     type: "Suburban",
     description: "House cleaning for Sunrise condos, 55+ communities and family homes near Sawgrass Mills.",
-    tagline: "From the arena to Sawgrass, homes kept fresh.",
+    tagline: "House cleaning in Sunrise, from the arena to Sawgrass.",
     detailedContent: `Metla provides house cleaning in Sunrise, the western Broward city best known for Sawgrass Mills and for the arena where the Florida Panthers play. We clean condos, villas, townhomes and single-family homes here, on recurring schedules and as one-time deep and move-out cleans.
 
 Sunrise began in the early 1960s as a planned community of single-family homes, and the east side of the city still holds those original neighborhoods along with large condominium and 55-and-over communities. The west side, near the Sawgrass Expressway, grew later with gated subdivisions, newer townhomes and apartment communities around the Sawgrass Mills outlet mall and Amerant Bank Arena. Sunrise borders Plantation to the south, Lauderhill and Tamarac to the east and north, and Weston to the southwest, and its ZIP codes include 33313, 33322, 33323, 33325 and 33351.
@@ -2072,7 +2077,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "miami-lakes",
     type: "Suburban",
     description: "House cleaning for Miami Lakes homes, townhomes and condos around its lakes and Main Street.",
-    tagline: "A planned town on the water, kept clean inside.",
+    tagline: "House cleaning in Miami Lakes, a planned town on the water.",
     detailedContent: `Metla provides house cleaning in Miami Lakes, the planned town in northwest Miami-Dade County built around a chain of man-made lakes. We clean single-family homes, townhomes and condos here, on recurring schedules and as one-time deep and move-out cleans.
 
 Miami Lakes was developed by the Graham family beginning in the early 1960s, laid out as a complete town with neighborhoods, parks, schools and a walkable town center now known as Main Street. It became an incorporated town in 2000. Homes from the 1960s through the 1980s line the lakes and the curving residential streets, with townhome and condo communities filling in around them. The town is bordered by Hialeah and Hialeah Gardens to the south and west, Miami Gardens to the east and the Broward County line to the north, with the Palmetto Expressway and Interstate 75 close by. ZIP codes 33014, 33016 and 33018 cover most homes.
@@ -2118,7 +2123,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     slug: "doral",
     type: "Suburban",
     description: "House cleaning for Doral's newer condos, townhomes and gated single-family communities.",
-    tagline: "A young city, cleaned on your schedule.",
+    tagline: "House cleaning in Doral: a young city, cleaned on your schedule.",
     detailedContent: `Metla provides house cleaning in Doral, the fast-growing city in western Miami-Dade County next to Miami International Airport. We clean condos, townhomes, apartments and gated single-family homes here, on recurring schedules and as one-time deep and move-out cleans.
 
 Doral incorporated as a city in 2003 and has grown quickly since, with new residential neighborhoods rising next to a large logistics and business district. Downtown Doral and CityPlace Doral bring shops, restaurants and newer condo and apartment buildings to the center of the city, while gated communities of single-family homes and townhomes fill much of the north and west. The airport sits to the east, Miami Springs lies to the east, Medley to the northeast, Miami Lakes is a short drive north, and Sweetwater is to the south. ZIP codes 33122, 33126, 33166, 33172 and 33178 cover the city.

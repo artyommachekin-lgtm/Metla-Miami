@@ -2,6 +2,8 @@ export interface Service {
   id: string;
   title: string;
   shortDescription: string;
+  /** Opening line under the H1 on the service's own page; falls back to shortDescription. */
+  heroIntro?: string;
   fullDescription: string;
   iconName: string;  // Changed from icon: LucideIcon to string
   benefits: string[];
