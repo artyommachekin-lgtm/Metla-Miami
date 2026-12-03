@@ -136,7 +136,7 @@ const MoveOutChecklistPage: React.FC = () => {
                 description="A room-by-room move-out cleaning checklist with professional tips to maximize your chances of getting your security deposit back."
                 slug="move-out-cleaning-checklist"
                 datePublished="2024-01-10"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
             />
             <HowToSchema
                 name="How to Clean Your Apartment Before Moving Out"
@@ -187,6 +187,8 @@ const MoveOutChecklistPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published January 10, 2024</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

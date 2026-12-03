@@ -80,7 +80,7 @@ const DeepCleaningGuidePage: React.FC = () => {
                 description="Learn how to deep clean your Miami home like a professional. Our complete guide covers humidity considerations, room-by-room techniques, and expert tips."
                 slug="deep-cleaning-guide-miami"
                 datePublished="2024-01-15"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
             />
             <HowToSchema
                 name="How to Deep Clean Your Miami Home"
@@ -130,6 +130,8 @@ const DeepCleaningGuidePage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published January 15, 2024</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>

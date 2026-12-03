@@ -71,7 +71,7 @@ const StandardCleaningBenefitsPage: React.FC = () => {
                 description="Discover the many benefits of hiring a recurring house cleaning service, from saving time to improving your family's health."
                 slug="benefits-of-regular-cleaning-service"
                 datePublished="2024-01-20"
-                dateModified="2026-11-20"
+                dateModified="2026-12-03"
             />
             <FAQSchema faqs={faqs} />
 
@@ -99,6 +99,8 @@ const StandardCleaningBenefitsPage: React.FC = () => {
                         <div className="flex items-center gap-2 text-slate-500 text-sm">
                             <Calendar className="w-4 h-4" />
                             <span>Published January 20, 2024</span>
+                            <span className="text-slate-600">&middot;</span>
+                            <span>Updated December 3, 2026</span>
                         </div>
                     </div>
                 </div>
