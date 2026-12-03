@@ -26,7 +26,7 @@ const PostConstructionCleaningPage: React.FC = () => {
         },
         {
             question: "How much does post-construction cleaning cost in Miami?",
-            answer: "Post-construction cleaning in Miami typically costs $0.20-0.50 per square foot, or $400-1,200+ for most homes. Final pricing depends on construction scope, debris levels, and home size."
+            answer: "Post-construction cleaning in Miami is quoted after photos or a walkthrough. Final pricing depends on construction scope, debris levels, and home size."
         },
         {
             question: "How long does post-construction cleaning take?",

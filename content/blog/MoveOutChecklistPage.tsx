@@ -26,7 +26,7 @@ const MoveOutChecklistPage: React.FC = () => {
         },
         {
             question: "How much does move-out cleaning cost in Miami?",
-            answer: "Professional move-out cleaning in Miami typically ranges from $200-$400 for apartments and $350-$600 for houses, depending on size and condition. This is usually less than what landlords charge from deposits."
+            answer: "Professional move-out cleaning in Miami typically ranges from $250-$500, depending on size and condition."
         },
         {
             question: "How far in advance should I schedule move-out cleaning?",
@@ -219,7 +219,7 @@ const MoveOutChecklistPage: React.FC = () => {
                             </div>
                             <div className="bg-teal-50 p-4 rounded-xl text-center">
                                 <Sparkles className="w-8 h-8 text-teal-600 mx-auto mb-2" />
-                                <div className="text-2xl font-bold text-slate-900">$200-400</div>
+                                <div className="text-2xl font-bold text-slate-900">$250-500</div>
                                 <div className="text-sm text-slate-600">Pro cleaning cost</div>
                             </div>
                         </div>

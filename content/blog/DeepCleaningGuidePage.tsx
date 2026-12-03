@@ -147,7 +147,7 @@ const DeepCleaningGuidePage: React.FC = () => {
                                 <strong>How to deep clean your Miami home:</strong> Start by decluttering, then dust from top to bottom (ceiling fans to baseboards).
                                 Deep clean bathrooms and kitchen, including inside appliances. Address floors, windows, and high-touch surfaces.
                                 In Miami's 70%+ humidity climate, pay special attention to moisture-prone areas like bathroom fans, closets, and AC vents.
-                                A thorough deep clean takes 4-8 hours for a typical home, or you can hire professionals for $200-400.
+                                A thorough deep clean takes 4-8 hours for a typical home, or you can hire professionals for $200-500.
                             </p>
                         </div>
 

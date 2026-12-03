@@ -136,7 +136,7 @@ const StandardCleaningBenefitsPage: React.FC = () => {
                             The Real Cost of DIY Cleaning
                         </h2>
                         <p className="text-slate-600">
-                            When you factor in the value of your time, professional cleaning often makes financial sense. Consider this: if you earn $30/hour at work and spend 5 hours weekly cleaning, that's $150 worth of your time. Professional weekly cleaning for a typical Miami home costs $100-150—meaning you break even while getting professional results and actual rest.
+                            When you factor in the value of your time, professional cleaning often makes financial sense. Consider this: if you earn $30/hour at work and spend 5 hours weekly cleaning, that's $150 worth of your time. Professional cleaning for a Miami home costs $120-$300 per visit, and you get professional results and actual rest.
                         </p>
                         <p className="text-slate-600 mt-4">
                             Plus, professionals bring commercial-grade equipment and products that deliver deeper cleaning than most household supplies. They know which products work best on different surfaces, reducing the risk of damage to your finishes.

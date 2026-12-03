@@ -23,7 +23,7 @@ const AirbnbCleaningGuidePage: React.FC = () => {
     const faqs: FAQItem[] = [
         {
             question: "How much should I pay for Airbnb cleaning in Miami?",
-            answer: "Airbnb turnover cleaning in Miami typically costs $80-150 for studios/1BR, $120-200 for 2BR, and $180-300+ for larger properties. Rates vary based on size, condition, and turnaround time needed."
+            answer: "Airbnb turnover cleaning in Miami typically costs $130-$250. Rates vary based on size, condition, and turnaround time needed."
         },
         {
             question: "How fast can an Airbnb be cleaned between guests?",
