@@ -1644,7 +1644,7 @@ Whether you're in a waterfront estate in Gables Estates, a family home near the 
     type: "Suburban",
     description: "House cleaning for Weston's master-planned neighborhoods, gated communities and townhomes.",
     tagline: "House cleaning in Weston: master-planned living, kept clean week to week.",
-    detailedContent: `Metla provides house cleaning in Weston, the master-planned city at the western edge of Broward County, where neighborhoods back onto the Everglades. We clean single-family homes, gated-community estates, townhomes and condos here, mostly on recurring schedules, along with deep cleans and move-in and move-out cleans.
+    detailedContent: `Metla House Cleaning provides house cleaning in Weston, the master-planned city at the western edge of Broward County, where neighborhoods back onto the Everglades. We clean single-family homes, gated-community estates, townhomes and condos here, mostly on recurring schedules, along with deep cleans and move-in and move-out cleans. Standard cleaning runs $120 to $300 and deep cleaning $200 to $500, priced by the job, not by the hour. Request a quote in 60 seconds and we call you back with your price.
 
 Weston was planned from the start, and it shows. Neighborhoods such as Savanna, Weston Hills, The Ridges and Country Isles were laid out around lakes, parks and walking paths, with Bonaventure on the northern side holding some of the area's older homes and condos. Weston Town Center and Weston Regional Park are the community's gathering places. Sunrise lies to the north, Davie and Southwest Ranches to the east across Interstate 75, and Pembroke Pines to the south. ZIP codes 33326, 33327, 33331 and 33332 cover the city.
 
@@ -1690,7 +1690,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     type: "Suburban",
     description: "Recurring, deep and move-out cleaning for Pembroke Pines houses, townhomes and condos.",
     tagline: "Reliable house cleaning in Pembroke Pines, one of Broward's largest cities.",
-    detailedContent: `Metla provides house cleaning in Pembroke Pines for the single-family homes, townhomes and condos that fill one of Broward County's largest cities. We clean here on recurring schedules every week, every two weeks or once a month, along with deep cleans before family visits and move-in and move-out cleans when a home is sold or a lease ends.
+    detailedContent: `Metla House Cleaning provides house cleaning in Pembroke Pines for the single-family homes, townhomes and condos that fill one of Broward County's largest cities. We clean here on recurring schedules every week, every two weeks or once a month, along with deep cleans before family visits and move-in and move-out cleans when a home is sold or a lease ends. Standard cleaning runs $120 to $300 and deep cleaning $200 to $500, priced by the job, not by the hour. Request a quote in 60 seconds and we call you back with your price.
 
 Pembroke Pines stretches a long way from east to west. The eastern side, closer to Hollywood, has the city's older streets and smaller homes, while the west, out past Interstate 75 toward the Everglades, filled in with planned communities such as Silver Lakes, Chapel Trail, Pembroke Falls and Grand Palms. Century Village is here too, a large community for residents 55 and over. The city shares borders with Miramar to the south and Davie and Cooper City to the north, and its ZIP codes run from 33024 to 33029.
 
@@ -1940,7 +1940,7 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     type: "Suburban",
     description: "House cleaning for Davie's ranch properties, suburban homes and college-area rentals.",
     tagline: "House cleaning in Davie, from horse country to campus rentals.",
-    detailedContent: `Metla provides house cleaning in Davie, the Broward County town known for its horse country, its western heritage and its college campuses. We clean ranch properties, suburban single-family homes, townhomes and apartments here, on a recurring schedule or as one-time deep and move-out cleans.
+    detailedContent: `Metla House Cleaning provides house cleaning in Davie, the Broward County town known for its horse country, its western heritage and its college campuses. We clean ranch properties, suburban single-family homes, townhomes and apartments here, on a recurring schedule or as one-time deep and move-out cleans. Standard cleaning runs $120 to $300 and deep cleaning $200 to $500, priced by the job, not by the hour. Request a quote in 60 seconds and we call you back with your price.
 
 Davie covers a large area between Plantation and Fort Lauderdale to the north and northeast, Cooper City and Pembroke Pines to the south, and Southwest Ranches and Weston to the west. Interstate 595, Interstate 75 and Florida's Turnpike all cross the town, and its ZIP codes include 33314, 33324, 33325, 33328, 33330 and 33331. Nova Southeastern University and Broward College's Central Campus sit on the eastern side, the Bergeron Rodeo Grounds keep the western tradition alive, and Tree Tops Park and Flamingo Gardens are local favorites for a weekend outing.
 

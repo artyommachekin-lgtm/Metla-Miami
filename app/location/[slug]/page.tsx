@@ -5,6 +5,9 @@ import LocationPageContent from './LocationPageContent';
 import RecentCleansBlock from '@/components/RecentCleansBlock';
 import { DEFAULT_OG_IMAGES, fitTitle } from '@/utils/seo';
 
+// Area pages whose description states the price ranges (add a slug here in a later round)
+const PRICE_DESCRIPTION_SLUGS = ['davie', 'pembroke-pines', 'weston'];
+
 export function generateStaticParams() {
   return LOCATIONS.map((location) => ({ slug: location.slug }));
 }
@@ -18,10 +21,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     `Top-Rated House Cleaning in ${location.name} | Metla`,
   );
   const summary = location.description.charAt(0).toLowerCase() + location.description.slice(1);
-  const description = [
-    `House cleaning in ${location.name}: ${summary} Licensed, bonded and insured.`,
-    `House cleaning in ${location.name}: ${summary}`,
-  ].find((d) => d.length <= 155) ?? location.description;
+  const description = PRICE_DESCRIPTION_SLUGS.includes(slug)
+    ? `House cleaning in ${location.name}, FL: standard $120-$300, deep $200-$500, priced by the job. Licensed, bonded and insured.`
+    : [
+      `House cleaning in ${location.name}: ${summary} Licensed, bonded and insured.`,
+      `House cleaning in ${location.name}: ${summary}`,
+    ].find((d) => d.length <= 155) ?? location.description;
   return {
     title, description,
     alternates: { canonical: `/location/${slug}` },

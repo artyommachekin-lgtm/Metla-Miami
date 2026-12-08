@@ -34,7 +34,7 @@ const LocationPageContent: React.FC<{ slug: string; recentCleans?: React.ReactNo
   const locationFaqs: FAQItem[] = [
     {
       question: `How much does house cleaning cost in ${location.name}?`,
-      answer: `House cleaning prices in ${location.name} vary based on home size and service type. Standard cleaning typically ranges from $120-$300, deep cleaning from $200-$500, and specialized services are quoted based on specific needs. Contact us for a free personalized estimate.`
+      answer: `Standard cleaning in ${location.name} runs $120-$300 and deep cleaning $200-$500, the same ranges we quote across South Florida. We price by the job, not by the hour. Request a quote and we call you back with your price.`
     },
     {
       question: `Do you serve all areas of ${location.name}?`,
