@@ -299,6 +299,7 @@ async function main() {
 
   if (opts.state) writeState(opts.state, next);
   console.log(`Told ${tell.length} addresses, response ${res.status}, first: ${tell.slice(0, 5).join(' ')}`);
+  for (const a of tell) console.log(`  ${a}`);
   return reportBroken();
 }
 

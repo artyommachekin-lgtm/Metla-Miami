@@ -7,8 +7,7 @@ name: IndexNow
 
 on:
   repository_dispatch:
-    types: [vercel.deployment.success, vercel.deployment.promoted]
-  deployment_status:
+    types: [vercel.deployment.promoted]
   schedule:
     - cron: '23 15 * * *'
   workflow_dispatch:
@@ -29,15 +28,14 @@ permissions:
 
 jobs:
   indexnow:
-    if: github.event_name != 'deployment_status' || github.event.deployment_status.state == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Wait for the new deployment to be live
-        if: github.event_name == 'repository_dispatch' || github.event_name == 'deployment_status'
+        if: github.event_name == 'repository_dispatch'
         run: sleep 90
 
       - name: Fetch the state of the last successful run
@@ -65,17 +63,27 @@ jobs:
           TELL_ALL: ${{ inputs.all }}
         run: |
           STATE_DIR="$RUNNER_TEMP/indexnow"
+          OUT="$RUNNER_TEMP/indexnow-output.txt"
           set +e
+          # The output goes to the log and to the run's summary page; the recorded code is the script's own.
           if [ "$TELL_ALL" = "true" ]; then
-            node scripts/indexnow.mjs --state "$STATE_DIR/state.json" --all
+            node scripts/indexnow.mjs --state "$STATE_DIR/state.json" --all 2>&1 | tee "$OUT"
+            code=${PIPESTATUS[0]}
           else
-            node scripts/indexnow.mjs --state "$STATE_DIR/state.json"
+            node scripts/indexnow.mjs --state "$STATE_DIR/state.json" 2>&1 | tee "$OUT"
+            code=${PIPESTATUS[0]}
           fi
-          echo "code=$?" >> "$GITHUB_OUTPUT"
+          {
+            echo "### IndexNow"
+            echo '```'
+            cat "$OUT"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
 
       - name: Keep the state for the next run
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: indexnow-state
           path: ${{ runner.temp }}/indexnow/state.json
