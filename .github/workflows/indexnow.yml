@@ -1,0 +1,91 @@
+name: IndexNow
+
+# Tells Bing (and the engines that share IndexNow) which pages changed, after each
+# publish and once a day. The state (address -> fingerprint as last told) travels from
+# run to run as the artifact "indexnow-state" (kept even when the run fails, so pages
+# already told are not told again). A failed run makes GitHub mail the owner.
+
+on:
+  repository_dispatch:
+    types: [vercel.deployment.success, vercel.deployment.promoted]
+  deployment_status:
+  schedule:
+    - cron: '23 15 * * *'
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Tell every page, whatever changed'
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  indexnow:
+    if: github.event_name != 'deployment_status' || github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Wait for the new deployment to be live
+        if: github.event_name == 'repository_dispatch' || github.event_name == 'deployment_status'
+        run: sleep 90
+
+      - name: Fetch the state of the last successful run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          STATE_DIR="$RUNNER_TEMP/indexnow"
+          mkdir -p "$STATE_DIR"
+          # Newest first; a failed run counts too, as long as it kept a state artifact.
+          for id in $(gh run list --repo "$GITHUB_REPOSITORY" --workflow indexnow.yml --limit 40 --json databaseId,conclusion --jq '.[] | select(.conclusion == "success" or .conclusion == "failure") | .databaseId'); do
+            if gh run download "$id" --repo "$GITHUB_REPOSITORY" --name indexnow-state --dir "$STATE_DIR/download" 2>/dev/null; then
+              found=$(find "$STATE_DIR/download" -name state.json | head -n 1)
+              if [ -n "$found" ]; then
+                mv "$found" "$STATE_DIR/state.json"
+                echo "State taken from run $id"
+                break
+              fi
+            fi
+          done
+          [ -f "$STATE_DIR/state.json" ] || echo "No earlier state found: this is a first run"
+
+      - name: Tell IndexNow what changed
+        id: tell
+        env:
+          TELL_ALL: ${{ inputs.all }}
+        run: |
+          STATE_DIR="$RUNNER_TEMP/indexnow"
+          set +e
+          if [ "$TELL_ALL" = "true" ]; then
+            node scripts/indexnow.mjs --state "$STATE_DIR/state.json" --all
+          else
+            node scripts/indexnow.mjs --state "$STATE_DIR/state.json"
+          fi
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Keep the state for the next run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-state
+          path: ${{ runner.temp }}/indexnow/state.json
+          retention-days: 90
+          if-no-files-found: ignore
+
+      - name: Fail the run when the script did not end cleanly
+        if: always() && steps.tell.outputs.code != '' && steps.tell.outputs.code != '0'
+        env:
+          CODE: ${{ steps.tell.outputs.code }}
+        run: |
+          echo "The IndexNow script ended with exit code $CODE (see the step above)."
+          exit 1
