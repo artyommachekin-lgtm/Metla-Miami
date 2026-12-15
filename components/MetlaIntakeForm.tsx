@@ -27,6 +27,7 @@
 import React, { useState } from 'react';
 import { PHONE_NUMBER, COMPANY_EMAIL } from '@/constants';
 import { readLeadSource } from '@/components/LeadSource';
+import { track } from '@vercel/analytics';
 
 const ENDPOINT = process.env.NEXT_PUBLIC_CLEANOPS_INTAKE_URL ?? '';
 
@@ -120,6 +121,8 @@ export default function MetlaIntakeForm({ site }: { site: 'sd' | 'miami' }) {
       });
       if (res.status >= 200 && res.status < 300) {
         setDone(true);
+        // Counted in Vercel Analytics: the page and the cleaning type sent, never anything the visitor typed.
+        track('Booking sent', { page: window.location.pathname, type: cleaningType });
         setMsg({ text: '✓ Thanks — your request is in. We’ll reply shortly, usually within minutes.', tone: 'ok' });
       } else {
         const body = await res.json().catch(() => null);

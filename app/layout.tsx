@@ -4,6 +4,7 @@ import Navigation from '@/components/Navigation';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import Footer from '@/components/Footer';
 import { Analytics } from '@vercel/analytics/next';
+import AnalyticsEvents from '@/components/AnalyticsEvents';
 import LeadSourceCapture from '@/components/LeadSource';
 import { SITE_CONFIG } from '@/src/config/site-config';
 import './globals.css';
@@ -105,6 +106,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Breadcrumbs />
         {children}
         <Footer />
+        <AnalyticsEvents />
         <Analytics />
       </body>
     </html>
