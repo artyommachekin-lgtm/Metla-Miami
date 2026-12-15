@@ -26,7 +26,7 @@ export const SERVICES: Service[] = [
     title: "Standard Cleaning",
     slug: "standard-cleaning",
     shortDescription: "Recurring maintenance to keep your home consistently clean.",
-    heroIntro: "Standard house cleaning in Miami and Broward County: recurring weekly, bi-weekly or monthly visits that keep your home consistently clean.",
+    heroIntro: "Standard house cleaning in Miami and Broward County: recurring weekly, bi-weekly or monthly visits that keep your home consistently clean. We clean houses, apartments, condos and townhomes.",
     fullDescription: `Our Standard Cleaning is built for the homeowner who wants a consistently clean, calm living space. Designed to keep your home in showroom condition, this service is most effective on a weekly or bi-weekly schedule. We focus on maintaining the baseline of cleanliness and order that busy Miami families deserve.
 
 ## What to Expect From Your Standard Cleaning
@@ -170,7 +170,7 @@ We focus on maintaining the baseline of cleanliness and order:`,
     title: "Deep Cleaning",
     slug: "deep-cleaning-miami",
     shortDescription: "A top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
-    heroIntro: "Deep house cleaning in Miami and Broward County: a top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline.",
+    heroIntro: "Deep house cleaning in Miami and Broward County: a top-to-bottom detail that tackles built-up grime on baseboards, fans, fixtures and bathrooms, and resets your home to a clean baseline. We clean houses, apartments, condos and townhomes.",
     fullDescription: `Our Deep Cleaning is the foundational service for a truly healthy home. Recommended as an initial service for all new clients or as a quarterly refresh, this rigorous detail goes far beyond surface maintenance. We target the "invisible" layer of dirt—the grime that accumulates on baseboards, the dust clinging to ceiling fans, and the residue on cabinet fronts.
 
 ## What Makes Deep Cleaning Different
@@ -1646,6 +1646,8 @@ Whether you're in a waterfront estate in Gables Estates, a family home near the 
     tagline: "House cleaning in Weston: master-planned living, kept clean week to week.",
     detailedContent: `Metla House Cleaning provides house cleaning in Weston, the master-planned city at the western edge of Broward County, where neighborhoods back onto the Everglades. We clean single-family homes, gated-community estates, townhomes and condos here, mostly on recurring schedules, along with deep cleans and move-in and move-out cleans. Standard cleaning runs $120 to $300 and deep cleaning $200 to $500, priced by the job, not by the hour. Request a quote in 60 seconds and we call you back with your price.
 
+People also look for this as a maid service, a cleaning service, house cleaners or housekeeping in Weston. It is the same visit, by our technicians, with our tested cleaning checklists, and it is priced by the job.
+
 Weston was planned from the start, and it shows. Neighborhoods such as Savanna, Weston Hills, The Ridges and Country Isles were laid out around lakes, parks and walking paths, with Bonaventure on the northern side holding some of the area's older homes and condos. Weston Town Center and Weston Regional Park are the community's gathering places. Sunrise lies to the north, Davie and Southwest Ranches to the east across Interstate 75, and Pembroke Pines to the south. ZIP codes 33326, 33327, 33331 and 33332 cover the city.
 
 Many Weston homes are large and busy, built for families, with open kitchens, several bathrooms, tile floors in the living areas and pools out back. That means more surface to cover and a steady flow of footprints, sand and water from the patio. South Florida's humid air is part of life here most of the year, so mildew returns to shower grout and caulk, closets can feel damp in the summer, and dust collects on air-conditioning vents and ceiling fans.
@@ -1657,6 +1659,12 @@ Gated communities have their own entry rules. Leave your gate and access instruc
 When family calendars are full of school runs, practices and weekend games, the cleaning has to fit around them. A recurring visit on the same weekday resets the house before the weekend, and you can add a deep clean before the winter holidays or a birthday party at home. During the summer rainy season, when the windows stay shut and the air conditioning runs all day, weekly or every-other-week visits keep dust and mildew from building up. You can move, pause or change visits whenever your schedule changes.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists and bring their own supplies and professional-grade vacuums. Most Weston homes are cleaned by one or two cleaners, we try to send the same cleaner each time, subject to availability, and eco-friendly supplies are available on request for homes with children and pets.`,
+    extraFaqs: [
+      { question: "Is Metla a maid service or a cleaning service in Weston?", answer: "Both names fit. Metla House Cleaning is a house cleaning service, and people also call it a maid service or housekeeping. Our technicians follow our tested cleaning checklists, and Metla is licensed, bonded and insured." },
+      { question: "Do you clean inside gated communities in Weston?", answer: "Yes. Leave your gate and access instructions with your booking and we follow them on every visit." },
+      { question: "How often do Weston homes book house cleaning?", answer: "Most book a recurring visit every week, every two weeks or once a month, and add a deep clean before the holidays or a family event. You can move, pause or change visits when your schedule changes." },
+      { question: "What does a deep clean in Weston add?", answer: "Baseboards, door frames, ceiling fans, light fixtures, blinds, window sills and cabinet fronts, plus soap scum and buildup in tubs and showers. Deep cleaning runs $200-$500, priced by the job, not by the hour." }
+    ],
     keywords: ["House cleaning Weston", "Maid service Weston", "Cleaning services Weston FL", "Weston deep cleaning", "Weston gated community cleaning"],
     popularServiceIds: ["standard", "deep", "move-in-out"],
     housingTypes: ["Gated Community Homes", "Single-Family Estates", "Townhouse Communities", "Lakefront Properties", "Master-Planned Development Homes"],
@@ -1692,6 +1700,8 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     tagline: "Reliable house cleaning in Pembroke Pines, one of Broward's largest cities.",
     detailedContent: `Metla House Cleaning provides house cleaning in Pembroke Pines for the single-family homes, townhomes and condos that fill one of Broward County's largest cities. We clean here on recurring schedules every week, every two weeks or once a month, along with deep cleans before family visits and move-in and move-out cleans when a home is sold or a lease ends. Standard cleaning runs $120 to $300 and deep cleaning $200 to $500, priced by the job, not by the hour. Request a quote in 60 seconds and we call you back with your price.
 
+People also look for this as a maid service, a cleaning service, house cleaners or housekeeping in Pembroke Pines. It is the same visit, by our technicians, with our tested cleaning checklists, and it is priced by the job.
+
 Pembroke Pines stretches a long way from east to west. The eastern side, closer to Hollywood, has the city's older streets and smaller homes, while the west, out past Interstate 75 toward the Everglades, filled in with planned communities such as Silver Lakes, Chapel Trail, Pembroke Falls and Grand Palms. Century Village is here too, a large community for residents 55 and over. The city shares borders with Miramar to the south and Davie and Cooper City to the north, and its ZIP codes run from 33024 to 33029.
 
 Everyday life centers on places like C.B. Smith Park, Pembroke Lakes Mall, The Shops at Pembroke Gardens and the Broward College South Campus, with Chapel Trail Nature Preserve on the western side. Many neighborhoods are built around lakes and canals, which is beautiful to look at and means the air carries moisture all year.
@@ -1703,6 +1713,12 @@ A deep clean goes further, adding baseboards, door frames, ceiling fans, light f
 Planning around the calendar helps. Before family arrives for the holidays or a long weekend, a deep clean resets the guest room, the bathrooms and the kitchen at the same time, and a standard visit afterwards puts the house back in order. During the summer rainy season, when the windows stay shut and the air conditioning runs all day, a visit every week or two keeps dust and mildew from building up. If your schedule changes, you can move a visit, pause it or change the frequency, and your notes on pets, entry and rooms to skip stay on file.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists, bring their own supplies and professional-grade vacuums, and work in teams of one or two. We try to send the same cleaner on each visit, subject to availability, and eco-friendly supplies are available on request for homes with children or pets.`,
+    extraFaqs: [
+      { question: "Is Metla a maid service or a cleaning service in Pembroke Pines?", answer: "Both names fit. Metla House Cleaning is a house cleaning service, and people also call it a maid service or housekeeping. Our technicians follow our tested cleaning checklists, and Metla is licensed, bonded and insured." },
+      { question: "Do you offer weekly and every-other-week house cleaning in Pembroke Pines?", answer: "Yes. We clean in Pembroke Pines every week, every two weeks or once a month. Standard cleaning runs $120-$300, priced by the job, not by the hour." },
+      { question: "Is there a fee for homes with pets in Pembroke Pines?", answer: "No. There is no pet fee. Eco-friendly supplies are available on request for homes with children and pets." },
+      { question: "Do you clean condos and townhomes in Pembroke Pines?", answer: "Yes. We clean condos, townhomes and single-family homes across Pembroke Pines, from Century Village and Pembroke Lakes to Silver Lakes and Chapel Trail." }
+    ],
     keywords: ["House cleaning Pembroke Pines", "Cleaning services Pembroke Pines", "Maid service Pembroke Pines FL", "Pembroke Pines deep cleaning", "Move out cleaning Pembroke Pines"],
     popularServiceIds: ["standard", "deep", "move-in-out"],
     housingTypes: ["Single-Family Homes", "Townhouse Communities", "Gated Developments", "Lakefront Properties", "55+ Community Condos"],
@@ -1896,6 +1912,8 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     tagline: "House cleaning in Cooper City: someplace special, kept clean.",
     detailedContent: `Metla provides house cleaning in Cooper City, the small, mostly residential city in southwest Broward County that calls itself "Someplace Special." Most homes here are single-family houses, and most of our Cooper City work is recurring cleaning for families, plus deep cleans before the holidays and move-out cleans when a house is sold.
 
+People also look for this as a maid service, a cleaning service, house cleaners or housekeeping in Cooper City. It is the same visit, by our technicians, with our tested cleaning checklists, and it is priced by the job.
+
 Cooper City sits between Davie to the north, Pembroke Pines to the south, and Southwest Ranches to the west. Its ZIP codes are mainly 33026, 33328 and 33330. The city is known for quiet streets, well-kept yards and family life built around schools and parks, with Brian Piccolo Sports Park drawing ball games and weekend practices from across the area. Neighborhoods range from older subdivisions in the eastern part of the city to gated communities such as Embassy Lakes and the newer homes of Monterra on the west side.
 
 Family homes here are busy homes. Kitchens see daily use from breakfast to late-night snacks, bathrooms are shared by kids, and backpacks, cleats and pool towels come through the door every afternoon. Many houses have tile throughout the main living areas and carpet in the bedrooms, and both collect sand and grass from the yard. South Florida humidity adds its own work: mildew in shower grout, a film on bathroom glass, and dust that collects on air-conditioning vents and ceiling fans.
@@ -1907,6 +1925,12 @@ When a Cooper City home is listed or a lease ends, a move-in or move-out clean c
 The school calendar shapes a lot of Cooper City life, and it can shape the cleaning too. Some families book a deep clean in August before school starts and another before the winter holidays, with recurring visits in between. Others prefer a weekly visit during the school year, when the house is at its busiest, and a lighter schedule in summer when the family travels. Either way, your notes on pets, entry and rooms to skip stay on file, and you can change the frequency at any time.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists, bring their own supplies and professional-grade vacuums, and work in teams of one or two. We aim to send the same cleaner to your home each time, subject to availability, and eco-friendly supplies are available on request for homes with young children or pets.`,
+    extraFaqs: [
+      { question: "Is Metla a maid service or a cleaning service in Cooper City?", answer: "Both names fit. Metla House Cleaning is a house cleaning service, and people also call it a maid service or housekeeping. Our technicians follow our tested cleaning checklists, and Metla is licensed, bonded and insured." },
+      { question: "How often do Cooper City families book house cleaning?", answer: "Most of our Cooper City work is a recurring visit every week, every two weeks or once a month, with a deep clean before school starts or before the winter holidays." },
+      { question: "What does a deep clean in Cooper City add?", answer: "Baseboards, door frames, ceiling fans, light fixtures, blinds, window sills and cabinet fronts, plus soap scum and buildup in tubs and showers. Deep cleaning runs $200-$500, priced by the job, not by the hour." },
+      { question: "Do you offer move-out cleaning in Cooper City?", answer: "Yes. A move-in or move-out clean covers everything in a deep clean plus the inside of the appliances, every cabinet and drawer, and the interior windows. It runs $250-$500, priced by the job, not by the hour." }
+    ],
     keywords: ["House cleaning Cooper City", "Cooper City FL house cleaners", "Maid service Cooper City", "Cooper City deep cleaning", "Embassy Lakes house cleaning"],
     popularServiceIds: ["standard", "deep", "move-in-out"],
     housingTypes: ["Single-Family Homes", "Gated Communities", "Newer Planned Communities", "Pool Homes", "Family Homes with Yards"],
@@ -1942,6 +1966,8 @@ Metla is licensed, bonded and insured. Our technicians follow our tested cleanin
     tagline: "House cleaning in Davie, from horse country to campus rentals.",
     detailedContent: `Metla House Cleaning provides house cleaning in Davie, the Broward County town known for its horse country, its western heritage and its college campuses. We clean ranch properties, suburban single-family homes, townhomes and apartments here, on a recurring schedule or as one-time deep and move-out cleans. Standard cleaning runs $120 to $300 and deep cleaning $200 to $500, priced by the job, not by the hour. Request a quote in 60 seconds and we call you back with your price.
 
+People also look for this as a maid service, a cleaning service, house cleaners or housekeeping in Davie. It is the same visit, by our technicians, with our tested cleaning checklists, and it is priced by the job.
+
 Davie covers a large area between Plantation and Fort Lauderdale to the north and northeast, Cooper City and Pembroke Pines to the south, and Southwest Ranches and Weston to the west. Interstate 595, Interstate 75 and Florida's Turnpike all cross the town, and its ZIP codes include 33314, 33324, 33325, 33328, 33330 and 33331. Nova Southeastern University and Broward College's Central Campus sit on the eastern side, the Bergeron Rodeo Grounds keep the western tradition alive, and Tree Tops Park and Flamingo Gardens are local favorites for a weekend outing.
 
 That mix makes Davie one of the most varied places we clean. West of the Turnpike, many homes stand on larger lots, some with stables, long driveways and plenty of dust and dirt coming in from outdoors. Closer to the universities, apartments, townhomes and shared rentals turn over with the academic year. In between are suburban neighborhoods of single-family homes built from the 1970s onward, many with tile floors, screened pools and open kitchens.
@@ -1953,6 +1979,12 @@ A deep clean adds baseboards, door frames, blinds, window sills, ceiling fans, l
 Davie's student rentals follow their own rhythm. If you manage several units near the universities, leases can end close together, so send us the unit list, addresses and move-out dates as early as you can and we will line up a move-out clean for each one. Tell us the unit list and dates in advance and we plan the visits around them. For family homes, the busy seasons are the winter holidays and the weeks before guests arrive; a deep clean then, followed by recurring visits, keeps the house ready without a last-minute scramble. On ranch properties we clean the main house; barns, tack rooms and outbuildings are not part of a visit.
 
 Metla is licensed, bonded and insured. Our technicians follow our tested cleaning checklists and bring their own supplies and professional-grade vacuums. Most Davie homes are cleaned by one or two cleaners, and you can request the same cleaner on each visit, subject to availability.`,
+    extraFaqs: [
+      { question: "Is Metla a maid service or a cleaning service in Davie?", answer: "Both names fit. Metla House Cleaning is a house cleaning service, and people also call it a maid service or housekeeping. Our technicians follow our tested cleaning checklists, and Metla is licensed, bonded and insured." },
+      { question: "What does a deep clean in Davie add?", answer: "Baseboards, door frames, ceiling fans, light fixtures, blinds, window sills and cabinet fronts, plus soap scum and buildup in tubs and showers. Deep cleaning runs $200-$500, priced by the job, not by the hour." },
+      { question: "Do you clean student rentals near Nova Southeastern between leases?", answer: "Yes. Send us the unit list, addresses and move-out dates as early as you can and we line up a move-out clean for each one. A move-out clean includes the inside of the oven and fridge, cabinet interiors and interior windows." },
+      { question: "Do you clean ranch and large-lot homes in Davie?", answer: "Yes. We clean the main house, with extra attention to entries, mudrooms and back doors, where dirt from the yard comes in. Barns, tack rooms and outbuildings are not part of a visit." }
+    ],
     keywords: ["House cleaning Davie", "Davie FL house cleaners", "Maid service Davie", "Davie move out cleaning", "Nova Southeastern area rental cleaning"],
     popularServiceIds: ["standard", "deep", "move-in-out"],
     housingTypes: ["Ranch Properties", "Single-Family Homes", "Townhomes", "Student Apartments", "Pool Homes"],

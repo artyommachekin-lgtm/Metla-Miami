@@ -20,6 +20,9 @@ import LocalBusinessSchema from '@/components/LocalBusinessSchema';
 import FAQSchema, { FAQItem } from '@/components/FAQSchema';
 import FAQBlock from '@/components/FAQBlock';
 
+// Area pages whose text heading names the search words (add a slug here in a later round)
+const SEARCH_HEADING_SLUGS = ['weston', 'pembroke-pines', 'davie', 'cooper-city'];
+
 const LocationPageContent: React.FC<{ slug: string; recentCleans?: React.ReactNode }> = ({ slug, recentCleans }) => {
   const location = LOCATIONS.find(l => l.slug === slug);
 
@@ -44,6 +47,8 @@ const LocationPageContent: React.FC<{ slug: string; recentCleans?: React.ReactNo
       question: `Is Metla insured for work in ${location.name} homes?`,
       answer: `Yes. Metla House Cleaning is licensed, bonded and insured, and only 1 in 50 applicants joins our team. Every ${location.name} cleaner follows the same 50-point checklist.`
     },
+    // Page-own questions (constants.ts extraFaqs), after the three shared ones
+    ...(location.extraFaqs ?? []),
   ];
 
   return (
@@ -95,7 +100,9 @@ const LocationPageContent: React.FC<{ slug: string; recentCleans?: React.ReactNo
               {/* Introduction */}
               <div className="prose prose-lg max-w-none mb-12">
                 <h2 className="text-3xl font-serif font-bold text-slate-900 mb-6">
-                  Keeping {location.name} Homes Sparkling
+                  {SEARCH_HEADING_SLUGS.includes(location.slug)
+                    ? `House cleaning and maid service in ${location.name}, FL`
+                    : `Keeping ${location.name} Homes Sparkling`}
                 </h2>
                 {/* One <p> per paragraph (was a single <p> with blank lines); same look: one empty line between paragraphs */}
                 <div className="space-y-[1.625em]">

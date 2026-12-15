@@ -85,7 +85,7 @@ const AirbnbCleaningGuidePage: React.FC = () => {
                 description="A complete guide to Airbnb turnover cleaning that helps hosts maintain Superhost status and earn 5-star cleanliness reviews."
                 slug="airbnb-turnover-cleaning-guide"
                 datePublished="2024-01-18"
-                dateModified="2026-12-03"
+                dateModified="2026-12-15"
             />
             <HowToSchema
                 name="How to Clean Your Airbnb Between Guests"
@@ -136,7 +136,7 @@ const AirbnbCleaningGuidePage: React.FC = () => {
                             <Calendar className="w-4 h-4" />
                             <span>Published January 18, 2024</span>
                             <span className="text-slate-600">&middot;</span>
-                            <span>Updated December 3, 2026</span>
+                            <span>Updated December 15, 2026</span>
                         </div>
                     </div>
                 </div>
@@ -235,6 +235,10 @@ const AirbnbCleaningGuidePage: React.FC = () => {
                                 </ul>
                             </div>
                         </div>
+
+                        <p className="text-slate-600 mt-4">
+                            We clean homes and rentals across Broward County, including <Link href="/location/pembroke-pines" className="text-teal-600 underline hover:text-teal-700">Pembroke Pines</Link>, <Link href="/location/davie" className="text-teal-600 underline hover:text-teal-700">Davie</Link> and <Link href="/location/weston" className="text-teal-600 underline hover:text-teal-700">Weston</Link>.
+                        </p>
 
                         {/* FAQ Section */}
                         <h2 className="text-2xl font-serif font-bold text-slate-900 mt-10 mb-6">

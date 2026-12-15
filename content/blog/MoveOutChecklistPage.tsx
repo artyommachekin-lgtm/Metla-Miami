@@ -136,7 +136,7 @@ const MoveOutChecklistPage: React.FC = () => {
                 description="A room-by-room move-out cleaning checklist with professional tips to maximize your chances of getting your security deposit back."
                 slug="move-out-cleaning-checklist"
                 datePublished="2024-01-10"
-                dateModified="2026-12-03"
+                dateModified="2026-12-15"
             />
             <HowToSchema
                 name="How to Clean Your Apartment Before Moving Out"
@@ -188,7 +188,7 @@ const MoveOutChecklistPage: React.FC = () => {
                             <Calendar className="w-4 h-4" />
                             <span>Published January 10, 2024</span>
                             <span className="text-slate-600">&middot;</span>
-                            <span>Updated December 3, 2026</span>
+                            <span>Updated December 15, 2026</span>
                         </div>
                     </div>
                 </div>
@@ -332,6 +332,10 @@ const MoveOutChecklistPage: React.FC = () => {
                                 <span><strong>Check your lease:</strong> Review specific cleaning requirements in your rental agreement.</span>
                             </li>
                         </ul>
+
+                        <p className="text-slate-600 mt-4">
+                            Moving in Broward County? We do move-in and move-out cleaning in <Link href="/location/pembroke-pines" className="text-teal-600 underline hover:text-teal-700">Pembroke Pines</Link>, <Link href="/location/davie" className="text-teal-600 underline hover:text-teal-700">Davie</Link> and <Link href="/location/weston" className="text-teal-600 underline hover:text-teal-700">Weston</Link>.
+                        </p>
 
                         {/* FAQ Section */}
                         <h2 className="text-2xl font-serif font-bold text-slate-900 mt-10 mb-6">

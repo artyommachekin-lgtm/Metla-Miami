@@ -43,6 +43,8 @@ export interface Location {
   zipCodes?: string[];
   /** Neighbouring areas listed under "We Also Serve Nearby Areas" (pages without it keep the default list). */
   nearbySlugs?: string[];
+  /** Page-own questions, shown after the three shared questions (same array feeds the visible block and the FAQ data). */
+  extraFaqs?: { question: string; answer: string }[];
 }
 
 export interface Testimonial {

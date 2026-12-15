@@ -12,20 +12,39 @@ const PAGE_UPDATED: Record<string, string> = {
   // 11/24/2026 focus-area round
   '/locations': '2026-11-30', // 11/30/2026: link to /recent-cleans
   // 11/30/2026 Recent Cleans: blocks on the nine focus pages and the five service pages; /locations links to /recent-cleans
-  '/location/pembroke-pines': '2026-11-30',
-  '/location/miramar': '2026-11-30',
-  '/location/cooper-city': '2026-11-30',
-  '/location/davie': '2026-11-30',
-  '/location/plantation': '2026-11-30',
-  '/location/sunrise': '2026-11-30',
-  '/location/weston': '2026-11-30',
-  '/location/miami-lakes': '2026-11-30',
-  '/location/doral': '2026-11-30',
-  '/service/standard-cleaning': '2026-11-30',
-  '/service/deep-cleaning-miami': '2026-11-30',
-  '/service/move-in-out-cleaning': '2026-11-30',
   '/service/vacation-rental-cleaning-airbnb': '2026-11-30',
   '/service/post-construction-cleaning-miami': '2026-11-30',
+  // 12/8/2026: the shared price answer on every area page
+  '/location/miami': '2026-12-08',
+  '/location/brickell': '2026-12-08',
+  '/location/coconut-grove': '2026-12-08',
+  '/location/miami-beach': '2026-12-08',
+  '/location/bal-harbour': '2026-12-08',
+  '/location/sunny-isles': '2026-12-08',
+  '/location/aventura': '2026-12-08',
+  '/location/fort-lauderdale': '2026-12-08',
+  '/location/hollywood': '2026-12-08',
+  '/location/hallandale-beach': '2026-12-08',
+  '/location/pompano-beach': '2026-12-08',
+  '/location/lauderdale-by-the-sea': '2026-12-08',
+  '/location/dania-beach': '2026-12-08',
+  '/location/coral-gables': '2026-12-08',
+  '/location/wilton-manors': '2026-12-08',
+  '/location/oakland-park': '2026-12-08',
+  // 12/9/2026: December Recent Cleans
+  '/location/miramar': '2026-12-09',
+  '/location/plantation': '2026-12-09',
+  '/location/sunrise': '2026-12-09',
+  '/location/miami-lakes': '2026-12-09',
+  '/location/doral': '2026-12-09',
+  '/service/move-in-out-cleaning': '2026-12-09',
+  // 2026-12-15: wording round (search heading, wording and questions on four area pages; service lines)
+  '/location/weston': '2026-12-15',
+  '/location/pembroke-pines': '2026-12-15',
+  '/location/davie': '2026-12-15',
+  '/location/cooper-city': '2026-12-15',
+  '/service/standard-cleaning': '2026-12-15',
+  '/service/deep-cleaning-miami': '2026-12-15',
 };
 const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
 
