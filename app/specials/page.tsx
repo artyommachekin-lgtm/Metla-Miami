@@ -15,7 +15,7 @@ import { BLOG_POSTS } from '@/data/blog-posts';
 import { DEFAULT_OG_IMAGES } from '@/utils/seo';
 
 const pageTitle = `House Cleaning Specials in Miami | Metla`;
-const pageDescription = `Host-Ready Holiday Clean: book a Miami deep clean by December 15 for a visit December 16 to 23. New clients take $40 off with code HOLIDAY40.`;
+const pageDescription = `Holiday Week Clean: a Miami deep clean or after-celebration clean-up, December 26 to January 3. New clients take $40 off with code HOLIDAY40.`;
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -40,20 +40,20 @@ export default function SpecialsPage() {
 
   const faqs: FAQItem[] = [
     {
-      question: 'What is the Host-Ready Holiday Clean?',
-      answer: 'It is a deep cleaning scheduled for the week before Christmas. Book by December 15, 2026 for a visit between December 16 and December 23, 2026.',
+      question: 'What is the Holiday Week Clean?',
+      answer: "It is a deep cleaning or an after-celebration clean-up scheduled between Christmas and New Year's, for a visit between December 26, 2026 and January 3, 2027.",
     },
     {
       question: 'Who gets $40 off?',
-      answer: 'New clients. Mention code HOLIDAY40 when you book by December 15, 2026 and we take $40 off your first cleaning: standard, deep, move-in/move-out, or post-construction. One per household.',
+      answer: 'New clients. Mention code HOLIDAY40 when you book by January 3, 2027 and we take $40 off your first cleaning: standard, deep, move-in/move-out, or post-construction. One per household.',
     },
     {
       question: 'How do I redeem the offer?',
       answer: `Call us at ${PHONE_NUMBER} during business hours (Monday through Sunday, 9 AM to 7 PM) and mention code HOLIDAY40, or write HOLIDAY40 in the notes of the online quote request. We confirm the price before anything is booked.`,
     },
     {
-      question: 'Can I still book a holiday-week clean after December 15?',
-      answer: 'You can ask. Holiday-week appointments are scheduled first come, first served, so after December 15 it depends on what is still open.',
+      question: 'Can I book a clean-up for the day after my party?',
+      answer: 'You can ask. Holiday-week appointments are scheduled first come, first served, so it depends on what is still open that day.',
     },
     {
       question: 'Is the offer available in my Miami neighborhood?',
@@ -70,10 +70,10 @@ export default function SpecialsPage() {
     itemListElement: [
       {
         '@type': 'Offer',
-        name: 'Host-Ready Holiday Clean: $40 Off for New Clients',
+        name: 'Holiday Week Clean: $40 Off for New Clients',
         description:
-          'Book a deep cleaning by December 15, 2026 for a visit December 16 to 23, 2026. New clients take $40 off their first cleaning with code HOLIDAY40.',
-        priceValidUntil: '2026-12-15',
+          'A deep cleaning or an after-celebration clean-up for a visit December 26, 2026 to January 3, 2027. New clients take $40 off their first cleaning with code HOLIDAY40.',
+        priceValidUntil: '2027-01-03',
         availability: 'https://schema.org/InStock',
         availableAtOrFrom: {
           '@type': 'LocalBusiness',
@@ -131,8 +131,9 @@ export default function SpecialsPage() {
               House Cleaning Specials in Miami
             </h1>
             <p className="text-xl text-slate-300 mb-8 max-w-3xl mx-auto">
-              A holiday deep clean for the week before Christmas, with $40 off for first-time clients.
-              Available across all Miami neighborhoods.
+              A deep clean for the week between Christmas and New Year&apos;s, or a clean-up after the
+              celebration, with $40 off for first-time clients. Available across all Miami
+              neighborhoods.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -162,8 +163,8 @@ export default function SpecialsPage() {
               <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
               <p className="text-slate-700">
                 {COMPANY_NAME} has one current special for Miami residents: the{' '}
-                <strong>Host-Ready Holiday Clean</strong>. Book a deep clean by December 15 for a
-                visit December 16 to 23. <strong>New clients take $40 off</strong> their first
+                <strong>Holiday Week Clean</strong>. Book a deep clean or an after-celebration
+                clean-up for a visit December 26 to January 3. <strong>New clients take $40 off</strong> their first
                 cleaning with code HOLIDAY40. Call us at{' '}
                 <a href={`tel:${PHONE_NUMBER}`} className="text-teal-700 font-medium underline">
                   {PHONE_NUMBER}
@@ -186,10 +187,10 @@ export default function SpecialsPage() {
             <div className="max-w-2xl mx-auto">
               <div className="bg-white border-2 border-teal-500 rounded-xl p-8">
                 <span className="bg-teal-100 text-teal-800 px-3 py-1 rounded-full text-xs font-bold uppercase">
-                  Holiday 2026 — Book by Dec 15
+                  Holiday 2026 — Dec 26 to Jan 3
                 </span>
                 <h3 className="text-2xl font-serif font-bold text-slate-900 mt-4 mb-3">
-                  Host-Ready Holiday Clean
+                  Holiday Week Clean
                 </h3>
                 <div className="flex items-center gap-3 mb-2">
                   <span className="text-sm text-slate-600 font-medium">New client code:</span>
@@ -198,14 +199,15 @@ export default function SpecialsPage() {
                   </span>
                 </div>
                 <p className="text-sm text-slate-500 mb-4">
-                  Book by: December 15, 2026 &bull; Visits: December 16 to 23, 2026
+                  Visits: December 26, 2026 to January 3, 2027
                 </p>
 
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Hosting this year? Book a deep cleaning by December 15 and we come the week before
-                  Christmas, December 16 to 23. Holiday-week appointments are scheduled first come,
-                  first served. New to {COMPANY_NAME}? Mention code HOLIDAY40 and take $40 off your
-                  first cleaning.
+                  Guests gone, or more on the way for New Year&apos;s? Book a deep clean or an
+                  after-celebration clean-up for the week between Christmas and New Year&apos;s,
+                  December 26 to January 3. Holiday-week appointments are scheduled first come, first
+                  served. New to {COMPANY_NAME}? Mention code HOLIDAY40 and take $40 off your first
+                  cleaning.
                 </p>
 
                 <div className="mb-4">
@@ -229,7 +231,7 @@ export default function SpecialsPage() {
                   </ul>
                   <p className="text-xs text-slate-400 mt-3">
                     $40 off is for new clients, one per household, on a first cleaning of any type
-                    booked by December 15, 2026. Add-ons such as inside the fridge or inside the oven
+                    booked by January 3, 2027. Add-ons such as inside the fridge or inside the oven
                     are available at regular cost.
                   </p>
                 </div>
@@ -239,7 +241,7 @@ export default function SpecialsPage() {
                   <ol className="space-y-2 text-slate-600 text-sm">
                     {[
                       `Call ${PHONE_NUMBER}`,
-                      'Ask for a deep clean between December 16 and 23',
+                      'Ask for a clean between December 26 and January 3',
                       'New client? Mention code HOLIDAY40',
                       'We confirm the price before anything is booked',
                     ].map((step, index) => (
@@ -264,7 +266,7 @@ export default function SpecialsPage() {
             </div>
 
             <p className="text-center text-slate-400 text-sm mt-8">
-              Last updated: November 17, 2026
+              Last updated: December 16, 2026
             </p>
           </div>
         </div>
@@ -301,7 +303,8 @@ export default function SpecialsPage() {
                 <div className="text-2xl font-bold text-teal-700 mb-2">2</div>
                 <h3 className="font-bold text-slate-900 mb-1">Pick Your Date</h3>
                 <p className="text-slate-600 text-sm">
-                  Ask for a deep clean between December 16 and 23
+                  Ask for a deep clean or an after-celebration clean-up between December 26 and
+                  January 3
                 </p>
               </div>
 
@@ -329,7 +332,7 @@ export default function SpecialsPage() {
             </div>
 
             <div className="mt-10 bg-white rounded-lg p-4 text-center text-sm text-slate-500">
-              HOLIDAY40 is for new clients, one per household, and ends December 15, 2026.
+              HOLIDAY40 is for new clients, one per household, and ends January 3, 2027.
             </div>
           </div>
         </div>
@@ -343,8 +346,8 @@ export default function SpecialsPage() {
               What&apos;s Included in Each Service
             </h2>
             <p className="text-slate-600 text-center mb-12 max-w-2xl mx-auto">
-              The Host-Ready Holiday Clean is a deep cleaning. New clients can use HOLIDAY40 on a
-              first cleaning of any type.
+              The Holiday Week Clean is a deep cleaning or a clean-up after your celebration. New
+              clients can use HOLIDAY40 on a first cleaning of any type.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

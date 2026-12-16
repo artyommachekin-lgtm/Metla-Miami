@@ -8,7 +8,7 @@ import { isRecentCleansPublic, getRecentCleansLastModified } from '@/data/recent
 // content changes. (Before 11/20/2026 every page claimed the build time.)
 const CONTENT_UPDATED = '2026-11-20'; // claims and titles fix round, both sites
 const PAGE_UPDATED: Record<string, string> = {
-  '/specials': '2026-11-17',
+  '/specials': '2026-12-16',
   // 11/24/2026 focus-area round
   '/locations': '2026-11-30', // 11/30/2026: link to /recent-cleans
   // 11/30/2026 Recent Cleans: blocks on the nine focus pages and the five service pages; /locations links to /recent-cleans
