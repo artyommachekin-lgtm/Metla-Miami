@@ -153,7 +153,7 @@ export default function PoliciesPage() {
               <div className="mb-6">
                 <h3 className="font-bold text-lg text-teal-700 mb-2">Discounts & Rate Increases</h3>
                 <p className="mb-2">
-                  We offer discounts of 10-30% for recurring cleanings. If you reschedule so that it falls outside your selected frequency, we reserve the right to eliminate the discount for that cleaning.
+                  Recurring cleanings come with a discount, set in your quote. If you reschedule so that it falls outside your selected frequency, we reserve the right to eliminate the discount for that cleaning.
                 </p>
                 <p>
                   We reserve the right to raise rates as needed but will always give advance notice.

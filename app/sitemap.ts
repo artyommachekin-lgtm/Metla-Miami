@@ -45,6 +45,10 @@ const PAGE_UPDATED: Record<string, string> = {
   '/location/cooper-city': '2026-12-15',
   '/service/standard-cleaning': '2026-12-15',
   '/service/deep-cleaning-miami': '2026-12-15',
+  // 12/16/2026: FAQ price and recurring discount wording; the same price answer on /house-cleaning, the discount line on /policies
+  '/faq': '2026-12-16',
+  '/house-cleaning': '2026-12-16',
+  '/policies': '2026-12-16',
 };
 const updated = (path: string) => new Date(PAGE_UPDATED[path] ?? CONTENT_UPDATED);
 

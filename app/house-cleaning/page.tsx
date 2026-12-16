@@ -21,7 +21,7 @@ import FAQSchema, { type FAQItem } from '@/components/FAQSchema';
 const faqs: FAQItem[] = [
     {
         question: "How much does house cleaning cost in Miami?",
-        answer: "House cleaning prices in Miami typically range from $120 to $500 depending on home size, cleaning type, and frequency. Standard cleaning runs $120-$300, with most homes between $150 and $250, while deep cleaning services range from $200-$500. Metla House Cleaning provides free quotes tailored to your specific needs."
+        answer: "Standard cleaning in Miami runs $120-$300 and deep cleaning $200-$500. We price by the job, not by the hour. Request a quote and we call you back with your price."
     },
     {
         question: "What's included in a standard house cleaning?",
@@ -111,7 +111,7 @@ export default function HouseCleaningPage() {
                         <div className="bg-teal-50 border-l-4 border-teal-500 p-6 rounded-r-lg mb-8 not-prose">
                             <h2 className="text-lg font-bold text-teal-800 mb-2">Quick Answer</h2>
                             <p className="text-slate-700">
-                                <strong>House cleaning in Miami</strong> costs $120-$500 depending on home size and service type.
+                                <strong>House cleaning in Miami</strong>: standard cleaning runs $120-$300 and deep cleaning $200-$500, priced by the job, not by the hour.
                                 Standard cleaning runs $120-$300 for most homes, while deep cleaning ranges from $200-$500.
                                 Metla House Cleaning serves Miami-Dade and Broward County and is licensed, bonded and insured.
                             </p>
@@ -157,7 +157,7 @@ export default function HouseCleaningPage() {
                             House Cleaning Prices in Miami (2026)
                         </h2>
                         <p className="text-slate-600 text-center mb-8 max-w-2xl mx-auto">
-                            Transparent pricing for professional house cleaning services. Actual costs vary by home size, condition, and specific requirements.
+                            Transparent pricing for professional house cleaning services. We price by the job, not by the hour. Request a quote and we call you back with your price.
                         </p>
 
                         <div className="overflow-x-auto">
