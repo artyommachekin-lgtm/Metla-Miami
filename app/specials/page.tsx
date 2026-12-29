@@ -401,7 +401,7 @@ export default function SpecialsPage() {
                 </h3>
                 <p className="text-slate-600 text-sm mb-4">
                   Empty-home detail — inside cabinets, inside fridge and oven, interior windows
-                  all included. Meets property management and lease-end standards.
+                  all included. We work through our move-out checklist, room by room.
                 </p>
                 <p className="text-xs text-slate-400">
                   Ideal for lease transitions, property closings, and new-tenant prep

@@ -74,7 +74,7 @@ export default function RecentCleansPage() {
             <Link href="/locations" className="text-teal-700 underline">South Florida service areas</Link> page.
           </p>
           <p>
-            New entries are added month by month as the owner approves them, and each one also appears on its city&apos;s
+            New entries are added week by week as the owner approves them, and each one also appears on its city&apos;s
             page under &ldquo;Recent cleans&rdquo;, so you can see examples of our work close to home.
           </p>
         </div>
